@@ -1,0 +1,240 @@
+#!/usr/bin/env python3
+"""Servidor local do Karaokê (Mac/Linux): serve a pasta da biblioteca para o YouTube poder tocar
+dentro do player, e recebe os pedidos de música feitos pelo celular (mesmo Wi-Fi).
+Suporta Range (pular para um ponto da música). Iniciado pelo atalho "Abrir Karaokê (Mac).command".
+
+API do celular (a mesma no servidor.ps1 do Windows e no app do Mac):
+  GET  /api/info              {"celular": "http://IP:porta/celular.html" ou null, "sessao": "..."}
+  POST /api/pedido            {"id": "...", "cantor": "..."}  -> {"ok": true, "n": N, "sessao": "..."}
+  GET  /api/pedidos?desde=N   {"sessao": "...", "pedidos": [{"n", "id", "cantor"}, ...]}
+  GET  /api/fila              o que o player publicou (a fila, para mostrar no celular)
+  POST /api/fila              só o próprio computador (o player) pode publicar
+  POST /api/evento            {"tipo": "reacao", "valor": "🔥"}  (reação para quem está cantando)
+  GET  /api/eventos?desde=N   {"sessao": "...", "eventos": [{"n", "tipo", "valor"}, ...]}
+"""
+import http.server
+import json
+import os
+import re
+import secrets
+import socket
+import socketserver
+import sys
+import threading
+import webbrowser
+from pathlib import Path
+from urllib.parse import parse_qs, urlparse
+
+PASTA = Path(__file__).resolve().parent.parent  # a pasta biblioteca
+SESSAO = secrets.token_hex(4)
+MAX_PEDIDOS = 500
+MAX_EVENTOS = 300
+# só estes passam (a mesma lista no celular.js e no servidor.ps1)
+REACOES = {"👏", "😍", "😂", "🔥", "😬"}
+
+trava = threading.Lock()
+pedidos = []          # [{"n", "id", "cantor"}]
+contador = 0
+eventos = []          # [{"n", "tipo", "valor"}] reações mandadas pelo celular
+contador_eventos = 0
+fila_publicada = b'{"fila":[],"agora":null}'
+porta_em_uso = 0
+
+
+def ip_da_rede():
+    """IP deste computador no Wi-Fi/rede (nada é enviado: só pergunta ao sistema qual seria a saída)."""
+    try:
+        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        s.connect(("8.8.8.8", 80))
+        ip = s.getsockname()[0]
+        s.close()
+        return None if ip.startswith(("127.", "169.254.", "0.")) else ip
+    except OSError:
+        return None
+
+
+class Handler(http.server.SimpleHTTPRequestHandler):
+    def __init__(self, *a, **k):
+        super().__init__(*a, directory=str(PASTA), **k)
+
+    def log_message(self, *a):
+        pass
+
+    def end_headers(self):
+        self.send_header("Accept-Ranges", "bytes")
+        self.send_header("Cache-Control", "no-cache")
+        super().end_headers()
+
+    # ---------------------------------------------------------------- API
+    def _json(self, codigo, dados):
+        corpo = dados if isinstance(dados, bytes) else json.dumps(dados, ensure_ascii=False).encode("utf-8")
+        self.send_response(codigo)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(corpo)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(corpo)
+
+    def _corpo(self, limite):
+        try:
+            n = int(self.headers.get("Content-Length") or 0)
+        except ValueError:
+            return None
+        if n <= 0 or n > limite:
+            return None
+        return self.rfile.read(n)
+
+    def _do_computador(self):
+        return self.client_address[0] in ("127.0.0.1", "::1", "::ffff:127.0.0.1")
+
+    def do_GET(self):
+        global contador
+        url = urlparse(self.path)
+        if url.path == "/api/info":
+            ip = ip_da_rede()
+            return self._json(200, {"celular": f"http://{ip}:{porta_em_uso}/celular.html" if ip else None,
+                                    "sessao": SESSAO})
+        if url.path == "/api/pedidos":
+            try:
+                desde = int(parse_qs(url.query).get("desde", ["0"])[0])
+            except ValueError:
+                desde = 0
+            with trava:
+                novos = [p for p in pedidos if p["n"] > desde]
+            return self._json(200, {"sessao": SESSAO, "pedidos": novos})
+        if url.path == "/api/eventos":
+            try:
+                desde = int(parse_qs(url.query).get("desde", ["0"])[0])
+            except ValueError:
+                desde = 0
+            with trava:
+                novos = [e for e in eventos if e["n"] > desde]
+            return self._json(200, {"sessao": SESSAO, "eventos": novos})
+        if url.path == "/api/fila":
+            with trava:
+                return self._json(200, fila_publicada)
+        if url.path.startswith("/api/"):
+            return self._json(404, {"erro": "não existe"})
+        return super().do_GET()
+
+    def do_POST(self):
+        global contador, contador_eventos, fila_publicada
+        url = urlparse(self.path)
+        if url.path == "/api/evento":
+            try:
+                d = json.loads(self._corpo(512) or b"")
+                tipo, valor = str(d.get("tipo", "")), str(d.get("valor", ""))
+            except (ValueError, AttributeError):
+                return self._json(400, {"erro": "evento inválido"})
+            if tipo != "reacao" or valor not in REACOES:
+                return self._json(400, {"erro": "evento inválido"})
+            with trava:
+                contador_eventos += 1
+                eventos.append({"n": contador_eventos, "tipo": tipo, "valor": valor})
+                del eventos[:-MAX_EVENTOS]
+            return self._json(200, {"ok": True})
+        if url.path == "/api/pedido":
+            bruto = self._corpo(2048)
+            try:
+                d = json.loads(bruto or b"")
+                mid = str(d.get("id", "")).strip()[:80]
+                cantor = " ".join(str(d.get("cantor", "")).split())[:80]
+            except (ValueError, AttributeError):
+                return self._json(400, {"erro": "pedido inválido"})
+            if not mid or not cantor:
+                return self._json(400, {"erro": "falta a música ou o nome"})
+            with trava:
+                contador += 1
+                pedidos.append({"n": contador, "id": mid, "cantor": cantor})
+                del pedidos[:-MAX_PEDIDOS]
+                n = contador
+            return self._json(200, {"ok": True, "n": n, "sessao": SESSAO})
+        if url.path == "/api/fila":
+            if not self._do_computador():
+                return self._json(403, {"erro": "só o computador do karaokê"})
+            bruto = self._corpo(128 * 1024)
+            try:
+                json.loads(bruto or b"")
+            except ValueError:
+                return self._json(400, {"erro": "fila inválida"})
+            with trava:
+                fila_publicada = bruto
+            return self._json(200, {"ok": True})
+        return self._json(404, {"erro": "não existe"})
+
+    # ---------------------------------------------------------------- arquivos (com Range)
+    def send_head(self):
+        intervalo = self.headers.get("Range")
+        caminho = self.translate_path(self.path)
+        if not intervalo or not os.path.isfile(caminho):
+            return super().send_head()
+        m = re.match(r"bytes=(\d*)-(\d*)", intervalo)
+        tamanho = os.path.getsize(caminho)
+        if not m or (not m.group(1) and not m.group(2)):
+            return super().send_head()
+        if m.group(1):
+            inicio = int(m.group(1))
+            fim = int(m.group(2)) if m.group(2) else tamanho - 1
+        else:  # bytes=-N (últimos N bytes)
+            inicio = max(0, tamanho - int(m.group(2)))
+            fim = tamanho - 1
+        if inicio >= tamanho:
+            self.send_error(416)
+            return None
+        fim = min(fim, tamanho - 1)
+        f = open(caminho, "rb")
+        f.seek(inicio)
+        self.send_response(206)
+        self.send_header("Content-Type", self.guess_type(caminho))
+        self.send_header("Content-Range", f"bytes {inicio}-{fim}/{tamanho}")
+        self.send_header("Content-Length", str(fim - inicio + 1))
+        self.end_headers()
+        self._restante = fim - inicio + 1
+        return f
+
+    def copyfile(self, origem, destino):
+        restante = getattr(self, "_restante", None)
+        if restante is None:
+            return super().copyfile(origem, destino)
+        while restante > 0:
+            bloco = origem.read(min(64 * 1024, restante))
+            if not bloco:
+                break
+            destino.write(bloco)
+            restante -= len(bloco)
+        self._restante = None
+
+
+class Servidor(socketserver.ThreadingMixIn, http.server.HTTPServer):
+    daemon_threads = True
+    allow_reuse_address = False  # não dividir a porta com outro servidor já aberto
+
+
+def main():
+    global porta_em_uso
+    # "" = aceita o próprio computador e os celulares do mesmo Wi-Fi
+    for porta in range(8123, 8140):
+        try:
+            srv = Servidor(("", porta), Handler)
+            break
+        except OSError:
+            continue
+    else:
+        sys.exit("Não achei uma porta livre (8123–8139).")
+    porta_em_uso = porta
+    url = f"http://localhost:{porta}/index.html"
+    ip = ip_da_rede()
+    print(f"Karaokê aberto em {url}")
+    if ip:
+        print(f"Celulares (mesmo Wi-Fi): http://{ip}:{porta}/celular.html")
+    print("Deixe esta janela aberta enquanto usa. Para fechar: Ctrl+C ou feche a janela.")
+    if "--sem-navegador" not in sys.argv:
+        webbrowser.open(url)
+    try:
+        srv.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
+if __name__ == "__main__":
+    main()

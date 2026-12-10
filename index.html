@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karaokê</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<!-- ============ BIBLIOTECA ============ -->
+<section id="tela-biblioteca" class="tela ativa" aria-label="Biblioteca de músicas">
+  <header class="topo">
+    <h1 class="marca">Karaokê<span aria-hidden="true">♪</span></h1>
+    <label class="busca">
+      <span class="sr">Buscar música ou artista</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="busca" type="search" placeholder="Buscar música ou artista…  ( / )" autocomplete="off">
+    </label>
+    <span id="contagem" class="contagem" aria-live="polite"></span>
+    <button id="btn-telao" class="btn-topo" type="button" aria-pressed="false"
+            title="Abre o palco numa segunda janela, para pôr na TV ou no projetor">🖥 Abrir telão</button>
+    <button id="btn-resumo" class="btn-topo" type="button" title="Pódio, quem mais cantou e a música da noite">🎉 Resumo</button>
+    <button id="btn-ranking" class="btn-topo" type="button" title="Ranking da noite">🏆 Ranking</button>
+    <button id="btn-pontuacao" class="btn-topo" type="button" aria-pressed="false"
+            title="Dá uma nota para cada cantor, ouvindo pelo microfone">🎤 Pontuação <b>desligada</b></button>
+  </header>
+
+  <div class="filtros">
+    <label class="filtro-artista" title="Mostrar só as músicas de um cantor ou banda">
+      <span class="sr">Filtrar por cantor</span>
+      <select id="filtro-artista"></select>
+    </label>
+    <nav id="generos" class="generos" aria-label="Gêneros" hidden></nav>
+  </div>
+
+  <div class="corpo">
+    <main id="lista" class="grade" aria-label="Músicas"></main>
+
+    <aside class="fila" aria-label="Fila de cantores">
+      <div class="fila-topo">
+        <h2>Fila</h2>
+        <span>
+          <button id="btn-fila-justa" class="btn-texto fila-justa" type="button" aria-pressed="true"
+                  title="Quem já tem música na fila vai para depois de quem ainda não cantou">⚖ Justa</button>
+          <button id="btn-limpar-fila" class="btn-texto" type="button">Limpar</button>
+        </span>
+      </div>
+      <ol id="fila-lista"></ol>
+      <p id="fila-vazia" class="fila-vazia"><strong>A fila está vazia</strong>Clique numa música e em<br>“+ Pôr na fila” para chamar os cantores.</p>
+      <button id="cel-cartao" class="cel-cartao" type="button" hidden title="Ver o código maior">
+        <span id="cel-qr" class="cel-qr" aria-hidden="true"></span>
+        <span><strong>📱 Peça pelo celular</strong>Aponte a câmera do celular para o código. Precisa estar no mesmo Wi-Fi.</span>
+      </button>
+      <!-- controle remoto do telão (aparece quando a janela do telão está aberta) -->
+      <div id="remoto" class="remoto" hidden>
+        <p class="remoto-rotulo">🖥 No telão</p>
+        <p id="remoto-agora" class="remoto-agora"></p>
+        <div class="remoto-botoes">
+          <button type="button" data-tecla=" " title="Tocar / pausar (ou começar)">⏯</button>
+          <button type="button" data-acao="proxima" title="Próxima da fila">⏭</button>
+          <button type="button" data-acao="parar" title="Parar e voltar para a espera">⏹</button>
+          <button type="button" data-tecla="ArrowDown" title="Baixar o volume">🔉</button>
+          <button type="button" data-tecla="ArrowUp" title="Aumentar o volume">🔊</button>
+        </div>
+      </div>
+      <button id="btn-comecar-fila" class="btn primario largo" type="button" disabled>▶ Começar a fila</button>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ TELÃO: espera entre as músicas (só na janela do telão) ============ -->
+<section id="tela-espera" class="tela tela-espera" aria-label="Próximos cantores">
+  <h1 class="marca espera-marca">Karaokê<span aria-hidden="true">♪</span></h1>
+  <div class="espera-corpo">
+    <div class="espera-fila">
+      <h2>Próximos</h2>
+      <ol id="espera-lista"></ol>
+      <p id="espera-mais" class="espera-mais"></p>
+      <p id="espera-vazia" class="espera-vazia">Escolha uma música no computador<br>ou peça pelo celular 🎤</p>
+    </div>
+    <div id="espera-cel" class="espera-cel" hidden>
+      <div id="espera-qr" class="cel-qr-grande" aria-hidden="true"></div>
+      <strong>📱 Peça sua música pelo celular</strong>
+      <span>Mesmo Wi-Fi · aponte a câmera para o código</span>
+      <span id="espera-url" class="espera-url"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PALCO ============ -->
+<section id="tela-palco" class="tela" aria-label="Palco">
+  <div class="fundo" aria-hidden="true"><img id="fundo-capa" alt=""></div>
+
+  <header class="palco-topo">
+    <button id="btn-voltar" class="btn-icone" type="button" aria-label="Voltar para a biblioteca (Esc)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <div class="palco-info">
+      <strong id="palco-titulo"></strong>
+      <span id="palco-artista"></span>
+    </div>
+    <div id="palco-cantor" class="palco-cantor"></div>
+    <span id="mic" class="mic" hidden title="Microfone (pontuação ligada)"><i></i></span>
+  </header>
+
+  <div id="letra" class="letra" aria-live="off"></div>
+
+  <!-- Vídeo do YouTube (músicas que não foram convertidas). A "tampa" fica por cima do vídeo
+       para o mouse e o teclado continuarem com o player (controles, atalhos, esconder controles). -->
+  <div id="yt-area" class="yt-area" hidden>
+    <div id="yt-player"></div>
+    <div class="yt-tampa" id="yt-tampa"></div>
+    <div id="yt-aviso" class="yt-aviso" hidden>
+      <p id="yt-aviso-texto"></p>
+      <div class="yt-aviso-botoes">
+        <a id="yt-abrir" class="btn" target="_blank" rel="noopener">Abrir no YouTube ↗</a>
+        <button id="yt-pular" class="btn primario" type="button">Próxima da fila ⏭</button>
+      </div>
+    </div>
+  </div>
+  <div id="contagem-regressiva" class="contagem-regressiva" aria-hidden="true"></div>
+  <button id="btn-pular-intro" class="btn pular-intro" type="button" hidden>Pular introdução <kbd>P</kbd> ⏭</button>
+
+  <!-- Reações da plateia (emojis mandados pelo celular) -->
+  <div id="reacoes" class="reacoes" aria-hidden="true"></div>
+
+  <!-- Cartão de abertura / próxima música (vinda da fila: contagem regressiva e começa sozinha) -->
+  <div id="cartao" class="cartao" hidden>
+    <div class="cartao-caixa">
+      <p id="cartao-rotulo" class="cartao-rotulo">Agora</p>
+      <div id="cartao-anel" class="cartao-anel" hidden>
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="anel-fundo" cx="60" cy="60" r="52"/>
+          <circle id="anel-progresso" class="anel-progresso" cx="60" cy="60" r="52" pathLength="100"/>
+        </svg>
+        <span><b id="cartao-seg">10</b><small>segundos</small></span>
+      </div>
+      <p id="cartao-seguir" class="cartao-seguir" hidden>A seguir</p>
+      <h2 id="cartao-cantor"></h2>
+      <p id="cartao-musica"></p>
+      <button id="cartao-btn" class="btn primario" type="button">▶ Começar</button>
+      <p id="cartao-dica" class="dica">Enter para começar</p>
+    </div>
+  </div>
+
+  <!-- Nota do cantor (pontuação ligada) -->
+  <div id="nota" class="nota" hidden>
+    <div class="nota-caixa">
+      <p id="nota-cantor" class="nota-rotulo"></p>
+      <div id="nota-numero" class="nota-numero">0</div>
+      <p id="nota-frase" class="nota-frase"></p>
+      <div id="nota-partes" class="nota-partes">
+        <div><span>Presença</span><b id="np-presenca"></b></div>
+        <div><span>Afinação</span><b id="np-afinacao"></b></div>
+        <div><span>Firmeza</span><b id="np-firmeza"></b></div>
+      </div>
+      <p id="nota-reacoes" class="nota-reacoes" hidden></p>
+      <ol id="nota-ranking" class="nota-ranking"></ol>
+      <button id="nota-btn" class="btn primario" type="button">Continuar ⏎</button>
+    </div>
+  </div>
+
+  <footer class="controles">
+    <div class="progresso">
+      <span id="tempo-atual">0:00</span>
+      <input id="barra" type="range" min="0" max="1000" value="0" aria-label="Posição da música">
+      <span id="tempo-total">0:00</span>
+    </div>
+    <div class="botoes">
+      <button id="btn-play" class="btn-icone grande" type="button" aria-label="Tocar / pausar (espaço)">
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" class="cheio"/></svg>
+        <svg class="i-pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h3.5v16H7zM13.5 4H17v16h-3.5z" class="cheio"/></svg>
+      </button>
+      <button id="btn-proxima" class="btn-icone" type="button" aria-label="Próxima da fila (N)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l9 7-9 7z M17 5v14" /></svg>
+      </button>
+
+      <label class="vol">
+        <span>Volume</span>
+        <input id="vol-play" type="range" min="0" max="100" value="100">
+      </label>
+      <div class="ajuste so-convertida" title="Atrasar/adiantar a letra">
+        <button id="btn-letra-menos" class="btn-texto" type="button" aria-label="Adiantar a letra ( [ )">−</button>
+        <span>Letra <output id="offset">0,0s</output></span>
+        <button id="btn-letra-mais" class="btn-texto" type="button" aria-label="Atrasar a letra ( ] )">+</button>
+      </div>
+      <button id="btn-tela-cheia" class="btn-icone" type="button" aria-label="Tela cheia (F)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <audio id="audio-play" preload="auto"></audio>
+</section>
+
+<!-- ============ DIÁLOGO: quem vai cantar ============ -->
+<dialog id="dlg-cantor">
+  <form method="dialog" id="form-cantor">
+    <div class="dlg-musica">
+      <img id="dlg-capa" alt="">
+      <div><strong id="dlg-titulo"></strong><span id="dlg-artista"></span></div>
+    </div>
+    <label class="campo">
+      <span>Quem vai cantar?</span>
+      <input id="dlg-nome" list="nomes-recentes" placeholder="Nome (opcional)" autocomplete="off">
+      <datalist id="nomes-recentes"></datalist>
+    </label>
+    <label class="campo campo-dueto">
+      <span>Dueto? Quem canta junto <small>(opcional)</small></span>
+      <input id="dlg-dueto" list="nomes-recentes" placeholder="Nome da outra pessoa" autocomplete="off">
+    </label>
+    <div class="dlg-botoes">
+      <button value="cancelar" class="btn-texto" type="submit" formnovalidate>Cancelar</button>
+      <button value="fila" class="btn" type="submit">+ Pôr na fila</button>
+      <button value="agora" class="btn primario" type="submit">▶ Cantar agora</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- ============ DIÁLOGO: ranking da noite ============ -->
+<dialog id="dlg-celular" class="dlg-celular">
+  <form method="dialog">
+    <h2 class="dlg-titulo">📱 Peça sua música pelo celular</h2>
+    <div id="cel-qr-grande" class="cel-qr-grande" aria-hidden="true"></div>
+    <ol>
+      <li>Conecte o celular no <b>mesmo Wi-Fi</b> deste computador.</li>
+      <li>Abra a câmera e aponte para o código.</li>
+      <li>Escolha a música, escreva seu nome e toque em <b>+ Pôr na fila</b>.</li>
+      <li>Na aba <b>🎤 Reagir</b>, mande emojis para quem está cantando.</li>
+    </ol>
+    <p class="cel-endereco">Ou digite no navegador: <b id="cel-url"></b></p>
+    <div class="dlg-botoes"><button class="btn primario" type="submit">Fechar</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-ranking">
+  <form method="dialog">
+    <h2 class="dlg-titulo">🏆 Ranking da noite</h2>
+    <ol id="ranking-lista" class="ranking-lista"></ol>
+    <p id="ranking-vazio" class="ranking-vazio">Ninguém pontuou ainda. Ligue a 🎤 Pontuação e cante!</p>
+    <div class="dlg-botoes">
+      <button id="btn-zerar-ranking" class="btn-texto" type="button">Zerar ranking</button>
+      <button class="btn primario" type="submit">Fechar</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- ============ RESUMO DA NOITE ============ -->
+<div id="resumo" class="resumo" hidden>
+  <div class="resumo-caixa" role="dialog" aria-labelledby="resumo-titulo">
+    <p class="cartao-rotulo">Resumo da noite</p>
+    <h2 id="resumo-titulo">🎉 Que noite!</h2>
+    <p id="resumo-numeros" class="resumo-numeros"></p>
+    <div class="resumo-blocos">
+      <section id="resumo-podio-bloco"><h3>🏆 Pódio</h3><ol id="resumo-podio" class="resumo-podio"></ol></section>
+      <section id="resumo-cantores-bloco"><h3>🎤 Quem mais cantou</h3><ol id="resumo-cantores" class="resumo-lista"></ol></section>
+      <section id="resumo-plateia-bloco"><h3>💖 Queridinho da plateia</h3><p id="resumo-plateia" class="resumo-musica"></p></section>
+      <section id="resumo-musica-bloco"><h3>🔥 Música mais cantada</h3><p id="resumo-musica" class="resumo-musica"></p></section>
+    </div>
+    <div class="resumo-botoes">
+      <button id="resumo-zerar" class="btn-texto" type="button">Zerar a noite</button>
+      <button id="resumo-fechar" class="btn primario" type="button">Fechar</button>
+    </div>
+  </div>
+</div>
+
+<!-- janela do telão: um clique libera o som e a tela cheia (exigência do navegador) -->
+<button id="telao-ativar" class="telao-ativar" type="button" hidden>
+  <span class="telao-ativar-caixa">
+    <strong>🖥 Telão do Karaokê</strong>
+    <span>1. Arraste esta janela para a TV ou o projetor<br>2. Clique aqui (ou aperte uma tecla) para ligar o som e a tela cheia</span>
+    <small>As músicas são escolhidas no notebook. Para fechar o telão, feche esta janela.</small>
+  </span>
+</button>
+
+<div id="aviso-cel" class="aviso-cel" role="status" aria-live="polite"></div>
+
+<script src="indice.js"></script>
+<script src="pontuacao.js"></script>
+<script src="qrcode.js"></script>
+<script src="youtube.js" onerror="this.remove()"></script>
+<script src="app.js"></script>
+</body>
+</html>

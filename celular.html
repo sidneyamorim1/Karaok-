@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0c14">
+<title>Karaokê — Peça sua música</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --fundo: #0d0c14; --painel: #17151f; --painel-2: #201d2b; --linha: #2d2939;
+    --texto: #f4f1fa; --texto-2: #a9a3b8; --texto-3: #6f6a7e;
+    --destaque: #ffc83d; --acento: #8b7bff; --ok: #4fd18b; --erro: #ff6b6b;
+    --fonte: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; }
+  body { background: var(--fundo); color: var(--texto); font: 16px/1.35 var(--fonte); -webkit-font-smoothing: antialiased;
+         padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+  button, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+  [hidden] { display: none !important; }
+
+  header { position: sticky; top: 0; z-index: 5; background: rgba(13,12,20,.94); backdrop-filter: blur(10px);
+           -webkit-backdrop-filter: blur(10px); padding: calc(12px + env(safe-area-inset-top)) 16px 10px; border-bottom: 1px solid var(--linha); }
+  h1 { font-size: 20px; margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
+  h1 small { font-size: 13px; font-weight: 500; color: var(--texto-2); margin-left: auto; }
+  .campo { display: flex; align-items: center; gap: 8px; background: var(--painel-2); border: 1px solid var(--linha);
+           border-radius: 12px; padding: 0 12px; height: 46px; }
+  .campo input { flex: 1; min-width: 0; background: none; border: 0; outline: 0; font-size: 16px; height: 100%; }
+  .campo input::placeholder { color: var(--texto-3); }
+  .campo span { color: var(--texto-3); }
+  .linha-filtros { display: flex; gap: 6px; align-items: center; margin: 10px -16px 0; padding: 0 0 0 16px; }
+  .filtro-artista { flex: none; max-width: 46vw; appearance: none; -webkit-appearance: none; font: inherit; font-size: 14px;
+                    color: var(--texto-2); background: var(--painel); border: 1px solid var(--linha); border-radius: 999px;
+                    padding: 6px 12px; text-overflow: ellipsis; }
+  .filtro-artista.ativo { background: var(--acento); border-color: var(--acento); color: #fff; font-weight: 600; }
+  .generos { flex: 1; min-width: 0; display: flex; gap: 6px; overflow-x: auto; padding-right: 16px; scrollbar-width: none; }
+  .generos::-webkit-scrollbar { display: none; }
+  .genero { flex: none; border: 1px solid var(--linha); background: var(--painel); border-radius: 999px; padding: 6px 12px; font-size: 14px; color: var(--texto-2); }
+  .genero[aria-pressed="true"] { background: var(--texto); color: var(--fundo); border-color: var(--texto); font-weight: 600; }
+
+  main { padding: 6px 0 0; }
+  .vazio { color: var(--texto-2); text-align: center; padding: 40px 24px; }
+  ul.musicas { list-style: none; margin: 0; padding: 0; }
+  .musica { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: none; border: 0;
+            border-bottom: 1px solid rgba(255,255,255,.05); padding: 10px 16px; min-height: 62px; }
+  .musica:active { background: var(--painel); }
+  .tile { flex: none; width: 42px; height: 42px; border-radius: 10px; display: grid; place-items: center; font-weight: 700; font-size: 15px; color: #fff; }
+  .musica .txt { flex: 1; min-width: 0; }
+  .musica b, .musica span.art { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .musica b { font-weight: 600; }
+  .musica span.art { color: var(--texto-2); font-size: 14px; }
+  .musica .mais { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+                  background: var(--painel-2); color: var(--destaque); font-size: 22px; font-weight: 600; }
+
+  /* aba da fila */
+  .fila { padding: 12px 16px; }
+  .agora { background: linear-gradient(135deg, #2a2342, #1b1828); border: 1px solid var(--linha); border-radius: 14px; padding: 14px; margin-bottom: 14px; }
+  .agora small { color: var(--destaque); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: 12px; }
+  .agora b { display: block; font-size: 18px; margin-top: 4px; }
+  .agora span { color: var(--texto-2); }
+  ol.lista-fila { list-style: none; margin: 0; padding: 0; counter-reset: f; }
+  ol.lista-fila li { counter-increment: f; display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; }
+  ol.lista-fila li::before { content: counter(f); width: 22px; text-align: center; color: var(--texto-3); font-weight: 700; }
+  ol.lista-fila li.minha { background: rgba(255,200,61,.1); }
+  ol.lista-fila li.minha .quem::after { content: "  · você"; color: var(--destaque); font-weight: 500; }
+  ol.lista-fila li.enviando { opacity: .6; }
+  ol.lista-fila .quem { font-weight: 600; display: block; }
+  ol.lista-fila .oque { color: var(--texto-2); font-size: 14px; display: block; }
+
+  nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: flex; gap: 8px; background: rgba(13,12,20,.96);
+        border-top: 1px solid var(--linha); padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); }
+  nav button { flex: 1; height: 50px; border-radius: 12px; border: 0; background: none; color: var(--texto-2); font-weight: 600; }
+  nav button[aria-pressed="true"] { background: var(--painel-2); color: var(--texto); }
+  nav .badge { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px;
+               background: var(--destaque); color: #1a1400; font-size: 13px; margin-left: 6px; }
+
+  /* folha de confirmação */
+  dialog { border: 0; padding: 0; background: transparent; color: var(--texto); max-width: none; width: 100%; margin: auto 0 0; }
+  dialog::backdrop { background: rgba(0,0,0,.6); }
+  .folha { background: var(--painel); border-radius: 20px 20px 0 0; padding: 20px 16px calc(16px + env(safe-area-inset-bottom)); border-top: 1px solid var(--linha); }
+  .folha h2 { margin: 0; font-size: 20px; }
+  .folha p.art { margin: 2px 0 16px; color: var(--texto-2); }
+  .folha label { display: block; font-size: 14px; color: var(--texto-2); margin-bottom: 6px; }
+  .folha .botoes { display: flex; gap: 10px; margin-top: 16px; }
+  .btn { flex: 1; height: 50px; border-radius: 12px; border: 1px solid var(--linha); background: var(--painel-2); font-weight: 600; }
+  .btn.primario { background: var(--destaque); border-color: var(--destaque); color: #1a1400; flex: 2; }
+  .btn:disabled { opacity: .5; }
+  .rotulo-dueto { margin-top: 14px; }
+  .rotulo-dueto small { color: var(--texto-3); }
+  .erro-campo { color: var(--erro); font-size: 14px; margin: 6px 0 0; }
+
+  .aviso { position: fixed; left: 16px; right: 16px; bottom: calc(80px + env(safe-area-inset-bottom)); z-index: 9;
+           background: var(--texto); color: var(--fundo); border-radius: 12px; padding: 12px 14px; font-weight: 600;
+           box-shadow: 0 8px 30px rgba(0,0,0,.5); transform: translateY(20px); opacity: 0; transition: .25s; pointer-events: none; }
+  .aviso.ver { transform: none; opacity: 1; }
+  .aviso.ruim { background: var(--erro); color: #fff; }
+  /* aba reagir */
+  .reagir { padding: 14px 16px; }
+  .agora.vazia { background: var(--painel); }
+  .agora.vazia b { font-size: 16px; font-weight: 500; color: var(--texto-2); }
+  .reagir h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--texto-2); margin: 4px 0 10px; }
+  .emojis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+  .emoji { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 0 10px;
+           border-radius: 16px; border: 1px solid var(--linha); background: var(--painel-2); font-size: 12px; color: var(--texto-2);
+           touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform .08s; }
+  .emoji span { font-size: 34px; line-height: 1; }
+  .emoji:active { transform: scale(.92); background: var(--linha); }
+  .emoji:disabled { opacity: .35; }
+  .voa { position: fixed; z-index: 8; pointer-events: none; font-size: 34px; animation: voa .9s ease-out forwards; }
+  @keyframes voa { to { transform: translateY(-120px) scale(1.4); opacity: 0; } }
+  .dica-reagir { color: var(--texto-3); font-size: 14px; text-align: center; margin: 14px 0 0; }
+  @media (prefers-reduced-motion: reduce) { .voa { display: none; } }
+
+  .offline { background: #3a1f24; color: #ffd2d2; font-size: 14px; padding: 8px 16px; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎤 Karaokê <small id="contagem"></small></h1>
+  <div id="sem-conexao" class="offline" hidden>Sem conexão com o karaokê. Confira se está no mesmo Wi-Fi.</div>
+  <div id="area-busca">
+    <label class="campo"><span aria-hidden="true">🔎</span>
+      <input id="busca" type="search" placeholder="Buscar música ou artista" autocomplete="off" enterkeyhint="search">
+    </label>
+    <div class="linha-filtros">
+      <select id="filtro-artista" class="filtro-artista" aria-label="Filtrar por cantor"></select>
+      <div id="generos" class="generos" role="group" aria-label="Gêneros"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="aba-musicas">
+    <ul id="musicas" class="musicas"></ul>
+    <p id="nada" class="vazio" hidden>Nenhuma música encontrada.</p>
+  </section>
+  <section id="aba-reagir" class="reagir" hidden>
+    <div id="r-agora" class="agora vazia"><b>Ninguém cantando agora</b></div>
+    <h2>Mande uma reação para o telão</h2>
+    <div id="emojis" class="emojis">
+      <button class="emoji" type="button" data-e="👏"><span>👏</span>Palmas</button>
+      <button class="emoji" type="button" data-e="😍"><span>😍</span>Amei</button>
+      <button class="emoji" type="button" data-e="😂"><span>😂</span>Rindo</button>
+      <button class="emoji" type="button" data-e="🔥"><span>🔥</span>Fogo</button>
+      <button class="emoji" type="button" data-e="😬"><span>😬</span>Socorro</button>
+    </div>
+    <p id="dica-reagir" class="dica-reagir">Toque quantas vezes quiser: os emojis sobem na tela da TV.</p>
+  </section>
+  <section id="aba-fila" class="fila" hidden>
+    <div id="agora" class="agora" hidden></div>
+    <ol id="lista-fila" class="lista-fila"></ol>
+    <p id="fila-vazia" class="vazio" hidden>A fila está vazia.<br>Escolha uma música e seja o primeiro!</p>
+  </section>
+</main>
+
+<nav>
+  <button id="tab-musicas" type="button" aria-pressed="true">🎵 Músicas</button>
+  <button id="tab-reagir" type="button" aria-pressed="false">🎤 Reagir</button>
+  <button id="tab-fila" type="button" aria-pressed="false">📋 Fila<span id="badge" class="badge" hidden></span></button>
+</nav>
+
+<dialog id="folha">
+  <form class="folha" method="dialog" id="form-pedido">
+    <h2 id="f-titulo"></h2>
+    <p id="f-artista" class="art"></p>
+    <label for="f-nome">Quem vai cantar?</label>
+    <div class="campo"><input id="f-nome" maxlength="40" autocomplete="nickname" enterkeyhint="send" placeholder="Seu nome"></div>
+    <p id="f-erro" class="erro-campo" hidden>Escreva o nome de quem vai cantar.</p>
+    <label for="f-dueto" class="rotulo-dueto">Dueto? Quem canta junto <small>(opcional)</small></label>
+    <div class="campo"><input id="f-dueto" maxlength="36" autocomplete="off" enterkeyhint="send" placeholder="Nome da outra pessoa"></div>
+    <div class="botoes">
+      <button class="btn" type="button" id="f-cancelar">Cancelar</button>
+      <button class="btn primario" type="submit" id="f-enviar">+ Pôr na fila</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+
+<script src="indice.js"></script>
+<script src="youtube.js" onerror="this.remove()"></script>
+<script src="celular.js"></script>
+</body>
+</html>

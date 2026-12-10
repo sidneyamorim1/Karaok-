@@ -1,0 +1,3 @@
+# Gêneros que entram primeiro nas playlists do YouTube (um por linha, na ordem).
+# Apague a linha quando não precisar mais.
+Rock
