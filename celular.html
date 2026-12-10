@@ -100,16 +100,24 @@
   .reagir { padding: 14px 16px; }
   .agora.vazia { background: var(--painel); }
   .agora.vazia b { font-size: 16px; font-weight: 500; color: var(--texto-2); }
-  .reagir h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--texto-2); margin: 4px 0 10px; }
-  .emojis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+  .reagir h2 { font-size: 13px; text-align: left; text-transform: uppercase; letter-spacing: .08em; color: var(--texto-2); margin: 4px 0 10px; }
+  .emojis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 18px; }
+  .emojis.zueira .emoji { border-color: rgba(255,107,107,.25); }
   .emoji { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 0 10px;
-           border-radius: 16px; border: 1px solid var(--linha); background: var(--painel-2); font-size: 12px; color: var(--texto-2);
+           border-radius: 16px; border: 1px solid var(--linha); background: var(--painel-2); font-size: 11px; color: var(--texto-2); text-align: center; line-height: 1.15;
            touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: transform .08s; }
-  .emoji span { font-size: 34px; line-height: 1; }
+  .emoji span { font-size: 32px; line-height: 1; }
   .emoji:active { transform: scale(.92); background: var(--linha); }
   .emoji:disabled { opacity: .35; }
   .voa { position: fixed; z-index: 8; pointer-events: none; font-size: 34px; animation: voa .9s ease-out forwards; }
   @keyframes voa { to { transform: translateY(-120px) scale(1.4); opacity: 0; } }
+  .frases { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .frase { border-radius: 999px; border: 1px solid rgba(255,200,61,.35); background: rgba(255,200,61,.1); color: var(--texto);
+           padding: 10px 14px; font-weight: 650; font-size: 15px; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+  .frase.zoa { border-color: rgba(255,107,107,.35); background: rgba(255,107,107,.1); }
+  .frase:active { transform: scale(.94); }
+  .frase:disabled { opacity: .35; }
+  .voa.txt { font-size: 18px; font-weight: 800; white-space: nowrap; color: var(--destaque); }
   .dica-reagir { color: var(--texto-3); font-size: 14px; text-align: center; margin: 14px 0 0; }
   @media (prefers-reduced-motion: reduce) { .voa { display: none; } }
 
@@ -138,15 +146,41 @@
   </section>
   <section id="aba-reagir" class="reagir" hidden>
     <div id="r-agora" class="agora vazia"><b>Ninguém cantando agora</b></div>
-    <h2>Mande uma reação para o telão</h2>
-    <div id="emojis" class="emojis">
-      <button class="emoji" type="button" data-e="👏"><span>👏</span>Palmas</button>
-      <button class="emoji" type="button" data-e="😍"><span>😍</span>Amei</button>
-      <button class="emoji" type="button" data-e="😂"><span>😂</span>Rindo</button>
-      <button class="emoji" type="button" data-e="🔥"><span>🔥</span>Fogo</button>
-      <button class="emoji" type="button" data-e="😬"><span>😬</span>Socorro</button>
+    <div id="emojis">
+      <h2>👏 Aplausos</h2>
+      <div class="emojis">
+        <button class="emoji" type="button" data-e="👏"><span>👏</span>Palmas</button>
+        <button class="emoji" type="button" data-e="😍"><span>😍</span>Amei</button>
+        <button class="emoji" type="button" data-e="🔥"><span>🔥</span>Fogo</button>
+        <button class="emoji" type="button" data-e="🤩"><span>🤩</span>Ídolo</button>
+      </div>
+      <h2>🍅 Zueira</h2>
+      <div class="emojis zueira">
+        <button class="emoji" type="button" data-e="🍅"><span>🍅</span>Tomate</button>
+        <button class="emoji" type="button" data-e="👎"><span>👎</span>Vaia</button>
+        <button class="emoji" type="button" data-e="😂"><span>😂</span>Rindo</button>
+        <button class="emoji" type="button" data-e="🤡"><span>🤡</span>Palhaço</button>
+        <button class="emoji" type="button" data-e="🥱"><span>🥱</span>Sono</button>
+        <button class="emoji" type="button" data-e="🐔"><span>🐔</span>Desafinou</button>
+        <button class="emoji" type="button" data-e="🙉"><span>🙉</span>Meus ouvidos</button>
+        <button class="emoji" type="button" data-e="💩"><span>💩</span>Ruim</button>
+      </div>
+      <h2>💬 Frases</h2>
+      <div class="frases">
+        <button class="frase" type="button" data-e="f:arrasou">🔥 Arrasou!</button>
+        <button class="frase" type="button" data-e="f:quevoz">🎶 Que voz!</button>
+        <button class="frase" type="button" data-e="f:amei">😍 Amei!</button>
+        <button class="frase" type="button" data-e="f:bis">🔁 Bis!</button>
+        <button class="frase" type="button" data-e="f:idolo">🙌 Meu ídolo!</button>
+        <button class="frase" type="button" data-e="f:patrao">👑 Esse é meu patrão!</button>
+        <button class="frase" type="button" data-e="f:freddie">🎸 Vai meu Freddie Mercury!</button>
+        <button class="frase zoa" type="button" data-e="f:saidai">🚪 Sai daí!</button>
+        <button class="frase zoa" type="button" data-e="f:microfone">🎤 Alguém tira o microfone dessa pessoa!</button>
+        <button class="frase zoa" type="button" data-e="f:franguinho">🐔 Sai franguinho!</button>
+        <button class="frase zoa" type="button" data-e="f:porco">🐷 Parece um porco parindo!</button>
+      </div>
     </div>
-    <p id="dica-reagir" class="dica-reagir">Toque quantas vezes quiser: os emojis sobem na tela da TV.</p>
+    <p id="dica-reagir" class="dica-reagir">Toque quantas vezes quiser: os emojis aparecem na tela da TV. O 🍅 acerta a tela!</p>
   </section>
   <section id="aba-fila" class="fila" hidden>
     <div id="agora" class="agora" hidden></div>

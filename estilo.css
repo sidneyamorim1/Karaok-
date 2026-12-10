@@ -536,3 +536,69 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
 }
 .nota-reacoes { margin: -.4em 0 1em; color: var(--texto-2); font-size: clamp(15px, 1.6vw, 22px); }
 .nota-reacoes[hidden] { display: none; }
+
+/* vaia: o polegar desce balançando em vez de subir */
+.reacao.vaia { bottom: auto; top: -10vh; animation-name: vaia-descer; }
+@keyframes vaia-descer {
+  0%   { transform: translate(0, 0) scale(.4) rotate(0); opacity: 0; }
+  12%  { transform: translate(0, 8vh) scale(1.1) rotate(-12deg); opacity: 1; }
+  40%  { transform: translate(var(--balanco), 32vh) rotate(12deg); }
+  70%  { transform: translate(calc(var(--balanco) * -.6), 58vh) rotate(-10deg); opacity: .95; }
+  100% { transform: translate(0, 85vh) rotate(8deg); opacity: 0; }
+}
+/* tomate: voa até o ponto e estoura */
+.tomate {
+  position: absolute; left: var(--x); top: var(--y); font-size: 64px; line-height: 1; translate: -50% -50%;
+  animation: tomate-voar .52s cubic-bezier(.3,.1,.6,1) forwards; filter: drop-shadow(0 6px 10px rgba(0,0,0,.5));
+}
+@keyframes tomate-voar {
+  from { transform: translate(var(--de), 80vh) scale(.5) rotate(0); }
+  to   { transform: translate(0, 0) scale(1.5) rotate(540deg); }
+}
+.splat {
+  position: absolute; width: var(--tam); height: var(--tam); translate: -50% -50%; rotate: var(--giro);
+  background:
+    radial-gradient(circle at 50% 50%, #e8322a 0 32%, transparent 33%),
+    radial-gradient(circle at 22% 30%, #d4241c 0 11%, transparent 12%),
+    radial-gradient(circle at 80% 26%, #d4241c 0 9%, transparent 10%),
+    radial-gradient(circle at 76% 78%, #c81f18 0 12%, transparent 13%),
+    radial-gradient(circle at 24% 74%, #e8322a 0 8%, transparent 9%),
+    radial-gradient(circle at 50% 8%, #c81f18 0 6%, transparent 7%),
+    radial-gradient(circle at 93% 55%, #e8322a 0 5%, transparent 6%),
+    radial-gradient(circle at 8% 52%, #c81f18 0 5%, transparent 6%),
+    radial-gradient(circle at 44% 44%, #ffb199 0 3%, transparent 4%),
+    radial-gradient(circle at 58% 56%, #ffd5a0 0 2.5%, transparent 3.5%);
+  filter: drop-shadow(0 3px 6px rgba(0,0,0,.45));
+  animation: splat 3.2s ease-out forwards;
+}
+.splat::after {  /* escorrendo */
+  content: ""; position: absolute; left: 46%; top: 55%; width: 9%; height: 0; border-radius: 0 0 40px 40px;
+  background: #c81f18; animation: escorrer 3s ease-in forwards;
+}
+@keyframes splat {
+  0% { transform: scale(.2); opacity: 1; } 8% { transform: scale(1.15); } 14% { transform: scale(1); }
+  75% { opacity: 1; } 100% { transform: scale(1) translateY(12px); opacity: 0; }
+}
+@keyframes escorrer { 10% { height: 0; } 100% { height: 45%; } }
+
+/* frases da plateia: balão de fala */
+.balao {
+  position: absolute; max-width: 40vw; padding: .45em .8em; border-radius: 22px; rotate: var(--giro);
+  background: #fff; color: #17121f; font-weight: 900; font-size: clamp(22px, 3.4vw, 52px); line-height: 1.1;
+  text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.45), inset 0 0 0 4px var(--destaque);
+  animation: balao 3.3s cubic-bezier(.2,.8,.3,1) forwards;
+}
+.balao::after {  /* rabinho do balão */
+  content: ""; position: absolute; left: 22%; bottom: -16px; border: 10px solid transparent;
+  border-top: 14px solid #fff; border-bottom: 0;
+}
+.balao.zoa { background: #ff5a4f; color: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.45), inset 0 0 0 4px #ffd24a; }
+.balao.zoa::after { border-top-color: #ff5a4f; }
+@keyframes balao {
+  0%   { transform: scale(0); opacity: 0; }
+  10%  { transform: scale(1.18); opacity: 1; }
+  16%  { transform: scale(.95); }
+  22%  { transform: scale(1); }
+  75%  { transform: translateY(-4vh); opacity: 1; }
+  100% { transform: translateY(-12vh) scale(.9); opacity: 0; }
+}

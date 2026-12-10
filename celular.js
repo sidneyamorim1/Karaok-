@@ -146,13 +146,14 @@
   // ------------------------------------------------------------ reações (sobem na tela da TV)
   let tUltimaReacao = 0;
   $("#emojis").addEventListener("click", async (e) => {
-    const b = e.target.closest(".emoji");
+    const b = e.target.closest(".emoji, .frase");
     if (!b || b.disabled) return;
     const agora = Date.now();
     if (agora - tUltimaReacao < 250) return;  // sem metralhadora
     tUltimaReacao = agora;
     const r = b.getBoundingClientRect(), voa = document.createElement("span");
-    voa.className = "voa"; voa.textContent = b.dataset.e;
+    const frase = b.classList.contains("frase");
+    voa.className = frase ? "voa txt" : "voa"; voa.textContent = frase ? b.textContent : b.dataset.e;
     voa.style.left = r.left + r.width / 2 - 17 + "px"; voa.style.top = r.top + "px";
     document.body.appendChild(voa);
     setTimeout(() => voa.remove(), 1000);
@@ -194,7 +195,7 @@
     $("#r-agora").innerHTML = ag
       ? `<small>Cantando agora</small><b>${escapar(ag.cantor || "Sem nome")}</b><span>${escapar(ag.titulo)} — ${escapar(ag.artista)}</span>`
       : "<b>Ninguém cantando agora. Quando a próxima música começar, mande sua reação aqui!</b>";
-    document.querySelectorAll(".emoji").forEach((b) => { b.disabled = !ag; });
+    document.querySelectorAll(".emoji, .frase").forEach((b) => { b.disabled = !ag; });
     $("#dica-reagir").hidden = !ag;
     $("#agora").hidden = !ag;
     if (ag) $("#agora").innerHTML = `<small>Cantando agora</small><b>${escapar(ag.cantor || "Sem nome")}</b><span>${escapar(ag.titulo)} — ${escapar(ag.artista)}</span>`;

@@ -30,8 +30,11 @@ $script:pedidos = New-Object System.Collections.ArrayList
 $script:contador = 0
 $script:eventos = New-Object System.Collections.ArrayList
 $script:contadorEventos = 0
-# so estes passam (a mesma lista no servidor.py e no celular.js): palmas, apaixonado, rindo, fogo, careta
-$reacoes = @(0x1F44F, 0x1F60D, 0x1F602, 0x1F525, 0x1F62C) | ForEach-Object { [char]::ConvertFromUtf32($_) }
+# so estes passam (a mesma lista no servidor.py e no celular.js)
+# aplausos: palmas, apaixonado, fogo, estrela; zueira: tomate, vaia, rindo, palhaco, sono, galinha, macaco surdo, coco
+$reacoes = @(0x1F44F, 0x1F60D, 0x1F525, 0x1F929, 0x1F345, 0x1F44E, 0x1F602, 0x1F921, 0x1F971, 0x1F414, 0x1F649, 0x1F4A9) | ForEach-Object { [char]::ConvertFromUtf32($_) }
+# frases (o texto fica no app.js e no celular.html)
+$reacoes += @("f:arrasou", "f:quevoz", "f:amei", "f:bis", "f:idolo", "f:patrao", "f:freddie", "f:saidai", "f:microfone", "f:franguinho", "f:porco")
 $script:filaPublicada = $utf8.GetBytes('{"fila":[],"agora":null}')
 
 function IpDaRede {

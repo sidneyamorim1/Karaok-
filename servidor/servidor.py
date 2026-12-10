@@ -30,7 +30,10 @@ SESSAO = secrets.token_hex(4)
 MAX_PEDIDOS = 500
 MAX_EVENTOS = 300
 # só estes passam (a mesma lista no celular.js e no servidor.ps1)
-REACOES = {"👏", "😍", "😂", "🔥", "😬"}
+# aplausos: 👏 😍 🔥 🤩 · zueira: 🍅 👎 😂 🤡 🥱 🐔 🙉 💩
+REACOES = {"👏", "😍", "🔥", "🤩", "🍅", "👎", "😂", "🤡", "🥱", "🐔", "🙉", "💩",
+           # frases (o texto fica no app.js e no celular.html)
+           "f:arrasou", "f:quevoz", "f:amei", "f:bis", "f:idolo", "f:patrao", "f:freddie", "f:saidai", "f:microfone", "f:franguinho", "f:porco"}
 
 trava = threading.Lock()
 pedidos = []          # [{"n", "id", "cantor"}]

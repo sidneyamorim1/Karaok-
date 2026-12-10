@@ -340,8 +340,8 @@
     $("#cartao-btn").textContent = "▶ Começar";
     $("#cartao-dica").textContent = "Enter para começar";
     elCartao.hidden = false;
-    // da fila, no telão já liberado: contagem regressiva e começa sozinha
-    if (daFila && telaoAtivo) iniciarContagem(item, m);
+    // no telão já liberado: contagem regressiva e começa sozinha (da fila ou "Cantar agora")
+    if (telaoAtivo) iniciarContagem(item, m, daFila);
     $("#cartao-btn").focus();
     estadoTelao();
   }
@@ -350,11 +350,11 @@
   const CONTAGEM_FILA = 10;  // segundos
   let contagemFim = 0, timerContagem = 0;
   const elAnel = $("#cartao-anel"), elAnelProg = $("#anel-progresso");
-  function iniciarContagem(item, m) {
+  function iniciarContagem(item, m, daFila) {
     elCartao.classList.add("contando");
     elAnel.hidden = false;
     $("#cartao-seguir").hidden = false;
-    $("#cartao-rotulo").textContent = "A próxima música começa em";
+    $("#cartao-rotulo").textContent = daFila ? "A próxima música começa em" : "A música começa em";
     $("#cartao-musica").textContent = `${m.titulo} — ${m.artista}`;
     $("#cartao-cantor").textContent = item.cantor || "Sem nome";
     $("#cartao-btn").textContent = "▶ Começar agora";
@@ -831,8 +831,11 @@
     const cantor = atual.cantor || "Sem nome";
     const pct = (x) => Math.round(x * 100) + "%";
     elNota.classList.toggle("sem-voz", !!r.semVoz);
-    $("#nota-reacoes").hidden = !reacoesMusica;
-    $("#nota-reacoes").textContent = `💖 ${reacoesMusica} ${reacoesMusica === 1 ? "reação" : "reações"} da plateia`;
+    $("#nota-reacoes").hidden = !reacoesMusica && !zoeirasMusica;
+    $("#nota-reacoes").textContent = [
+      reacoesMusica ? `💖 ${reacoesMusica} ${reacoesMusica === 1 ? "aplauso" : "aplausos"}` : "",
+      zoeirasMusica ? `🍅 ${zoeirasMusica} ${zoeirasMusica === 1 ? "zoeira" : "zoeiras"}` : "",
+    ].filter(Boolean).join(" · ") + " da plateia";
     if (r.semVoz) {
       $("#nota-cantor").textContent = cantor;
       $("#nota-numero").textContent = "🎤";
@@ -898,24 +901,64 @@
   const elResumo = $("#resumo");
   const daNoite = (lista) => lista.filter((x) => Date.now() - x.em < NOITE);
   function registrarHistorico() {
-    reacoesMusica = 0;
+    reacoesMusica = 0; zoeirasMusica = 0;
     if (!atual) return;
     const h = daNoite(ler("historico", []));
     histEm = Date.now();
-    h.push({ cantor: atual.cantor || "", id: atual.musica.id, titulo: atual.musica.titulo, artista: atual.musica.artista, em: histEm, reacoes: 0 });
+    h.push({ cantor: atual.cantor || "", id: atual.musica.id, titulo: atual.musica.titulo, artista: atual.musica.artista, em: histEm, reacoes: 0, zoeiras: 0 });
     guardar("historico", h.slice(-500));
   }
 
   // ------------------------------------------------------------ reações da plateia (pelo celular)
   // O notebook busca no servidor e manda para o telão, que solta os emojis subindo pela tela.
   const elReacoes = $("#reacoes");
-  let reacoesMusica = 0, histEm = 0, tSalvarReacoes = 0;
+  let reacoesMusica = 0, zoeirasMusica = 0, histEm = 0, tSalvarReacoes = 0;
+  const APLAUSOS = new Set(["👏", "😍", "🔥", "🤩", "f:arrasou", "f:quevoz", "f:amei", "f:bis", "f:idolo", "f:patrao", "f:freddie"]);  // o resto é zueira (tomate, vaia, palhaço…)
+  const FRASES = { "f:arrasou": "🔥 Arrasou!", "f:quevoz": "🎶 Que voz!", "f:amei": "😍 Amei!", "f:bis": "🔁 Bis!", "f:idolo": "🙌 Meu ídolo!", "f:patrao": "👑 Esse é meu patrão!", "f:freddie": "🎸 Vai meu Freddie Mercury!", "f:saidai": "🚪 Sai daí!", "f:microfone": "🎤 Alguém tira o microfone dessa pessoa!", "f:franguinho": "🐔 Sai franguinho!", "f:porco": "🐷 Parece um porco parindo!" };
+  // frase: balão de fala que pula num ponto da tela e sobe
+  function balao(id) {
+    if (elReacoes.querySelectorAll(".balao").length >= 6) return;
+    const b = document.createElement("span");
+    b.className = "balao" + (APLAUSOS.has(id) ? "" : " zoa");
+    b.textContent = FRASES[id];
+    b.style.left = (8 + Math.random() * 62) + "%";
+    b.style.top = (14 + Math.random() * 50) + "%";
+    b.style.setProperty("--giro", ((Math.random() - 0.5) * 14).toFixed(1) + "deg");
+    elReacoes.appendChild(b);
+    setTimeout(() => b.remove(), 3300);
+  }
+
+  // 🍅 é atirado: voa de baixo até um ponto da tela e estoura, deixando a mancha por um tempo
+  function tomate() {
+    if (elReacoes.querySelectorAll(".splat").length >= 10) return;
+    const x = 10 + Math.random() * 80, y = 15 + Math.random() * 55;
+    const t = document.createElement("span");
+    t.className = "tomate";
+    t.textContent = "🍅";
+    t.style.setProperty("--x", x + "%");
+    t.style.setProperty("--y", y + "%");
+    t.style.setProperty("--de", ((Math.random() - 0.5) * 40).toFixed(1) + "vw");
+    elReacoes.appendChild(t);
+    setTimeout(() => {
+      t.remove();
+      const s = document.createElement("span");
+      s.className = "splat";
+      s.style.left = x + "%"; s.style.top = y + "%";
+      s.style.setProperty("--giro", Math.round(Math.random() * 360) + "deg");
+      s.style.setProperty("--tam", Math.round(110 + Math.random() * 90) + "px");
+      elReacoes.appendChild(s);
+      setTimeout(() => s.remove(), 3200);
+    }, 520);
+  }
+
   function mostrarReacoes(lista) {
     if (!telaPalco.classList.contains("ativa")) return;  // só durante a música
     for (const emoji of lista.slice(0, 15)) {
+      if (emoji === "🍅") { tomate(); continue; }
+      if (FRASES[emoji]) { balao(emoji); continue; }
       if (elReacoes.childElementCount >= 60) break;      // chuva demais atrapalha a letra
       const el = document.createElement("span");
-      el.className = "reacao";
+      el.className = "reacao" + (emoji === "👎" ? " vaia" : "");
       el.textContent = emoji;
       const dur = 3.2 + Math.random() * 1.6;
       el.style.setProperty("--x", (4 + Math.random() * 88).toFixed(1) + "%");
@@ -927,11 +970,11 @@
       setTimeout(() => el.remove(), (dur + 0.6) * 1000);
     }
     if (!atual || !elCartao.hidden || !histEm) return;  // só conta com a música rolando
-    reacoesMusica += lista.length;
+    for (const e of lista) { if (APLAUSOS.has(e)) reacoesMusica++; else zoeirasMusica++; }
     clearTimeout(tSalvarReacoes);
     tSalvarReacoes = setTimeout(() => {
       const h = ler("historico", []), x = h.find((y) => y.em === histEm);
-      if (x) { x.reacoes = reacoesMusica; guardar("historico", h); }
+      if (x) { x.reacoes = reacoesMusica; x.zoeiras = zoeirasMusica; guardar("historico", h); }
     }, 800);
   }
 
@@ -974,8 +1017,18 @@
       c.n += x.reacoes; plateia.set(k, c);
     }
     const fav = [...plateia.values()].sort((a, b) => b.n - a.n)[0];
-    $("#resumo-plateia").innerHTML = fav ? `<b>${escapar(fav.nome)}</b><span>${fav.n} ${fav.n === 1 ? "reação" : "reações"} pelo celular</span>` : "";
+    $("#resumo-plateia").innerHTML = fav ? `<b>${escapar(fav.nome)}</b><span>${fav.n} ${fav.n === 1 ? "aplauso" : "aplausos"} pelo celular</span>` : "";
     $("#resumo-plateia-bloco").hidden = !fav;
+
+    // mais zoado: quem levou mais tomate, vaia e companhia (tudo na brincadeira)
+    const zoados = new Map();
+    for (const x of h) if (x.zoeiras && x.cantor) {
+      const k = normalizar(x.cantor), c = zoados.get(k) || { nome: x.cantor, n: 0 };
+      c.n += x.zoeiras; zoados.set(k, c);
+    }
+    const zoado = [...zoados.values()].sort((a, b) => b.n - a.n)[0];
+    $("#resumo-zoado").innerHTML = zoado ? `<b>${escapar(zoado.nome)}</b><span>${zoado.n} ${zoado.n === 1 ? "tomate, vaia e afins" : "tomates, vaias e afins"} 🍅</span>` : "";
+    $("#resumo-zoado-bloco").hidden = !zoado;
 
     const duetos = h.filter((x) => pessoas(x.cantor).length > 1).length;
     $("#resumo-numeros").textContent = !h.length && !podio.length
