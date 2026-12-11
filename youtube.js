@@ -1,6 +1,6 @@
 window.KARAOKE_YOUTUBE = {
- "atualizado_em": "2026-12-11T15:46",
- "pendentes": 469,
+ "atualizado_em": "2026-12-11T18:06",
+ "pendentes": 467,
  "playlists": {
   "POP": "PLVfkS3wiWp7Q",
   "Internacional": "PLevj16tg7u5Q",
@@ -2185,6 +2185,18 @@ window.KARAOKE_YOUTUBE = {
    "artista": "Beth Carvalho",
    "titulo": "Andança",
    "video": "L2_DYOwdu8c"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Martinho da Vila",
+   "titulo": "Mulheres",
+   "video": "8yVx9M6B3a0"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Martinho da Vila",
+   "titulo": "Canta, Canta, Minha Gente",
+   "video": "zERuZ39MjB8"
   },
   {
    "genero": "Rock",
