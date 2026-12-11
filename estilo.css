@@ -533,7 +533,7 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
 /* ---------- reações da plateia ---------- */
 .reacoes { position: absolute; inset: 0; z-index: 6; pointer-events: none; overflow: hidden; }
 .reacao {
-  position: absolute; bottom: -10vh; left: var(--x); font-size: var(--tam, 56px); line-height: 1;
+  position: absolute; bottom: -10vh; left: var(--x); font-size: clamp(56px, 9vh, 130px); line-height: 1;  /* sempre o mesmo tamanho */
   animation: reacao-subir var(--dur, 4s) cubic-bezier(.25,.6,.4,1) forwards;
   filter: drop-shadow(0 4px 12px rgba(0,0,0,.5)); will-change: transform, opacity;
 }
@@ -558,7 +558,7 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
 }
 /* tomate: voa até o ponto e estoura */
 .tomate {
-  position: absolute; left: var(--x); top: var(--y); font-size: 64px; line-height: 1; translate: -50% -50%;
+  position: absolute; left: var(--x); top: var(--y); font-size: clamp(64px, 10vh, 140px); line-height: 1; translate: -50% -50%;
   animation: tomate-voar .52s cubic-bezier(.3,.1,.6,1) forwards; filter: drop-shadow(0 6px 10px rgba(0,0,0,.5));
 }
 @keyframes tomate-voar {
@@ -566,7 +566,7 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
   to   { transform: translate(0, 0) scale(1.5) rotate(540deg); }
 }
 .splat {
-  position: absolute; width: var(--tam); height: var(--tam); translate: -50% -50%; rotate: var(--giro);
+  position: absolute; width: 16vh; height: 16vh; translate: -50% -50%; rotate: var(--giro);
   background:
     radial-gradient(circle at 50% 50%, #e8322a 0 32%, transparent 33%),
     radial-gradient(circle at 22% 30%, #d4241c 0 11%, transparent 12%),
@@ -591,24 +591,25 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
 }
 @keyframes escorrer { 10% { height: 0; } 100% { height: 45%; } }
 
-/* frases da plateia: balão de fala */
-.balao {
-  position: absolute; max-width: 40vw; padding: .45em .8em; border-radius: 22px; rotate: var(--giro);
-  background: #fff; color: #17121f; font-weight: 900; font-size: clamp(22px, 3.4vw, 52px); line-height: 1.1;
-  text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.45), inset 0 0 0 4px var(--destaque);
-  animation: balao 3.3s cubic-bezier(.2,.8,.3,1) forwards;
+/* frases prontas da plateia: barra no rodapé, as frases correm da direita para a esquerda */
+.faixa-frases {
+  position: absolute; left: 0; right: 0; bottom: 0; height: clamp(44px, 7.5vh, 110px); overflow: hidden;
+  background: linear-gradient(rgba(7,6,11,.55), rgba(7,6,11,.88)); border-top: 3px solid var(--destaque);
+  opacity: 0; transform: translateY(100%); transition: opacity .35s, transform .35s;
 }
-.balao::after {  /* rabinho do balão */
-  content: ""; position: absolute; left: 22%; bottom: -16px; border: 10px solid transparent;
-  border-top: 14px solid #fff; border-bottom: 0;
+.faixa-frases.ligada { opacity: 1; transform: none; }
+.frase {
+  position: absolute; left: 0; top: 50%; margin-top: -.68em; white-space: nowrap;
+  padding: .12em .7em; border-radius: 999px; background: #fff; color: #17121f;
+  font-weight: 900; font-size: clamp(22px, 4.4vh, 66px); line-height: 1.1;
+  box-shadow: inset 0 0 0 3px var(--destaque); will-change: transform;
 }
-.balao.zoa { background: #ff5a4f; color: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.45), inset 0 0 0 4px #ffd24a; }
-.balao.zoa::after { border-top-color: #ff5a4f; }
+.frase.zoa { background: #ff5a4f; color: #fff; box-shadow: inset 0 0 0 3px #ffd24a; }
 /* mensagem escrita no celular: faixa no alto da tela (longe da letra), roxa, parada para dar tempo de ler */
 .recados { position: absolute; top: 2.5vh; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 1vh; }
 .recado {
   max-width: 70vw; padding: .35em .9em; border-radius: 999px; background: rgba(124,92,255,.94); color: #fff;
-  font-weight: 800; font-size: clamp(18px, 2.4vw, 38px); line-height: 1.15; text-align: center; overflow-wrap: anywhere;
+  font-weight: 800; font-size: clamp(20px, 5vh, 72px); line-height: 1.15; text-align: center; overflow-wrap: anywhere;
   box-shadow: 0 8px 24px rgba(0,0,0,.45), inset 0 0 0 3px #c9b8ff; animation: recado 6s ease forwards;
 }
 @keyframes recado {
@@ -618,11 +619,4 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
   88%  { opacity: 1; }
   100% { transform: translateY(-14px); opacity: 0; }
 }
-@keyframes balao {
-  0%   { transform: scale(0); opacity: 0; }
-  10%  { transform: scale(1.18); opacity: 1; }
-  16%  { transform: scale(.95); }
-  22%  { transform: scale(1); }
-  75%  { transform: translateY(-4vh); opacity: 1; }
-  100% { transform: translateY(-12vh) scale(.9); opacity: 0; }
-}
+

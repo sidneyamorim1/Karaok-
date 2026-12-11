@@ -745,7 +745,10 @@
   $("#btn-letra-menos").addEventListener("click", () => ajustarOffset(-0.1));
   $("#btn-letra-mais").addEventListener("click", () => ajustarOffset(0.1));
 
+  // No app do Mac, a tela cheia é a da janela (pedida ao app): a do WebKit encolhia os efeitos e travava o app.
+  const appMac = window.webkit?.messageHandlers?.karaoke;
   function telaCheia() {
+    if (appMac) { appMac.postMessage("telacheia"); return; }
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
     else document.documentElement.requestFullscreen().catch(() => {});
   }
@@ -915,17 +918,43 @@
   let reacoesMusica = 0, zoeirasMusica = 0, histEm = 0, tSalvarReacoes = 0;
   const APLAUSOS = new Set(["👏", "😍", "🔥", "🤩", "f:arrasou", "f:quevoz", "f:amei", "f:bis", "f:idolo", "f:patrao", "f:freddie"]);  // o resto é zueira (tomate, vaia, palhaço…)
   const FRASES = { "f:arrasou": "🔥 Arrasou!", "f:quevoz": "🎶 Que voz!", "f:amei": "😍 Amei!", "f:bis": "🔁 Bis!", "f:idolo": "🙌 Meu ídolo!", "f:patrao": "👑 Esse é meu patrão!", "f:freddie": "🎸 Vai meu Freddie Mercury!", "f:saidai": "🚪 Sai daí!", "f:microfone": "🎤 Alguém tira o microfone dessa pessoa!", "f:franguinho": "🐔 Sai franguinho!", "f:porco": "🐷 Parece um porco parindo!" };
-  // frase: balão de fala que pula num ponto da tela e sobe
+  // frase pronta: corre numa barra no rodapé do telão (da direita para a esquerda), uma atrás da outra.
+  // A barra só aparece enquanto tem frase passando; até 15 esperando a vez.
+  const frasesEspera = [];
+  let elFaixa = null, faixaLivreEm = 0, tFaixa = 0, tSumirFaixa = 0;
   function balao(id) {
-    if (elReacoes.querySelectorAll(".balao").length >= 6) return;
+    if (frasesEspera.length < 15) frasesEspera.push(id);
+    soltarFrases();
+  }
+  function soltarFrases() {
+    if (!elFaixa) {
+      elFaixa = document.createElement("div");
+      elFaixa.className = "faixa-frases";
+      elReacoes.appendChild(elFaixa);
+    }
+    clearTimeout(tFaixa);
+    if (!frasesEspera.length) return;
+    const agora = performance.now();
+    if (agora < faixaLivreEm) { tFaixa = setTimeout(soltarFrases, faixaLivreEm - agora); return; }
+    const id = frasesEspera.shift();
     const b = document.createElement("span");
-    b.className = "balao" + (APLAUSOS.has(id) ? "" : " zoa");
+    b.className = "frase" + (APLAUSOS.has(id) ? "" : " zoa");
     b.textContent = FRASES[id];
-    b.style.left = (8 + Math.random() * 62) + "%";
-    b.style.top = (14 + Math.random() * 50) + "%";
-    b.style.setProperty("--giro", ((Math.random() - 0.5) * 14).toFixed(1) + "deg");
-    elReacoes.appendChild(b);
-    setTimeout(() => b.remove(), 3300);
+    elFaixa.appendChild(b);
+    elFaixa.classList.add("ligada");
+    clearTimeout(tSumirFaixa);
+    const largura = elFaixa.clientWidth, w = b.offsetWidth;
+    const velocidade = Math.max(220, largura / 7);          // px por segundo: atravessa a tela em ~7 s
+    const duracao = (largura + w) / velocidade * 1000;
+    b.animate([{ transform: `translateX(${largura}px)` }, { transform: `translateX(${-w}px)` }],
+              { duration: duracao, easing: "linear", fill: "forwards" })
+      .finished.then(() => {
+        b.remove();
+        if (!elFaixa.childElementCount && !frasesEspera.length)
+          tSumirFaixa = setTimeout(() => elFaixa.classList.remove("ligada"), 400);
+      });
+    faixaLivreEm = agora + (w + largura * 0.04) / velocidade * 1000;   // a próxima entra logo atrás
+    if (frasesEspera.length) tFaixa = setTimeout(soltarFrases, faixaLivreEm - agora);
   }
 
   // mensagem escrita no celular: entra numa faixa no alto da tela, longe da letra (no meio e embaixo).
@@ -968,7 +997,6 @@
       s.className = "splat";
       s.style.left = x + "%"; s.style.top = y + "%";
       s.style.setProperty("--giro", Math.round(Math.random() * 360) + "deg");
-      s.style.setProperty("--tam", Math.round(110 + Math.random() * 90) + "px");
       elReacoes.appendChild(s);
       setTimeout(() => s.remove(), 3200);
     }, 520);
@@ -987,7 +1015,6 @@
       const dur = 3.2 + Math.random() * 1.6;
       el.style.setProperty("--x", (4 + Math.random() * 88).toFixed(1) + "%");
       el.style.setProperty("--balanco", ((Math.random() - 0.5) * 12).toFixed(1) + "vw");
-      el.style.setProperty("--tam", Math.round(44 + Math.random() * 36) + "px");
       el.style.setProperty("--dur", dur.toFixed(2) + "s");
       el.style.animationDelay = (Math.random() * 0.4).toFixed(2) + "s";
       elReacoes.appendChild(el);
@@ -1308,7 +1335,7 @@
     if (telaoAtivo) return;
     telaoAtivo = true;
     $("#telao-ativar").hidden = true;
-    document.documentElement.requestFullscreen().catch(() => {});
+    if (!appMac) document.documentElement.requestFullscreen().catch(() => {});
     // o notebook pediu uma música / começar a fila antes de o telão existir
     const pendente = ler("telaoPendente", null);
     guardar("telaoPendente", null);
@@ -1417,7 +1444,7 @@
     if (podeTocarSozinho()) {
       ativarTelao();  // sem tela de ativação: a música pedida no notebook já entra com a contagem
       // tela cheia ainda precisa de um clique (ou F): qualquer clique no telão a liga
-      document.addEventListener("click", () => { if (!document.fullscreenElement) telaCheia(); });
+      if (!appMac) document.addEventListener("click", () => { if (!document.fullscreenElement) telaCheia(); });
     } else {
       $("#telao-ativar").hidden = false;
     }
