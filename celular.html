@@ -24,6 +24,7 @@
   header { position: sticky; top: 0; z-index: 5; background: rgba(13,12,20,.94); backdrop-filter: blur(10px);
            -webkit-backdrop-filter: blur(10px); padding: calc(12px + env(safe-area-inset-top)) 16px 10px; border-bottom: 1px solid var(--linha); }
   h1 { font-size: 20px; margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
+  h1 .por { font-size: 12px; font-weight: 600; letter-spacing: .03em; color: var(--texto-3); }
   h1 small { font-size: 13px; font-weight: 500; color: var(--texto-2); margin-left: auto; }
   .campo { display: flex; align-items: center; gap: 8px; background: var(--painel-2); border: 1px solid var(--linha);
            border-radius: 12px; padding: 0 12px; height: 46px; }
@@ -126,7 +127,7 @@
 </head>
 <body>
 <header>
-  <h1>🎤 Karaokê <small id="contagem"></small></h1>
+  <h1>🎤 Karaokê <span class="por">por @sidneyamorim</span> <small id="contagem"></small></h1>
   <div id="sem-conexao" class="offline" hidden>Sem conexão com o karaokê. Confira se está no mesmo Wi-Fi.</div>
   <div id="area-busca">
     <label class="campo"><span aria-hidden="true">🔎</span>

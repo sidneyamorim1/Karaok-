@@ -4,7 +4,8 @@ dentro do player, e recebe os pedidos de música feitos pelo celular (mesmo Wi-F
 Suporta Range (pular para um ponto da música). Iniciado pelo atalho "Abrir Karaokê (Mac).command".
 
 API do celular (a mesma no servidor.ps1 do Windows e no app do Mac):
-  GET  /api/info              {"celular": "http://IP:porta/celular.html" ou null, "sessao": "..."}
+  GET  /api/info              {"celular": "http://karaoke.local/celular.html" (ou com o IP) ou null,
+                               "celular_ip": "http://IP:porta/celular.html" ou null, "sessao": "..."}
   POST /api/pedido            {"id": "...", "cantor": "..."}  -> {"ok": true, "n": N, "sessao": "..."}
   GET  /api/pedidos?desde=N   {"sessao": "...", "pedidos": [{"n", "id", "cantor"}, ...]}
   GET  /api/fila              o que o player publicou (a fila, para mostrar no celular)
@@ -95,8 +96,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         url = urlparse(self.path)
         if url.path == "/api/info":
             ip = ip_da_rede()
-            return self._json(200, {"celular": f"http://{ip}:{porta_em_uso}/celular.html" if ip else None,
-                                    "sessao": SESSAO})
+            pelo_ip = f"http://{ip}{sufixo_porta()}/celular.html" if ip else None
+            pelo_nome = f"http://{NOME_LOCAL}{sufixo_porta()}/celular.html" if nome_anunciado else None
+            return self._json(200, {"celular": pelo_nome or pelo_ip, "celular_ip": pelo_ip, "sessao": SESSAO})
         if url.path == "/api/pedidos":
             try:
                 desde = int(parse_qs(url.query).get("desde", ["0"])[0])
@@ -213,10 +215,65 @@ class Servidor(socketserver.ThreadingMixIn, http.server.HTTPServer):
     allow_reuse_address = False  # não dividir a porta com outro servidor já aberto
 
 
+# Chrome/Edge com reprodução automática liberada: o telão toca a música sem precisar de um clique nele.
+# Perfil separado (só do Karaokê), porque essas opções só valem num navegador aberto do zero.
+OPCOES_NAVEGADOR = ["--autoplay-policy=no-user-gesture-required", "--no-first-run", "--no-default-browser-check"]
+
+
+def abrir_navegador(url):
+    import subprocess
+    try:
+        if sys.platform == "darwin":
+            perfil = Path.home() / "Library/Application Support/Karaoke/Navegador"
+            for app in ("Google Chrome", "Microsoft Edge"):
+                if Path(f"/Applications/{app}.app").exists():
+                    subprocess.Popen(["open", "-na", app, "--args", f"--user-data-dir={perfil}", *OPCOES_NAVEGADOR, url])
+                    return
+        elif os.name == "nt":
+            perfil = Path(os.environ.get("LOCALAPPDATA", Path.home())) / "Karaoke" / "Navegador"
+            for base in (os.environ.get("PROGRAMFILES"), os.environ.get("PROGRAMFILES(X86)"), os.environ.get("LOCALAPPDATA")):
+                for exe in (r"Google\Chrome\Application\chrome.exe", r"Microsoft\Edge\Application\msedge.exe"):
+                    if base and Path(base, exe).exists():
+                        subprocess.Popen([str(Path(base, exe)), f"--user-data-dir={perfil}", *OPCOES_NAVEGADOR, url])
+                        return
+    except OSError:
+        pass
+    webbrowser.open(url)  # sem Chrome/Edge: navegador padrão (o telão pede um clique para liberar o som)
+
+
+# Nome no Wi-Fi para o celular: karaoke.local em vez do IP (Bonjour/mDNS).
+# Só onde existe o dns-sd (Mac; no Windows, só com o Bonjour instalado). Sem ele, segue com o IP.
+NOME_LOCAL = "karaoke.local"
+nome_anunciado = False
+
+
+def sufixo_porta():
+    return "" if porta_em_uso == 80 else f":{porta_em_uso}"
+
+
+def anunciar_nome(ip, porta):
+    global nome_anunciado
+    import atexit
+    import shutil
+    import subprocess
+    if not ip or not shutil.which("dns-sd"):
+        return
+    try:
+        p = subprocess.Popen(["dns-sd", "-P", "Karaokê", "_http._tcp", "local", str(porta), NOME_LOCAL, ip],
+                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except OSError:
+        return
+    atexit.register(p.terminate)
+    nome_anunciado = True
+
+
 def main():
     global porta_em_uso
-    # "" = aceita o próprio computador e os celulares do mesmo Wi-Fi
-    for porta in range(8123, 8140):
+    # "" = aceita o próprio computador e os celulares do mesmo Wi-Fi.
+    # Com o nome karaoke.local, tenta antes a porta 80, para o endereço ficar sem ":8123".
+    import shutil
+    portas = ([80] if shutil.which("dns-sd") else []) + list(range(8123, 8140))
+    for porta in portas:
         try:
             srv = Servidor(("", porta), Handler)
             break
@@ -225,14 +282,17 @@ def main():
     else:
         sys.exit("Não achei uma porta livre (8123–8139).")
     porta_em_uso = porta
-    url = f"http://localhost:{porta}/index.html"
+    url = f"http://localhost{sufixo_porta()}/index.html"
     ip = ip_da_rede()
+    anunciar_nome(ip, porta)
     print(f"Karaokê aberto em {url}")
+    if nome_anunciado:
+        print(f"Celulares (mesmo Wi-Fi): http://{NOME_LOCAL}{sufixo_porta()}/celular.html")
     if ip:
-        print(f"Celulares (mesmo Wi-Fi): http://{ip}:{porta}/celular.html")
+        print(f"Celulares (pelo IP): http://{ip}{sufixo_porta()}/celular.html")
     print("Deixe esta janela aberta enquanto usa. Para fechar: Ctrl+C ou feche a janela.")
     if "--sem-navegador" not in sys.argv:
-        webbrowser.open(url)
+        abrir_navegador(url)
     try:
         srv.serve_forever()
     except KeyboardInterrupt:

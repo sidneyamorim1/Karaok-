@@ -78,7 +78,16 @@ $ip = IpDaRede
 if ($ip) { Write-Host "Celulares (mesmo Wi-Fi): http://${ip}:$porta/celular.html" }
 Write-Host "Deixe esta janela aberta enquanto usa. Para fechar, feche esta janela."
 Write-Host "Se o Windows perguntar sobre o Firewall, clique em 'Permitir acesso' (para os celulares)."
-if ($args -notcontains "-SemNavegador") { Start-Process $url }
+if ($args -notcontains "-SemNavegador") {
+  # Chrome/Edge com reproducao automatica liberada: o telao toca sem precisar de um clique nele.
+  # Perfil separado (so do Karaoke), porque essas opcoes so valem num navegador aberto do zero.
+  $perfil = Join-Path $env:LOCALAPPDATA "Karaoke\Navegador"
+  $nav = @("$env:ProgramFiles\Google\Chrome\Application\chrome.exe", "${env:ProgramFiles(x86)}\Google\Chrome\Application\chrome.exe",
+           "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe", "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe",
+           "$env:ProgramFiles\Microsoft\Edge\Application\msedge.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
+  if ($nav) { Start-Process $nav -ArgumentList "--user-data-dir=`"$perfil`"", "--autoplay-policy=no-user-gesture-required", "--no-first-run", "--no-default-browser-check", $url }
+  else { Start-Process $url }
+}
 
 # ---------------------------------------------------------------- respostas
 function Enviar($stream, [string]$status, [string]$tipo, [byte[]]$corpo, $extra, $comprimento) {

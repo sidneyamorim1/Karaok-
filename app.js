@@ -1173,6 +1173,13 @@
     } catch {}
   }
 
+  // "karaoke.local/celular.html · ou 192.168.0.5/celular.html" (o IP fica de reserva para quem o nome não abrir)
+  function enderecoCel(info) {
+    const curto = (u) => u.replace(/^https?:\/\//, "");
+    return info.celular_ip && info.celular_ip !== info.celular
+      ? `${curto(info.celular)}  ·  ou ${curto(info.celular_ip)}` : curto(info.celular);
+  }
+
   async function iniciarCelular() {
     if (!/^https?:$/.test(location.protocol)) return;
     let info;
@@ -1183,7 +1190,7 @@
     } catch { return; }
     if (TELAO) {  // o telão só mostra o código; quem busca os pedidos e publica a fila é o notebook
       if (info.celular && desenharQR($("#espera-qr"), info.celular)) {
-        $("#espera-url").textContent = info.celular;
+        $("#espera-url").textContent = enderecoCel(info);
         $("#espera-cel").hidden = false;
       }
       return;
@@ -1194,7 +1201,7 @@
     cel.ligado = true;
     if (info.celular && desenharQR($("#cel-qr"), info.celular)) {
       desenharQR($("#cel-qr-grande"), info.celular);
-      $("#cel-url").textContent = info.celular;
+      $("#cel-url").textContent = enderecoCel(info);
       $("#cel-cartao").hidden = false;
     }
     publicarFila();
@@ -1236,10 +1243,26 @@
   const enviarTelao = (cmd) => guardar("cmd", { ...cmd, t: Date.now(), n: Math.random() });
   // A música só toca no telão. Se ele não estiver aberto, abre; o comando fica guardado e roda
   // quando o telão receber o clique de ativação (vale por 10 min).
+  // Telão aberto mas ainda sem o clique de ativação: o comando também fica guardado (antes ia direto
+  // e a música carregava parada atrás da tela "clique para começar").
   function noTelao(cmd) {
-    if (telaoLigado()) return enviarTelao(cmd);
+    if (telaoLigado() && telao.ativo) return enviarTelao(cmd);
     guardar("telaoPendente", { ...cmd, t: Date.now() });
-    abrirTelao();
+    if (telaoLigado()) renderRemoto(); else abrirTelao();
+  }
+
+  // O navegador deixa tocar com som sem clique? (o atalho "Abrir Karaokê" abre o Chrome/Edge assim)
+  // Um AudioContext criado sem clique só fica "running" quando a reprodução automática está liberada.
+  function podeTocarSozinho() {
+    try {
+      if (navigator.getAutoplayPolicy) return navigator.getAutoplayPolicy("mediaelement") === "allowed";
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return false;
+      const ctx = new Ctx();
+      const ok = ctx.state === "running";
+      ctx.close().catch(() => {});
+      return ok;
+    } catch { return false; }
   }
 
   function estadoTelao() {
@@ -1350,8 +1373,14 @@
   if (TELAO) {
     document.title = "Karaokê — Telão";
     mostrarTela("bib");  // = espera
-    $("#telao-ativar").hidden = false;
     $("#telao-ativar").addEventListener("click", ativarTelao);
+    if (podeTocarSozinho()) {
+      ativarTelao();  // sem tela de ativação: a música pedida no notebook já entra com a contagem
+      // tela cheia ainda precisa de um clique (ou F): qualquer clique no telão a liga
+      document.addEventListener("click", () => { if (!document.fullscreenElement) telaCheia(); });
+    } else {
+      $("#telao-ativar").hidden = false;
+    }
     renderFila();
     setInterval(estadoTelao, 1000);
     window.addEventListener("pagehide", () => guardar("telao", null));

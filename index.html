@@ -11,7 +11,7 @@
 <!-- ============ BIBLIOTECA ============ -->
 <section id="tela-biblioteca" class="tela ativa" aria-label="Biblioteca de músicas">
   <header class="topo">
-    <h1 class="marca">Karaokê<span aria-hidden="true">♪</span></h1>
+    <h1 class="marca">Karaokê<span aria-hidden="true">♪</span><small class="assinatura">por @sidneyamorim</small></h1>
     <label class="busca">
       <span class="sr">Buscar música ou artista</span>
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -72,6 +72,7 @@
 <!-- ============ TELÃO: espera entre as músicas (só na janela do telão) ============ -->
 <section id="tela-espera" class="tela tela-espera" aria-label="Próximos cantores">
   <h1 class="marca espera-marca">Karaokê<span aria-hidden="true">♪</span></h1>
+  <p class="assinatura espera-assinatura">por @sidneyamorim</p>
   <div class="espera-corpo">
     <div class="espera-fila">
       <h2>Próximos</h2>
@@ -105,6 +106,7 @@
   </header>
 
   <div id="letra" class="letra" aria-live="off"></div>
+  <span class="assinatura-palco" aria-hidden="true">Karaokê ♪ @sidneyamorim</span>
 
   <!-- Vídeo do YouTube (músicas que não foram convertidas). A "tampa" fica por cima do vídeo
        para o mouse e o teclado continuarem com o player (controles, atalhos, esconder controles). -->
@@ -263,6 +265,7 @@
       <button id="resumo-zerar" class="btn-texto" type="button">Zerar a noite</button>
       <button id="resumo-fechar" class="btn primario" type="button">Fechar</button>
     </div>
+    <p class="assinatura resumo-assinatura">Karaokê por @sidneyamorim</p>
   </div>
 </div>
 
