@@ -1003,9 +1003,11 @@
   }
 
   // 🍅 é atirado: voa de baixo até um ponto da tela e estoura, deixando a mancha por um tempo
+  // Os efeitos ficam nas faixas laterais (até ~16% de cada lado) para não tampar a letra no meio.
+  const naLateral = (largura) => { const x = Math.random() * largura; return Math.random() < 0.5 ? x : 100 - largura + x; };
   function tomate() {
     if (elReacoes.querySelectorAll(".splat").length >= 10) return;
-    const x = 10 + Math.random() * 80, y = 15 + Math.random() * 55;
+    const x = 8 + naLateral(6), y = 15 + Math.random() * 55;  // centro da mancha: 8–14% ou 86–92%
     const t = document.createElement("span");
     t.className = "tomate";
     t.textContent = "🍅";
@@ -1035,8 +1037,8 @@
       el.className = "reacao" + (emoji === "👎" ? " vaia" : "");
       el.textContent = emoji;
       const dur = 3.2 + Math.random() * 1.6;
-      el.style.setProperty("--x", (4 + Math.random() * 88).toFixed(1) + "%");
-      el.style.setProperty("--balanco", ((Math.random() - 0.5) * 12).toFixed(1) + "vw");
+      el.style.setProperty("--x", (Math.random() < 0.5 ? 1 : 84) + Math.random() * 10 + "%");  // borda esquerda do emoji (~5% de largura): 1–11% ou 84–94%
+      el.style.setProperty("--balanco", ((Math.random() - 0.5) * 4).toFixed(1) + "vw");
       el.style.setProperty("--dur", dur.toFixed(2) + "s");
       el.style.animationDelay = (Math.random() * 0.4).toFixed(2) + "s";
       elReacoes.appendChild(el);
