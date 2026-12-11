@@ -1,6 +1,12 @@
 window.KARAOKE_YOUTUBE = {
- "atualizado_em": "2026-12-10T12:35",
- "pendentes": 572,
+ "atualizado_em": "2026-12-11T15:46",
+ "pendentes": 469,
+ "playlists": {
+  "POP": "PLVfkS3wiWp7Q",
+  "Internacional": "PLevj16tg7u5Q",
+  "Rock": "PLTzTvoE52pfE",
+  "Samba e Pagode": "PLDAKz05Wj6ZE"
+ },
  "musicas": [
   {
    "genero": "POP",
@@ -789,6 +795,282 @@ window.KARAOKE_YOUTUBE = {
    "video": "3fKxnIepBZk"
   },
   {
+   "genero": "Internacional",
+   "artista": "Enrique Iglesias",
+   "titulo": "Bailando",
+   "video": "UyvOHwQIcso"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bee Gees",
+   "titulo": "How Deep Is Your Love",
+   "video": "DGe7YLb8ajU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bee Gees",
+   "titulo": "Stayin' Alive",
+   "video": "w-bGMo4q-aA"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Village People",
+   "titulo": "Y.M.C.A.",
+   "video": "wwQCD7Youiw"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Frank Sinatra",
+   "titulo": "My Way",
+   "video": "TFoXx8WmOZE"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Frank Sinatra",
+   "titulo": "Theme from New York, New York",
+   "video": "OkDl2Gdl7Y0"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Elvis Presley",
+   "titulo": "Can't Help Falling in Love",
+   "video": "9rSgAeKmGRc"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Elvis Presley",
+   "titulo": "Suspicious Minds",
+   "video": "C5Y0ZjUDDnE"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Toni Braxton",
+   "titulo": "Un-Break My Heart",
+   "video": "KtEPGvqVRvc"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Phil Collins",
+   "titulo": "Another Day in Paradise",
+   "video": "wiscSnGd6Zw"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Phil Collins",
+   "titulo": "You'll Be in My Heart",
+   "video": "c9lPQXrCSjE"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Rihanna",
+   "titulo": "Umbrella",
+   "video": "xCJtwKRysQU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Rihanna",
+   "titulo": "Diamonds",
+   "video": "O1tIKPvkIKY"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Beyoncé",
+   "titulo": "Halo",
+   "video": "xs-hqTHMjJY"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Beyoncé",
+   "titulo": "Single Ladies (Put a Ring on It)",
+   "video": "rzJHdIWOYtg"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Katy Perry",
+   "titulo": "Firework",
+   "video": "HiqiuUA6OxI"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Katy Perry",
+   "titulo": "Roar",
+   "video": "8A_1q4xiWiI"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Taylor Swift",
+   "titulo": "Shake It Off",
+   "video": "tCqNQdQDyU4"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Taylor Swift",
+   "titulo": "Love Story",
+   "video": "xor3sfFCdIk"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Dua Lipa",
+   "titulo": "Levitating",
+   "video": "uHHfklqo3Ig"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Dua Lipa",
+   "titulo": "Don't Start Now",
+   "video": "LVth714l8Bg"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "The Weeknd",
+   "titulo": "Blinding Lights",
+   "video": "7aU_xOi2AjU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Harry Styles",
+   "titulo": "As It Was",
+   "video": "6Ad20pyHV4s"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Miley Cyrus",
+   "titulo": "Flowers",
+   "video": "-5BJDZmAJyU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Olivia Rodrigo",
+   "titulo": "drivers license",
+   "video": "F0CjrFhyskk"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Lewis Capaldi",
+   "titulo": "Someone You Loved",
+   "video": "K7QUMNlfSeY"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Amy Winehouse",
+   "titulo": "Rehab",
+   "video": "TgOPJKg3u2s"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Amy Winehouse",
+   "titulo": "Back to Black",
+   "video": "MiJtdQAETqs"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Mark Ronson & Amy Winehouse",
+   "titulo": "Valerie",
+   "video": "uogD6wdfXR8"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Kelly Clarkson",
+   "titulo": "Since U Been Gone",
+   "video": "Yn7pVjO7_2Q"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "P!nk & Nate Ruess",
+   "titulo": "Just Give Me a Reason",
+   "video": "e1Sn-ILrjGQ"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Roxette",
+   "titulo": "It Must Have Been Love",
+   "video": "e0wkXUh_fYU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Roxette",
+   "titulo": "Listen to Your Heart",
+   "video": "TQ2FwpYxk50"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "a-ha",
+   "titulo": "Take On Me",
+   "video": "4I3qGgZK2Ls"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Wham!",
+   "titulo": "Last Christmas",
+   "video": "JRNs1yGfbsU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Wham!",
+   "titulo": "Wake Me Up Before You Go-Go",
+   "video": "TkHCMduMYHU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "George Michael",
+   "titulo": "Careless Whisper",
+   "video": "uzj5VHxHi7M"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Eurythmics",
+   "titulo": "Sweet Dreams (Are Made of This)",
+   "video": "OBIHNRtZeW8"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Kool & The Gang",
+   "titulo": "Celebration",
+   "video": "Cm_rQ1YUcsw"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Earth, Wind & Fire",
+   "titulo": "September",
+   "video": "GdUQv12UHNc"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Pharrell Williams",
+   "titulo": "Happy",
+   "video": "76vLNqL7-8w"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Sia",
+   "titulo": "Chandelier",
+   "video": "H3SLTzySlCU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Laura Pausini",
+   "titulo": "La Soledad",
+   "video": "Q3LhUqWS9Qg"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Eros Ramazzotti",
+   "titulo": "Più Bella Cosa",
+   "video": "NNNg74rugFs"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "RBD",
+   "titulo": "Rebelde",
+   "video": "gik1Q4h-OsU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "RBD",
+   "titulo": "Sálvame",
+   "video": "_PgrqtSS5IE"
+  },
+  {
    "genero": "Rock",
    "artista": "Legião Urbana",
    "titulo": "Tempo Perdido",
@@ -1561,6 +1843,348 @@ window.KARAOKE_YOUTUBE = {
    "artista": "AC/DC",
    "titulo": "Highway to Hell",
    "video": "q2UpIZ8h0Zo"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Zeca Pagodinho",
+   "titulo": "Deixa a Vida Me Levar",
+   "video": "4UcMQcVHnS4"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Zeca Pagodinho",
+   "titulo": "Verdade",
+   "video": "R8f0HoKBbhI"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Zeca Pagodinho",
+   "titulo": "Maneiras",
+   "video": "Jx0qUfNgpIc"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Zeca Pagodinho",
+   "titulo": "Vai Vadiar",
+   "video": "JE3zt4Bcrtc"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Zeca Pagodinho",
+   "titulo": "Coração em Desalinho",
+   "video": "BprLN6d2oBg"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Zeca Pagodinho",
+   "titulo": "Faixa Amarela",
+   "video": "shp6tg_rr-Q"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Zeca Pagodinho",
+   "titulo": "Quando a Gira Girou",
+   "video": "NPiRX--_8AE"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Grupo Revelação",
+   "titulo": "Tá Escrito",
+   "video": "lkyQj8Y7qU4"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Grupo Revelação",
+   "titulo": "Coração Radiante",
+   "video": "vxnheVtKft8"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Grupo Revelação",
+   "titulo": "Deixa Alagar",
+   "video": "J3yM5gD_yb8"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Grupo Revelação",
+   "titulo": "Compasso do Amor",
+   "video": "nLTKRCero0Y"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Raça Negra",
+   "titulo": "Cheia de Manias",
+   "video": "qbCUViw6-5I"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Raça Negra",
+   "titulo": "Cigana",
+   "video": "4MUWGvR3v80"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Raça Negra",
+   "titulo": "É Tarde Demais",
+   "video": "GBRLY5DnL3M"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Raça Negra",
+   "titulo": "Me Leva Junto com Você",
+   "video": "xMJfIbqsoMk"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Raça Negra",
+   "titulo": "Estou Mal",
+   "video": "qXbnYR9jZdc"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Só Pra Contrariar",
+   "titulo": "Essa Tal Liberdade",
+   "video": "wF2srrZS4g8"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Só Pra Contrariar",
+   "titulo": "Mineirinho",
+   "video": "lOXlZFvlOvk"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Só Pra Contrariar",
+   "titulo": "A Barata",
+   "video": "R_xHzGMRUZQ"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Só Pra Contrariar",
+   "titulo": "Que Se Chama Amor",
+   "video": "4YYgrtGmikE"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Só Pra Contrariar",
+   "titulo": "Depois do Prazer",
+   "video": "pt1fud1gaTA"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Fundo de Quintal",
+   "titulo": "O Show Tem Que Continuar",
+   "video": "aRpHRgaTBZM"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Fundo de Quintal",
+   "titulo": "A Amizade",
+   "video": "8VXOjagvwJc"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Jorge Aragão",
+   "titulo": "Lucidez",
+   "video": "R5qhy5M5YvY"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Jorge Aragão",
+   "titulo": "Eu e Você Sempre",
+   "video": "EEErC6eT4Ew"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Jorge Aragão",
+   "titulo": "Identidade",
+   "video": "ypQlO7NdGZc"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Jorge Aragão",
+   "titulo": "Malandro",
+   "video": "5UW_r2s2Oh8"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Jorge Aragão",
+   "titulo": "Coisa de Pele",
+   "video": "yXmVQm6t-ms"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Arlindo Cruz",
+   "titulo": "Meu Lugar",
+   "video": "bF8I4EEzMEg"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Thiaguinho",
+   "titulo": "Ousadia e Alegria",
+   "video": "qMIH_tOdO8g"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Thiaguinho",
+   "titulo": "Caraca, Muleke!",
+   "video": "JsTyNHSmQK8"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Exaltasamba",
+   "titulo": "Me Apaixonei pela Pessoa Errada",
+   "video": "xUxMsIF3srM"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Exaltasamba",
+   "titulo": "Tá Vendo Aquela Lua",
+   "video": "Jb8LqCjeVBw"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Exaltasamba",
+   "titulo": "Livre pra Voar",
+   "video": "pBUXY26IVd8"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Sorriso Maroto",
+   "titulo": "Assim Você Mata o Papai",
+   "video": "WDRy1-dlVhU"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Sorriso Maroto",
+   "titulo": "Futuro Prometido",
+   "video": "33VtV9Gnjyo"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Katinguelê",
+   "titulo": "Inaraí",
+   "video": "lWu0EptWWMo"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Molejo",
+   "titulo": "Cilada",
+   "video": "eHXi8_MoGeY"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Molejo",
+   "titulo": "Brincadeira de Criança",
+   "video": "OyoJgXAuSYE"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Molejo",
+   "titulo": "Dança da Vassoura",
+   "video": "pKciZO2cS5U"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Art Popular",
+   "titulo": "Temporal",
+   "video": "ddPVD3tI5hM"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Art Popular",
+   "titulo": "Pimpolho",
+   "video": "JkNN8wjqD78"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Negritude Júnior",
+   "titulo": "Cohab City",
+   "video": "halWchnAiXk"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Pixote",
+   "titulo": "Insegurança",
+   "video": "k86d4MlpDOY"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Turma do Pagode",
+   "titulo": "Camisa 10",
+   "video": "bE3YD1bIGJA"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais",
+   "titulo": "Lapada Dela",
+   "video": "4UQm-n8_xzg"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Ferrugem",
+   "titulo": "Pirata e Tesouro",
+   "video": "i8u6JeVf7w4"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Ferrugem",
+   "titulo": "Climatizar",
+   "video": "R5bE2SFUqoM"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Péricles",
+   "titulo": "Até Que Durou",
+   "video": "7Jrl7jGm_Cw"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Péricles",
+   "titulo": "Melhor Eu Ir",
+   "video": "BxhvPaxvf4U"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Dilsinho",
+   "titulo": "Péssimo Negócio",
+   "video": "-TGQ_2KvHfM"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Dilsinho",
+   "titulo": "Refém",
+   "video": "uUhJ_7JysQ8"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Alcione",
+   "titulo": "Não Deixe o Samba Morrer",
+   "video": "UWfHhlslf1A"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Alcione",
+   "titulo": "Você Me Vira a Cabeça",
+   "video": "76foKvqqDas"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Beth Carvalho",
+   "titulo": "Coisinha do Pai",
+   "video": "SmEod-ndYNg"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Beth Carvalho",
+   "titulo": "Vou Festejar",
+   "video": "nfmJ8-WiTUs"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Beth Carvalho",
+   "titulo": "Andança",
+   "video": "L2_DYOwdu8c"
   },
   {
    "genero": "Rock",
