@@ -19,6 +19,19 @@ jobs:
       - name: Compilar o app (janela própria, WebView2)
         run: dotnet publish windows/Karaoke.csproj -c Release -o saida/app
 
+      - name: Conferir que o app e o WebView2Loader.dll sao 64 bits
+        shell: pwsh
+        run: |
+          Get-ChildItem saida/app -Recurse | Select-Object -ExpandProperty FullName
+          function Maquina($f) { $b = [IO.File]::ReadAllBytes($f); $pe = [BitConverter]::ToInt32($b, 0x3C); '{0:X4}' -f [BitConverter]::ToUInt16($b, $pe + 4) }
+          $loader = 'saida/app/WebView2Loader.dll'
+          if (-not (Test-Path $loader)) { throw 'WebView2Loader.dll nao esta na pasta do app' }
+          $m = Maquina $loader; Write-Host "WebView2Loader.dll: $m"
+          if ($m -ne '8664') { throw "WebView2Loader.dll nao e 64 bits ($m)" }
+          $e = [IO.File]::ReadAllBytes('saida/app/Karaoke.exe'); $pe = [BitConverter]::ToInt32($e, 0x3C)
+          $me = '{0:X4}' -f [BitConverter]::ToUInt16($e, $pe + 4); Write-Host "Karaoke.exe: $me"
+          if ($me -ne '8664') { throw "Karaoke.exe nao e 64 bits ($me)" }
+
       - name: Montar o instalador (Inno Setup)
         shell: pwsh
         run: |

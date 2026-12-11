@@ -13,6 +13,11 @@
     <Company>@sidneyamorim</Company>
     <Copyright>@sidneyamorim</Copyright>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <!-- Sempre 64 bits: o WebView2Loader.dll nativo tem que ser da mesma arquitetura do processo
+         (com AnyCPU o app rodava em 64 bits com o loader de 32 → BadImageFormatException). -->
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System.Windows.Forms" />
