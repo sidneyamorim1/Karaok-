@@ -352,8 +352,10 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
   .fila { display: none; }
   .vol input { width: 80px; }
 }
+/* "Reduzir movimento" (Acessibilidade): corta as animações da interface, mas não as reações da plateia
+   no telão — os emojis nascem fora da tela e só aparecem subindo; sem animação, ninguém os veria. */
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; animation: none !important; }
+  *:not(.reacoes, .reacoes *) { transition: none !important; animation: none !important; }
 }
 
 /* ---------- pontuação ---------- */
@@ -602,6 +604,20 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
 }
 .balao.zoa { background: #ff5a4f; color: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.45), inset 0 0 0 4px #ffd24a; }
 .balao.zoa::after { border-top-color: #ff5a4f; }
+/* mensagem escrita no celular: faixa no alto da tela (longe da letra), roxa, parada para dar tempo de ler */
+.recados { position: absolute; top: 2.5vh; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 1vh; }
+.recado {
+  max-width: 70vw; padding: .35em .9em; border-radius: 999px; background: rgba(124,92,255,.94); color: #fff;
+  font-weight: 800; font-size: clamp(18px, 2.4vw, 38px); line-height: 1.15; text-align: center; overflow-wrap: anywhere;
+  box-shadow: 0 8px 24px rgba(0,0,0,.45), inset 0 0 0 3px #c9b8ff; animation: recado 6s ease forwards;
+}
+@keyframes recado {
+  0%   { transform: translateY(-30px) scale(.8); opacity: 0; }
+  7%   { transform: translateY(0) scale(1.06); opacity: 1; }
+  12%  { transform: scale(1); }
+  88%  { opacity: 1; }
+  100% { transform: translateY(-14px); opacity: 0; }
+}
 @keyframes balao {
   0%   { transform: scale(0); opacity: 0; }
   10%  { transform: scale(1.18); opacity: 1; }

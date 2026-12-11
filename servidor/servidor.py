@@ -11,6 +11,7 @@ API do celular (a mesma no servidor.ps1 do Windows e no app do Mac):
   GET  /api/fila              o que o player publicou (a fila, para mostrar no celular)
   POST /api/fila              só o próprio computador (o player) pode publicar
   POST /api/evento            {"tipo": "reacao", "valor": "🔥"}  (reação para quem está cantando)
+                              {"tipo": "mensagem", "valor": "texto livre"}  (até 40 letras; 5 seguidas, depois 1 a cada 20 s por celular)
   GET  /api/eventos?desde=N   {"sessao": "...", "eventos": [{"n", "tipo", "valor"}, ...]}
 """
 import http.server
@@ -22,6 +23,7 @@ import socket
 import socketserver
 import sys
 import threading
+import time
 import webbrowser
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -40,6 +42,17 @@ trava = threading.Lock()
 pedidos = []          # [{"n", "id", "cantor"}]
 contador = 0
 eventos = []          # [{"n", "tipo", "valor"}] reações mandadas pelo celular
+MENSAGEM_MAX = 40     # letras da mensagem livre (o mesmo no celular.html e no servidor.ps1)
+MENSAGEM_SEGUIDAS = 5    # cada celular pode mandar 5 de uma vez...
+MENSAGEM_INTERVALO = 20  # ...e depois ganha mais uma a cada 20 s (até voltar a ter 5)
+saldo_mensagens = {}  # IP do celular -> (mensagens disponíveis, hora da conta)
+
+
+def limpar_mensagem(t):
+    """Tira quebras de linha, caracteres de controle e espaços repetidos; None se ficar vazia ou longa demais."""
+    t = re.sub(r"[\x00-\x1f\x7f\u200b\u200e\u200f\u202a-\u202e\u2066-\u2069]", " ", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    return t if 0 < len(t) <= MENSAGEM_MAX else None
 contador_eventos = 0
 fila_publicada = b'{"fila":[],"agora":null}'
 porta_em_uso = 0
@@ -131,7 +144,19 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 tipo, valor = str(d.get("tipo", "")), str(d.get("valor", ""))
             except (ValueError, AttributeError):
                 return self._json(400, {"erro": "evento inválido"})
-            if tipo != "reacao" or valor not in REACOES:
+            if tipo == "mensagem":
+                valor = limpar_mensagem(valor)
+                if valor is None:
+                    return self._json(400, {"erro": f"mensagem vazia ou com mais de {MENSAGEM_MAX} letras"})
+                agora = time.monotonic()
+                quem = self.client_address[0]
+                with trava:
+                    saldo, quando = saldo_mensagens.get(quem, (MENSAGEM_SEGUIDAS, agora))
+                    saldo = min(MENSAGEM_SEGUIDAS, saldo + (agora - quando) / MENSAGEM_INTERVALO)
+                    if saldo < 1:
+                        return self._json(429, {"erro": "espere um pouco", "espera": int((1 - saldo) * MENSAGEM_INTERVALO) + 1})
+                    saldo_mensagens[quem] = (saldo - 1, agora)
+            elif tipo != "reacao" or valor not in REACOES:
                 return self._json(400, {"erro": "evento inválido"})
             with trava:
                 contador_eventos += 1
@@ -212,7 +237,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
 class Servidor(socketserver.ThreadingMixIn, http.server.HTTPServer):
     daemon_threads = True
-    allow_reuse_address = False  # não dividir a porta com outro servidor já aberto
+    # Mac/Linux: reusa a porta logo depois de fechar o servidor (senão a 80 fica presa por um tempo e ele cai na 8123).
+    # Lá isso não deixa dois servidores na mesma porta. No Windows deixaria, então lá fica desligado.
+    allow_reuse_address = os.name != "nt"
 
 
 # Chrome/Edge com reprodução automática liberada: o telão toca a música sem precisar de um clique nele.

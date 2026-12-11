@@ -167,6 +167,57 @@
     }
   });
 
+  // ------------------------------------------------------------ mensagem livre (balão no telão)
+  // Limites: 40 letras; 5 seguidas e depois 1 a cada 20 s (o servidor confere tudo de novo).
+  const MSG_MAX = 40, MSG_SEGUIDAS = 5, MSG_INTERVALO = 20;
+  const elMsg = $("#msg-texto"), elMsgBtn = $("#msg-enviar");
+  let msgSaldo = MSG_SEGUIDAS, msgConta = Date.now(), msgLiberadaEm = 0, msgTimer = 0, alguemCantando = false;
+  const letras = (t) => Array.from(t).length;
+  function saldoAgora() {  // recarrega 1 a cada 20 s, até 5
+    const agora = Date.now();
+    msgSaldo = Math.min(MSG_SEGUIDAS, msgSaldo + (agora - msgConta) / (MSG_INTERVALO * 1000));
+    msgConta = agora;
+    return msgSaldo;
+  }
+  function renderMsg() {
+    const saldo = saldoAgora();
+    const falta = Math.max(Math.ceil((msgLiberadaEm - Date.now()) / 1000), saldo < 1 ? Math.ceil((1 - saldo) * MSG_INTERVALO) : 0);
+    const n = Math.floor(saldo);
+    $("#msg-saldo").textContent = n === 1 ? "resta 1 mensagem" : n > 1 ? `${n} mensagens` : "aguarde";
+    elMsg.disabled = !alguemCantando;
+    elMsgBtn.disabled = !alguemCantando || falta > 0 || !elMsg.value.trim();
+    elMsgBtn.textContent = falta > 0 ? `${falta} s` : "Enviar";
+    $("#msg-conta").textContent = `${letras(elMsg.value)}/${MSG_MAX}`;
+    clearTimeout(msgTimer);
+    if (falta > 0 || saldo < MSG_SEGUIDAS) msgTimer = setTimeout(renderMsg, 500);  // contagem e saldo voltando
+  }
+  elMsg.addEventListener("input", () => {
+    if (letras(elMsg.value) > MSG_MAX) elMsg.value = Array.from(elMsg.value).slice(0, MSG_MAX).join("");
+    renderMsg();
+  });
+  $("#form-msg").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const texto = elMsg.value.replace(/\s+/g, " ").trim();
+    if (!texto || elMsgBtn.disabled) return;
+    elMsgBtn.disabled = true;
+    try {
+      const res = await fetch("api/evento", { method: "POST", headers: { "Content-Type": "application/json" },
+                                              body: JSON.stringify({ tipo: "mensagem", valor: texto }) });
+      const d = await res.json().catch(() => ({}));
+      if (res.status === 429) { msgSaldo = 0; msgConta = Date.now(); msgLiberadaEm = Date.now() + (d.espera || MSG_INTERVALO) * 1000; aviso(`Espere ${d.espera || MSG_INTERVALO} s para mandar outra.`, true); }
+      else if (!res.ok) aviso(d.erro ? `Não foi: ${d.erro}.` : "Não consegui mandar a mensagem.", true);
+      else {
+        elMsg.value = "";
+        saldoAgora(); msgSaldo = Math.max(0, msgSaldo - 1);
+        aviso("Mensagem enviada para o telão! 💬");
+        if (navigator.vibrate) navigator.vibrate(15);
+      }
+    } catch {
+      aviso("Não consegui mandar a mensagem. Confira se está no Wi-Fi da festa.", true);
+    }
+    renderMsg();
+  });
+
   // ------------------------------------------------------------ fila (o que o player publicou)
   // num dueto ("Ana & Bia") basta um dos nomes ser o meu
   const mesmoNome = (a) => !!meuNome && String(a || "").split(" & ")
@@ -196,6 +247,7 @@
       ? `<small>Cantando agora</small><b>${escapar(ag.cantor || "Sem nome")}</b><span>${escapar(ag.titulo)} — ${escapar(ag.artista)}</span>`
       : "<b>Ninguém cantando agora. Quando a próxima música começar, mande sua reação aqui!</b>";
     document.querySelectorAll(".emoji, .frase").forEach((b) => { b.disabled = !ag; });
+    alguemCantando = !!ag; renderMsg();
     $("#dica-reagir").hidden = !ag;
     $("#agora").hidden = !ag;
     if (ag) $("#agora").innerHTML = `<small>Cantando agora</small><b>${escapar(ag.cantor || "Sem nome")}</b><span>${escapar(ag.titulo)} — ${escapar(ag.artista)}</span>`;

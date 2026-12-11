@@ -928,6 +928,29 @@
     setTimeout(() => b.remove(), 3300);
   }
 
+  // mensagem escrita no celular: entra numa faixa no alto da tela, longe da letra (no meio e embaixo).
+  // No máximo 3 de cada vez; as outras esperam a vez (até 12 na espera).
+  const RECADOS_NA_TELA = 3, recadosEspera = [];
+  let elRecados = null;
+  function recado(texto) {
+    if (recadosEspera.length < 12) recadosEspera.push(texto);
+    soltarRecados();
+  }
+  function soltarRecados() {
+    if (!elRecados) {
+      elRecados = document.createElement("div");
+      elRecados.className = "recados";
+      elReacoes.appendChild(elRecados);
+    }
+    while (recadosEspera.length && elRecados.childElementCount < RECADOS_NA_TELA) {
+      const b = document.createElement("span");
+      b.className = "recado";
+      b.textContent = "💬 " + recadosEspera.shift();
+      elRecados.appendChild(b);
+      setTimeout(() => { b.remove(); soltarRecados(); }, 6000);
+    }
+  }
+
   // 🍅 é atirado: voa de baixo até um ponto da tela e estoura, deixando a mancha por um tempo
   function tomate() {
     if (elReacoes.querySelectorAll(".splat").length >= 10) return;
@@ -956,6 +979,7 @@
     for (const emoji of lista.slice(0, 15)) {
       if (emoji === "🍅") { tomate(); continue; }
       if (FRASES[emoji]) { balao(emoji); continue; }
+      if (emoji.startsWith("m:")) { recado(emoji.slice(2)); continue; }
       if (elReacoes.childElementCount >= 60) break;      // chuva demais atrapalha a letra
       const el = document.createElement("span");
       el.className = "reacao" + (emoji === "👎" ? " vaia" : "");
@@ -970,7 +994,7 @@
       setTimeout(() => el.remove(), (dur + 0.6) * 1000);
     }
     if (!atual || !elCartao.hidden || !histEm) return;  // só conta com a música rolando
-    for (const e of lista) { if (APLAUSOS.has(e)) reacoesMusica++; else zoeirasMusica++; }
+    for (const e of lista) { if (e.startsWith("m:")) continue; if (APLAUSOS.has(e)) reacoesMusica++; else zoeirasMusica++; }
     clearTimeout(tSalvarReacoes);
     tSalvarReacoes = setTimeout(() => {
       const h = ler("historico", []), x = h.find((y) => y.em === histEm);
@@ -1188,11 +1212,14 @@
       if (!r.ok) return;            // servidor antigo, sem pedidos pelo celular
       info = await r.json();
     } catch { return; }
-    if (TELAO) {  // o telão só mostra o código; quem busca os pedidos e publica a fila é o notebook
+    if (TELAO) {  // o telão mostra o código e as reações; quem busca os pedidos e publica a fila é o notebook
       if (info.celular && desenharQR($("#espera-qr"), info.celular)) {
         $("#espera-url").textContent = enderecoCel(info);
         $("#espera-cel").hidden = false;
       }
+      // As reações o próprio telão busca: ele fica sempre visível na TV. Se dependesse do notebook,
+      // com a janela dele escondida ou minimizada o Chrome atrasa os relógios e as reações somem.
+      setInterval(buscarEventos, 700);
       return;
     }
     const salvo = ler("celular", {});
@@ -1207,7 +1234,6 @@
     publicarFila();
     buscarPedidos();
     setInterval(buscarPedidos, 2000);
-    setInterval(buscarEventos, 700);
   }
 
   // reações mandadas pelo celular: vão direto para o telão
@@ -1227,8 +1253,12 @@
         if (primeira) { ev.visto = lista.reduce((a, e) => Math.max(a, e.n), 0); return; }
       }
       const emojis = [];
-      for (const e of lista) { ev.visto = Math.max(ev.visto, e.n); if (e.tipo === "reacao") emojis.push(e.valor); }
-      if (emojis.length && telaoLigado()) enviarTelao({ acao: "reacoes", lista: emojis });
+      for (const e of lista) {
+        ev.visto = Math.max(ev.visto, e.n);
+        if (e.tipo === "reacao") emojis.push(e.valor);
+        else if (e.tipo === "mensagem" && typeof e.valor === "string") emojis.push("m:" + e.valor.slice(0, 60));  // texto livre
+      }
+      if (emojis.length && TELAO) mostrarReacoes(emojis);
     } catch {} finally { ev.ocupado = false; }
   }
   $("#cel-cartao").addEventListener("click", () => $("#dlg-celular").showModal());
@@ -1317,6 +1347,7 @@
     elRemoto.hidden = !lig;
     btnTelao.setAttribute("aria-pressed", lig);
     btnTelao.textContent = lig ? "🖥 Telão ligado" : "🖥 Abrir telão";
+    btnTelao.title = lig ? "Mostrar a janela do telão de novo (se ficou escondida)" : "Abre o palco numa segunda janela, para pôr na TV ou no projetor";
     const m = lig && telao.agora ? porId(telao.agora.id) : null;
     if (lig) {
       $("#remoto-agora").innerHTML = !telao.ativo
@@ -1332,7 +1363,12 @@
 
   let janelaTelao = null;
   async function abrirTelao() {
-    if (telaoLigado()) { avisoCel("O telão já está aberto. Para fechar, feche aquela janela."); return; }
+    if (telaoLigado()) {  // já aberto (talvez escondido atrás de outra janela ou minimizado): traz para a frente
+      const w = janelaTelao && !janelaTelao.closed ? janelaTelao : window.open("", "karaoke-telao");
+      if (w) { janelaTelao = w; w.focus(); }
+      avisoCel("Telão trazido para a frente. Para fechar, feche aquela janela.");
+      return;
+    }
     janelaTelao = window.open("index.html?tela=palco", "karaoke-telao", "popup,width=1280,height=720");
     if (!janelaTelao) { guardar("telaoPendente", null); alert("O navegador bloqueou a janela do telão.\n\nPermita pop-ups para este endereço (ícone na barra de endereço) e clique de novo."); return; }
     // Chrome/Edge: se houver outra tela, já leva a janela para ela (o navegador pede permissão uma vez)

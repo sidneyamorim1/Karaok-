@@ -119,6 +119,14 @@
   .frase:active { transform: scale(.94); }
   .frase:disabled { opacity: .35; }
   .voa.txt { font-size: 18px; font-weight: 800; white-space: nowrap; color: var(--destaque); }
+  .msg-livre { display: flex; gap: 8px; margin-bottom: 6px; }
+  .msg-livre input { flex: 1; min-width: 0; border-radius: 999px; border: 1px solid var(--linha); background: var(--painel-2);
+                     color: var(--texto); padding: 11px 16px; font: inherit; font-size: 16px; }
+  .msg-livre input:focus { outline: none; border-color: var(--destaque); }
+  .msg-livre button { flex: none; border-radius: 999px; border: 0; background: var(--destaque); color: #14121c;
+                      font-weight: 750; font-size: 15px; padding: 0 18px; min-width: 92px; touch-action: manipulation; }
+  .msg-livre button:disabled, .msg-livre input:disabled { opacity: .4; }
+  .msg-info { color: var(--texto-3); font-size: 12.5px; margin: 0 4px 18px; }
   .dica-reagir { color: var(--texto-3); font-size: 14px; text-align: center; margin: 14px 0 0; }
   @media (prefers-reduced-motion: reduce) { .voa { display: none; } }
 
@@ -180,6 +188,12 @@
         <button class="frase zoa" type="button" data-e="f:franguinho">🐔 Sai franguinho!</button>
         <button class="frase zoa" type="button" data-e="f:porco">🐷 Parece um porco parindo!</button>
       </div>
+      <h2>✍️ Sua mensagem</h2>
+      <form id="form-msg" class="msg-livre" autocomplete="off">
+        <input id="msg-texto" type="text" maxlength="40" placeholder="Escreva algo para quem está cantando" enterkeyhint="send" aria-describedby="msg-info">
+        <button id="msg-enviar" type="submit">Enviar</button>
+      </form>
+      <p id="msg-info" class="msg-info"><span id="msg-conta">0/40</span> · <span id="msg-saldo">5 mensagens</span> · depois 1 a cada 20 s</p>
     </div>
     <p id="dica-reagir" class="dica-reagir">Toque quantas vezes quiser: os emojis aparecem na tela da TV. O 🍅 acerta a tela!</p>
   </section>

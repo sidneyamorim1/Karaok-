@@ -36,6 +36,11 @@ $reacoes = @(0x1F44F, 0x1F60D, 0x1F525, 0x1F929, 0x1F345, 0x1F44E, 0x1F602, 0x1F
 # frases (o texto fica no app.js e no celular.html)
 $reacoes += @("f:arrasou", "f:quevoz", "f:amei", "f:bis", "f:idolo", "f:patrao", "f:freddie", "f:saidai", "f:microfone", "f:franguinho", "f:porco")
 $script:filaPublicada = $utf8.GetBytes('{"fila":[],"agora":null}')
+# mensagem livre: ate 40 letras; 5 seguidas, depois 1 a cada 20 s por celular (o mesmo no servidor.py e no celular.js)
+$mensagemMax = 40
+$mensagemSeguidas = 5
+$mensagemIntervalo = 20
+$script:saldoMensagens = @{}
 
 function IpDaRede {
   # IP deste computador no Wi-Fi (nenhum pacote e enviado: so pergunta ao sistema qual seria a saida)
@@ -155,8 +160,24 @@ function Api($cliente, $stream, [string]$metodo, [string]$caminho, [byte[]]$corp
     $tipo = ""; $valor = ""
     if ($o -and $o.tipo -is [string]) { $tipo = $o.tipo }
     if ($o -and $o.valor -is [string]) { $valor = $o.valor }
-    $valido = ($tipo -ceq "reacao" -and $reacoes -ccontains $valor)
-    if (-not $valido) { return Json $stream "400 Bad Request" '{"erro":"evento invalido"}' }
+    if ($tipo -ceq "mensagem") {
+      $valor = [regex]::Replace($valor, '[\x00-\x1f\x7f\u200b\u200e\u200f\u202a-\u202e\u2066-\u2069]', ' ')
+      $valor = [regex]::Replace($valor, '\s+', ' ').Trim()
+      $letras = [System.Globalization.StringInfo]::new($valor).LengthInTextElements
+      if ($letras -lt 1 -or $letras -gt $mensagemMax) { return Json $stream "400 Bad Request" '{"erro":"mensagem vazia ou longa demais"}' }
+      $a = $cliente.Client.RemoteEndPoint.Address
+      if ($a.IsIPv4MappedToIPv6) { $a = $a.MapToIPv4() }
+      $quem = $a.ToString()
+      $agora = [DateTime]::UtcNow.Ticks / 1e7
+      $saldo = $mensagemSeguidas
+      if ($script:saldoMensagens.ContainsKey($quem)) {
+        $s = $script:saldoMensagens[$quem]
+        $saldo = [math]::Min($mensagemSeguidas, $s.saldo + ($agora - $s.quando) / $mensagemIntervalo)
+      }
+      if ($saldo -lt 1) { return Json $stream "429 Too Many Requests" ('{"erro":"espere um pouco","espera":' + [int][math]::Ceiling((1 - $saldo) * $mensagemIntervalo) + '}') }
+      $script:saldoMensagens[$quem] = @{ saldo = $saldo - 1; quando = $agora }
+    }
+    elseif (-not ($tipo -ceq "reacao" -and $reacoes -ccontains $valor)) { return Json $stream "400 Bad Request" '{"erro":"evento invalido"}' }
     $script:contadorEventos++
     [void]$script:eventos.Add(@{ n = [int]$script:contadorEventos; tipo = $tipo; valor = $valor })
     while ($script:eventos.Count -gt 300) { $script:eventos.RemoveAt(0) }
