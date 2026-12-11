@@ -1,0 +1,40 @@
+# Gera o instalador do Karaokê para Windows (Karaoke-Setup.exe) a cada envio,
+# e publica em Releases > "instalador-windows" (link fixo para baixar).
+name: Instalador Windows
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  instalador:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compilar o app (janela própria, WebView2)
+        run: dotnet publish windows/Karaoke.csproj -c Release -o saida/app
+
+      - name: Montar o instalador (Inno Setup)
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress | Out-Null }
+          $env:VERSAO = "1.0." + (Get-Date -Format "yyyyMMddHHmm")
+          & $iscc windows\instalador.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Publicar em Releases
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete instalador-windows --yes --cleanup-tag 2>$null
+          gh release create instalador-windows saida/Karaoke-Setup.exe `
+            --title "Karaokê para Windows (mais recente)" `
+            --notes "Instalador do Karaokê para Windows 10 e 11 — por @sidneyamorim. Baixe o Karaoke-Setup.exe e dê dois cliques. Gerado a partir de ${{ github.sha }}." `
+            --latest

@@ -1,3 +1,6 @@
 .DS_Store
 __pycache__/
 _estado/youtube_playlists.json
+saida/
+windows/bin/
+windows/obj/

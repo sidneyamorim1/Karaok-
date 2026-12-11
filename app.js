@@ -1284,6 +1284,7 @@
   // O navegador deixa tocar com som sem clique? (o atalho "Abrir Karaokê" abre o Chrome/Edge assim)
   // Um AudioContext criado sem clique só fica "running" quando a reprodução automática está liberada.
   function podeTocarSozinho() {
+    if (window.KARAOKE_NATIVO) return true;  // janela do app do Mac/Windows: o próprio app libera o som
     try {
       if (navigator.getAutoplayPolicy) return navigator.getAutoplayPolicy("mediaelement") === "allowed";
       const Ctx = window.AudioContext || window.webkitAudioContext;
@@ -1364,6 +1365,8 @@
   let janelaTelao = null;
   async function abrirTelao() {
     if (telaoLigado()) {  // já aberto (talvez escondido atrás de outra janela ou minimizado): traz para a frente
+      const nativo = window.webkit?.messageHandlers?.karaoke || window.chrome?.webview;
+      if (nativo) { nativo.postMessage("telao"); return; }  // no app, quem traz a janela é o app
       const w = janelaTelao && !janelaTelao.closed ? janelaTelao : window.open("", "karaoke-telao");
       if (w) { janelaTelao = w; w.focus(); }
       avisoCel("Telão trazido para a frente. Para fechar, feche aquela janela.");
@@ -1372,6 +1375,7 @@
     janelaTelao = window.open("index.html?tela=palco", "karaoke-telao", "popup,width=1280,height=720");
     if (!janelaTelao) { guardar("telaoPendente", null); alert("O navegador bloqueou a janela do telão.\n\nPermita pop-ups para este endereço (ícone na barra de endereço) e clique de novo."); return; }
     // Chrome/Edge: se houver outra tela, já leva a janela para ela (o navegador pede permissão uma vez)
+    if (window.KARAOKE_NATIVO) return;  // no app, quem leva o telão para a outra tela é o app
     try {
       if ("getScreenDetails" in window) {
         const d = await window.getScreenDetails();

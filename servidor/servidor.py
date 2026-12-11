@@ -70,9 +70,87 @@ def ip_da_rede():
         return None
 
 
+# ---------------------------------------------------------------- lista de músicas atualizada pelo GitHub
+# Ao abrir, baixa o youtube.js do repositório (só leitura, nada é enviado). Se for mais novo que o desta
+# pasta, guarda numa cópia e serve essa no lugar — o notebook, o telão e os celulares pegam a mesma lista.
+# Sem internet, segue com a lista daqui.
+LISTA_GITHUB = "https://raw.githubusercontent.com/sidneyamorim1/Karaok-/main/youtube.js"
+PREFIXO_LISTA = "window.KARAOKE_YOUTUBE ="
+
+
+def pasta_dados():
+    if sys.platform == "darwin":
+        return Path.home() / "Library/Application Support/Karaoke"
+    if os.name == "nt":
+        return Path(os.environ.get("LOCALAPPDATA", Path.home())) / "Karaoke"
+    return Path.home() / ".karaoke"
+
+
+LISTA_CACHE = pasta_dados() / "youtube.js"
+lista_servida = PASTA / "youtube.js"
+
+
+def data_da_lista(texto):
+    """atualizado_em da lista, ou None se o arquivo não for só a lista (dados JSON, nenhum código)."""
+    texto = texto.lstrip("\ufeff").strip()
+    if not texto.startswith(PREFIXO_LISTA):
+        return None
+    try:
+        d = json.loads(texto[len(PREFIXO_LISTA):].strip().rstrip(";"))
+    except ValueError:
+        return None
+    if not isinstance(d, dict) or not isinstance(d.get("musicas"), list) or not isinstance(d.get("atualizado_em"), str):
+        return None
+    return d["atualizado_em"]
+
+
+def data_do_arquivo(caminho):
+    try:
+        return data_da_lista(caminho.read_text(encoding="utf-8")) or ""
+    except OSError:
+        return ""
+
+
+def atualizar_lista():
+    global lista_servida
+    import urllib.request
+    local, guardada = data_do_arquivo(PASTA / "youtube.js"), data_do_arquivo(LISTA_CACHE)
+    if guardada > local:
+        lista_servida = LISTA_CACHE
+    import ssl
+    ctx = ssl.create_default_context()
+    # Python do python.org no Mac não usa os certificados do sistema: soma os do macOS (a conexão continua verificada)
+    if sys.platform == "darwin" and os.path.exists("/etc/ssl/cert.pem"):
+        ctx.load_verify_locations("/etc/ssl/cert.pem")
+    try:
+        with urllib.request.urlopen(LISTA_GITHUB, timeout=5, context=ctx) as r:
+            texto = r.read(8 * 1024 * 1024).decode("utf-8")
+    except (OSError, ValueError):
+        print("Lista de músicas: sem internet agora, usando a deste computador.")
+        return
+    data = data_da_lista(texto)
+    if not data:
+        print("Lista de músicas: o arquivo do GitHub veio estranho, usando a deste computador.")
+        return
+    if data <= max(local, guardada):
+        print(f"Lista de músicas: já está em dia ({max(local, guardada)}).")
+        return
+    LISTA_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    tmp = LISTA_CACHE.with_suffix(".tmp")
+    tmp.write_text(texto, encoding="utf-8")
+    os.replace(tmp, LISTA_CACHE)
+    lista_servida = LISTA_CACHE
+    print(f"Lista de músicas atualizada pelo GitHub: {texto.count(chr(34) + 'video' + chr(34))} músicas ({data}).")
+
+
 class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *a, **k):
         super().__init__(*a, directory=str(PASTA), **k)
+
+    def translate_path(self, path):
+        if urlparse(path).path == "/youtube.js":
+            return str(lista_servida)
+        return super().translate_path(path)
 
     def log_message(self, *a):
         pass
@@ -312,6 +390,8 @@ def main():
     url = f"http://localhost{sufixo_porta()}/index.html"
     ip = ip_da_rede()
     anunciar_nome(ip, porta)
+    if "--sem-atualizar" not in sys.argv:
+        atualizar_lista()
     print(f"Karaokê aberto em {url}")
     if nome_anunciado:
         print(f"Celulares (mesmo Wi-Fi): http://{NOME_LOCAL}{sufixo_porta()}/celular.html")

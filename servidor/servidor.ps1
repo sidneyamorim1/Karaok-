@@ -75,7 +75,7 @@ foreach ($porta in 8123..8139) {
   }
   if ($ouvinte) { break }
 }
-if (-not $ouvinte) { Write-Host "Nao achei uma porta livre (8123-8139)."; Read-Host "Enter para sair"; exit 1 }
+if (-not $ouvinte) { Write-Host "Nao achei uma porta livre (8123-8139)."; if ($args -notcontains "-SemNavegador") { Read-Host "Enter para sair" }; exit 1 }
 
 $url = "http://localhost:$porta/index.html"
 Write-Host "Karaoke aberto em $url"
@@ -83,6 +83,57 @@ $ip = IpDaRede
 if ($ip) { Write-Host "Celulares (mesmo Wi-Fi): http://${ip}:$porta/celular.html" }
 Write-Host "Deixe esta janela aberta enquanto usa. Para fechar, feche esta janela."
 Write-Host "Se o Windows perguntar sobre o Firewall, clique em 'Permitir acesso' (para os celulares)."
+# ---------------------------------------------------------------- lista de musicas atualizada pelo GitHub
+# Ao abrir, baixa o youtube.js do repositorio (so leitura, nada e enviado). Se for mais novo que o desta
+# pasta, guarda em %LOCALAPPDATA%\Karaoke\youtube.js e serve esse no lugar. Sem internet, segue com o daqui.
+$listaGithub = "https://raw.githubusercontent.com/sidneyamorim1/Karaok-/main/youtube.js"
+$listaCache = Join-Path $env:LOCALAPPDATA "Karaoke\youtube.js"
+$script:listaServida = Join-Path $pasta "youtube.js"
+
+# atualizado_em da lista, ou $null se o texto nao for so a lista (dados JSON, nenhum codigo)
+function DataDaLista([string]$texto) {
+  $t = $texto.TrimStart([char]0xFEFF).Trim()
+  $prefixo = "window.KARAOKE_YOUTUBE ="
+  if (-not $t.StartsWith($prefixo)) { return $null }
+  $corpo = $t.Substring($prefixo.Length).Trim().TrimEnd(";")
+  try { $o = $corpo | ConvertFrom-Json } catch { return $null }
+  if ($null -eq $o -or -not ($o.atualizado_em -is [string]) -or $null -eq $o.musicas) { return $null }
+  return $o.atualizado_em
+}
+function DataDoArquivo([string]$caminho) {
+  if (-not [System.IO.File]::Exists($caminho)) { return "" }
+  try { $d = DataDaLista ([System.IO.File]::ReadAllText($caminho, $utf8)) } catch { $d = $null }
+  if ($d) { return $d } else { return "" }
+}
+function AtualizarLista {
+  $local = DataDoArquivo (Join-Path $pasta "youtube.js")
+  $guardada = DataDoArquivo $listaCache
+  if ([string]::CompareOrdinal($guardada, $local) -gt 0) { $script:listaServida = $listaCache }
+  $melhor = $local; if ([string]::CompareOrdinal($guardada, $local) -gt 0) { $melhor = $guardada }
+  try {
+    [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor [System.Net.SecurityProtocolType]::Tls12
+    $req = [System.Net.HttpWebRequest]::Create($listaGithub)
+    $req.Timeout = 6000; $req.ReadWriteTimeout = 6000
+    $resp = $req.GetResponse()
+    $ms = New-Object System.IO.MemoryStream
+    $resp.GetResponseStream().CopyTo($ms); $resp.Close()
+    $bytes = $ms.ToArray()
+  } catch { Write-Host "Lista de musicas: sem internet agora, usando a deste computador."; return }
+  if ($bytes.Length -gt 8MB) { return }
+  $data = DataDaLista ($utf8.GetString($bytes))
+  if (-not $data) { Write-Host "Lista de musicas: o arquivo do GitHub veio estranho, usando a deste computador."; return }
+  if ([string]::CompareOrdinal($data, $melhor) -le 0) { Write-Host "Lista de musicas: ja esta em dia ($melhor)."; return }
+  New-Item -ItemType Directory -Force -Path (Split-Path $listaCache) | Out-Null
+  [System.IO.File]::WriteAllBytes($listaCache + ".tmp", $bytes)
+  Move-Item -LiteralPath ($listaCache + ".tmp") -Destination $listaCache -Force
+  $script:listaServida = $listaCache
+  Write-Host "Lista de musicas atualizada pelo GitHub ($data)."
+}
+
+if ($args -notcontains "-SemAtualizar") { AtualizarLista }
+# aviso para o app do Windows (Karaoke.exe), que roda este servidor escondido e espera por esta linha
+[Console]::Out.WriteLine("KARAOKE_PRONTO $url")
+[Console]::Out.Flush()
 if ($args -notcontains "-SemNavegador") {
   # Chrome/Edge com reproducao automatica liberada: o telao toca sem precisar de um clique nele.
   # Perfil separado (so do Karaoke), porque essas opcoes so valem num navegador aberto do zero.
@@ -220,8 +271,9 @@ function Arquivo($stream, [string]$metodo, [string]$caminho, $headers) {
     if ($rel -eq "") { $rel = "index.html" }
     $alvo = [System.IO.Path]::GetFullPath([System.IO.Path]::Combine($pasta, $rel.Replace("/", "\")))
   } catch { return Enviar $stream "404 Not Found" "text/plain" $nao $null $null }
-  if (-not $alvo.StartsWith($pasta + "\", [System.StringComparison]::OrdinalIgnoreCase) -or
-      -not [System.IO.File]::Exists($alvo)) {
+  if ($rel -eq "youtube.js") { $alvo = $script:listaServida }   # a lista mais nova (GitHub ou a daqui)
+  elseif (-not $alvo.StartsWith($pasta + "\", [System.StringComparison]::OrdinalIgnoreCase)) { $alvo = "" }
+  if (-not $alvo -or -not [System.IO.File]::Exists($alvo)) {
     return Enviar $stream "404 Not Found" "text/plain" $nao $null $null
   }
   $ext = [System.IO.Path]::GetExtension($alvo).ToLower()

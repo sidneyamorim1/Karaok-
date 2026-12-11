@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- App do Karaokê para Windows 10/11: janela própria (WebView2, o motor do Edge), sem navegador.
+       Compilado pelo GitHub Actions (.github/workflows/windows.yml). .NET Framework 4.8 já vem no Windows. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Karaoke</AssemblyName>
+    <RootNamespace>Karaoke</RootNamespace>
+    <ApplicationIcon>karaoke.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Product>Karaokê</Product>
+    <Company>@sidneyamorim</Company>
+    <Copyright>@sidneyamorim</Copyright>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.*" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>
