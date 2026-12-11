@@ -4,3 +4,10 @@ _estado/youtube_playlists.json
 saida/
 windows/bin/
 windows/obj/
+
+# instaladores não vão para o git (ocupam espaço): .dmg do Mac fica na Mesa; o .exe do Windows sai em Releases
+*.dmg
+*.exe
+*.zip
+*.pkg
+*.msi
