@@ -400,6 +400,28 @@
     if (!TELAO) elBusca.focus();
   }
 
+  // ⏹ / Esc durante a música: abaixa o som e escurece o palco aos poucos (~1,5 s) antes de voltar,
+  // em vez de cortar de uma vez.
+  let saindo = false;
+  function pararSuave() {
+    if (saindo) return;
+    if (!telaPalco.classList.contains("ativa") || !tocando()) return voltarBiblioteca();
+    saindo = true;
+    const yt = ehYT() && ytPronto(), volIni = yt ? ytPlayer.getVolume() : aPlay.volume;
+    const DUR = 1500, t0 = performance.now();
+    const passo = () => {
+      const k = Math.min(1, (performance.now() - t0) / DUR), v = volIni * (1 - k) * (1 - k);
+      if (yt) ytPlayer.setVolume(v); else aPlay.volume = v;
+      telaPalco.style.opacity = String(1 - k);
+      if (k < 1) return requestAnimationFrame(passo);
+      voltarBiblioteca();
+      if (yt) ytPlayer.setVolume(volIni); else aPlay.volume = volIni;
+      telaPalco.style.opacity = "";
+      saindo = false;
+    };
+    requestAnimationFrame(passo);
+  }
+
   // ------------------------------------------------------------ letra
   function carregarLetra(m) {
     return new Promise((resolve) => {
@@ -1130,7 +1152,7 @@
       case "f": case "F": telaCheia(); return true;
       case "n": case "N": encerrarComNota(proximaDaFila); return true;
       case "p": case "P": pularIntro(); return true;
-      case "Escape": if (!document.fullscreenElement) voltarBiblioteca(); return true;
+      case "Escape": if (!document.fullscreenElement) pararSuave(); return true;
     }
     return false;
   }
@@ -1350,7 +1372,7 @@
     else if (c.acao === "comecar") { if (!telaPalco.classList.contains("ativa")) proximaDaFila(); }
     else if (c.acao === "resumo") mostrarResumo(elResumo.hidden);
     else if (c.acao === "parar" && !elResumo.hidden) mostrarResumo(false);  // ⏹ fecha o resumo, sem parar a música
-    else if (c.acao === "parar") voltarBiblioteca();
+    else if (c.acao === "parar") pararSuave();
     else if (c.acao === "tecla") teclaPalco(c.tecla);
     else if (c.acao === "reacoes" && Array.isArray(c.lista)) mostrarReacoes(c.lista.map(String));
     estadoTelao();
