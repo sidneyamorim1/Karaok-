@@ -1,6 +1,6 @@
 window.KARAOKE_YOUTUBE = {
- "atualizado_em": "2026-12-14T09:19",
- "pendentes": 146,
+ "atualizado_em": "2026-12-14T09:28",
+ "pendentes": 145,
  "playlists": {
   "POP": "PLVfkS3wiWp7Q",
   "Internacional": "PLevj16tg7u5Q",
@@ -413,12 +413,6 @@ window.KARAOKE_YOUTUBE = {
    "artista": "Iza",
    "titulo": "Pesadão",
    "video": "rTywHjY221U"
-  },
-  {
-   "genero": "POP",
-   "artista": "Pabllo Vittar",
-   "titulo": "K.O.",
-   "video": "HHoDiI3jsGM"
   },
   {
    "genero": "Internacional",
