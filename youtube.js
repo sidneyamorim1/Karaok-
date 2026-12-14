@@ -1,6 +1,6 @@
 window.KARAOKE_YOUTUBE = {
- "atualizado_em": "2026-12-14T09:28",
- "pendentes": 145,
+ "atualizado_em": "2026-12-14T09:41",
+ "pendentes": 309,
  "playlists": {
   "POP": "PLVfkS3wiWp7Q",
   "Internacional": "PLevj16tg7u5Q",
