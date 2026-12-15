@@ -1,6 +1,6 @@
 window.KARAOKE_YOUTUBE = {
- "atualizado_em": "2026-12-14T09:41",
- "pendentes": 309,
+ "atualizado_em": "2026-12-15T12:22",
+ "pendentes": 111,
  "playlists": {
   "POP": "PLVfkS3wiWp7Q",
   "Internacional": "PLevj16tg7u5Q",
@@ -4399,6 +4399,876 @@ window.KARAOKE_YOUTUBE = {
    "video": "3TVs2FlcRW4"
   },
   {
+   "genero": "Internacional",
+   "artista": "Beyoncé",
+   "titulo": "Crazy in Love",
+   "video": "Po2wzSJPTBk"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Beyoncé",
+   "titulo": "Irreplaceable",
+   "video": "za5a8n_GU5o"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Nelly Furtado",
+   "titulo": "I'm Like a Bird",
+   "video": "4amrXSAs84g"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Nelly Furtado",
+   "titulo": "Say It Right",
+   "video": "DU5nw7PuOvA"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Kelly Clarkson",
+   "titulo": "Because of You",
+   "video": "ycEGBMAL8zA"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Kelly Clarkson",
+   "titulo": "Behind These Hazel Eyes",
+   "video": "gRWCryAaIuo"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Robbie Williams",
+   "titulo": "Angels",
+   "video": "eQ2FfEP1IKA"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Robbie Williams",
+   "titulo": "Feel",
+   "video": "FABvmXxQ6AA"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Sixpence None the Richer",
+   "titulo": "Kiss Me",
+   "video": "b5IJMr_rZcE"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Natalie Imbruglia",
+   "titulo": "Torn",
+   "video": "cyzDWwdFoXE"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bryan Adams",
+   "titulo": "(Everything I Do) I Do It for You",
+   "video": "4LiVxS-wqzY"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bryan Adams",
+   "titulo": "Please Forgive Me",
+   "video": "2GQncCmSJ1I"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Eric Clapton",
+   "titulo": "Tears in Heaven",
+   "video": "kAQrUXHwWzk"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Boyz II Men",
+   "titulo": "End of the Road",
+   "video": "2hSN8akKySY"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Boyz II Men",
+   "titulo": "I'll Make Love to You",
+   "video": "kw5Kx6D-9Pk"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "K-Ci & JoJo",
+   "titulo": "All My Life",
+   "video": "6zspTmHHk9U"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Lonestar",
+   "titulo": "Amazed",
+   "video": "HC-WP_qHSTE"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "LeAnn Rimes",
+   "titulo": "How Do I Live",
+   "video": "UJzU_Q8xo_U"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Faith Hill",
+   "titulo": "Breathe",
+   "video": "XvCY9ozGIAM"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Michael Bublé",
+   "titulo": "Home",
+   "video": "hSDXl0TCGJw"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Michael Bublé",
+   "titulo": "Everything",
+   "video": "m9gNHYkoh-U"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "James Blunt",
+   "titulo": "You're Beautiful",
+   "video": "Wt632oc5BYU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Daniel Powter",
+   "titulo": "Bad Day",
+   "video": "f1LGjTQRh5E"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Maroon 5",
+   "titulo": "This Love",
+   "video": "xvqFiD0RipI"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Maroon 5",
+   "titulo": "She Will Be Loved",
+   "video": "5Q9dXDnklLQ"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Gnarls Barkley",
+   "titulo": "Crazy",
+   "video": "Jxn60AwPeg0"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Black Eyed Peas",
+   "titulo": "Where Is the Love?",
+   "video": "8A_Zon1Evbc"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Kylie Minogue",
+   "titulo": "Can't Get You Out of My Head",
+   "video": "k-L9N3O3X4A"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Cher",
+   "titulo": "Believe",
+   "video": "s1DWvYZem_o"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Ace of Base",
+   "titulo": "All That She Wants",
+   "video": "dcKX-kOunmI"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Ace of Base",
+   "titulo": "The Sign",
+   "video": "M3wCK6SEQIw"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Haddaway",
+   "titulo": "What Is Love",
+   "video": "kjz5x7kkfKk"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Eiffel 65",
+   "titulo": "Blue (Da Ba Dee)",
+   "video": "NE5OF3G6kbM"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Lou Bega",
+   "titulo": "Mambo No. 5 (A Little Bit of...)",
+   "video": "3Jhraqa7IJo"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Los del Río",
+   "titulo": "Macarena",
+   "video": "1f7NuMRsljs"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Laura Pausini",
+   "titulo": "Se Fue",
+   "video": "ASzZCnEZiMo"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Laura Pausini",
+   "titulo": "Strani Amori",
+   "video": "nevOivSBhII"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Alejandro Sanz",
+   "titulo": "Corazón Partío",
+   "video": "3BoL9F5bc6U"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Maná",
+   "titulo": "Vivir Sin Aire",
+   "video": "lcNBru4Ir-0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Leão",
+   "video": "6yvhgY7xpKQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça & Maiara & Maraisa",
+   "titulo": "Esqueça-me Se For Capaz",
+   "video": "TYe88e4CCWM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano & Marília Mendonça",
+   "titulo": "A Flor e o Beija-Flor",
+   "video": "SZ_ogaJanME"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Até Você Voltar",
+   "video": "TMGE9YVcsYI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Na Hora da Raiva",
+   "video": "ak53hKAB_kY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Propaganda",
+   "video": "bQKt0kMd1TI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Pode Chorar",
+   "video": "F4bCoaqJGfo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Termina Comigo Antes",
+   "video": "uddlS2OiMys"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Desejo Imortal",
+   "video": "aorrMojEBcw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Barulho do Foguete",
+   "video": "QQSKKJJShrA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Acordando o Prédio",
+   "video": "vudCz-zeTUI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Morena",
+   "video": "_2Q3cLJiW4E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matheus & Kauan",
+   "titulo": "O Nosso Santo Bateu",
+   "video": "IICaQ27Yn_w"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maiara & Maraisa",
+   "titulo": "Sorte Que Cê Beija Bem",
+   "video": "j4V8P-_D0N8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone Mendes",
+   "titulo": "Erro Gostoso",
+   "video": "7Xsqa6aiQVY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Nosso Quadro",
+   "video": "grVqxO7LGps"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Solteiro Forçado",
+   "video": "IKTo5ZiuDCA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gustavo Mioto",
+   "titulo": "Com ou Sem Mim",
+   "video": "seRk9EPp9aE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Cobaia",
+   "video": "lWmWNHuMUgo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme & Benuto",
+   "titulo": "Haja Colírio",
+   "video": "lchxkUvVSEE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo & Guilherme",
+   "titulo": "Coração na Cama",
+   "video": "HH6la6FVJwo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo",
+   "titulo": "Infarto",
+   "video": "nH9HRgyW2CM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Israel & Rodolffo",
+   "titulo": "Seu Brilho Sumiu",
+   "video": "4q3DbRUfmYI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Recaídas",
+   "video": "LBBlLIDGy2w"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Amante Não Tem Lar",
+   "video": "_ggMLqJU5QE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Status Que Eu Não Queria",
+   "video": "-qa8uLBBBWM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe Araújo & Ferrugem",
+   "titulo": "Atrasadinha",
+   "video": "PTUV1IQQ2DE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maiara & Maraisa",
+   "titulo": "Bebaça",
+   "video": "pj91ZcDgiic"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matheus & Kauan",
+   "titulo": "Te Assumi pro Brasil",
+   "video": "QJ3nFu0oyhs"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Mumuzinho",
+   "titulo": "Fulminante",
+   "video": "7VCAORj5Oi0"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Turma do Pagode",
+   "titulo": "Lancinho",
+   "video": "ecXiLVTw6Os"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais",
+   "titulo": "Melhor Eu Ir / Ligando os Fatos / Sonho de Amor",
+   "video": "VlQWTdxiHns"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Atitude 67",
+   "titulo": "Cerveja de Garrafa (Fumaça Que Eu Faço)",
+   "video": "beuc5s4ZM2I"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Léo Santana",
+   "titulo": "Contatinho",
+   "video": "XANr4M3RoJo"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Léo Santana",
+   "titulo": "Zona de Perigo",
+   "video": "6Hv-x_ItD7E"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Não, Não Vou",
+   "video": "v1zk2yNFsMo"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes",
+   "titulo": "Meu Pedaço de Pecado",
+   "video": "ZQXcApV9cYE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Ivete Sangalo",
+   "titulo": "Macetando",
+   "video": "a2Aoy-__9e0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Anitta",
+   "titulo": "Vai Malandra",
+   "video": "cBRz6gDpmBk"
+  },
+  {
+   "genero": "POP",
+   "artista": "Anitta",
+   "titulo": "Girl from Rio",
+   "video": "Sr5HTlRYdb8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ludmilla",
+   "titulo": "A Boba Fui Eu",
+   "video": "AGj8RjjnNb8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Gloria Groove",
+   "titulo": "A Queda",
+   "video": "MdWBzs3hP7I"
+  },
+  {
+   "genero": "POP",
+   "artista": "IZA",
+   "titulo": "Dona de Mim",
+   "video": "j6x3XJk9oW4"
+  },
+  {
+   "genero": "POP",
+   "artista": "Luísa Sonza",
+   "titulo": "Penhasco",
+   "video": "xu-zzZ47II0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Luísa Sonza",
+   "titulo": "Chico",
+   "video": "uO6MuPtocwg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jão",
+   "titulo": "Coringa",
+   "video": "OJ6-Z4q3YYQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jão",
+   "titulo": "Me Lambe",
+   "video": "vW5WXFd4BKQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "Marina Sena",
+   "titulo": "Por Supuesto",
+   "video": "i4bjCeL4sJA"
+  },
+  {
+   "genero": "POP",
+   "artista": "Duda Beat",
+   "titulo": "Bixinho",
+   "video": "6IGvBj3Zcd4"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ana Vilela",
+   "titulo": "Trem-Bala",
+   "video": "ImZHX73t75c"
+  },
+  {
+   "genero": "POP",
+   "artista": "Melim",
+   "titulo": "Meu Abrigo",
+   "video": "vbPzJPe1kMs"
+  },
+  {
+   "genero": "POP",
+   "artista": "Anavitória",
+   "titulo": "Pupila",
+   "video": "G1S-zASg3bw"
+  },
+  {
+   "genero": "POP",
+   "artista": "Lagum",
+   "titulo": "Deixa",
+   "video": "hZb-MZd0sKY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Tiago Iorc",
+   "titulo": "Desconstrução",
+   "video": "widtu0mOtqg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Vitor Kley",
+   "titulo": "A Tal Canção pra Lua",
+   "video": "ae9LvtCP3AA"
+  },
+  {
+   "genero": "POP",
+   "artista": "Silva",
+   "titulo": "Fica Tudo Bem",
+   "video": "UmEK-Z0AuX0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Kell Smith",
+   "titulo": "Era Uma Vez",
+   "video": "Sxqr3Jtl01Q"
+  },
+  {
+   "genero": "POP",
+   "artista": "Projota",
+   "titulo": "O Homem Que Não Tinha Nada",
+   "video": "ykeh4aek3C4"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Ed Sheeran",
+   "titulo": "Bad Habits",
+   "video": "EDwzME74o6Q"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Harry Styles",
+   "titulo": "Watermelon Sugar",
+   "video": "pd3O2rEmW9I"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Dua Lipa",
+   "titulo": "New Rules",
+   "video": "ELzVcOw6aGA"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Dua Lipa",
+   "titulo": "Houdini",
+   "video": "x8A84zUUrVg"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Lady Gaga & Bruno Mars",
+   "titulo": "Die with a Smile",
+   "video": "1--pwdu-eJE"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Billie Eilish",
+   "titulo": "Birds of a Feather",
+   "video": "xSFmnRAb3qQ"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Billie Eilish",
+   "titulo": "Happier Than Ever",
+   "video": "GHlTlwKsN-w"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Sabrina Carpenter",
+   "titulo": "Espresso",
+   "video": "I5JTCGLfdfU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Taylor Swift",
+   "titulo": "Anti-Hero",
+   "video": "YISvg0EmJ6Q"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Taylor Swift",
+   "titulo": "Cruel Summer",
+   "video": "l-2koh1Ev5M"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Olivia Rodrigo",
+   "titulo": "good 4 u",
+   "video": "hN5Hz91bTGs"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Olivia Rodrigo",
+   "titulo": "vampire",
+   "video": "eADIdBUYEBA"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Miley Cyrus",
+   "titulo": "Wrecking Ball",
+   "video": "B_vbevMi5zg"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Adele",
+   "titulo": "Easy on Me",
+   "video": "M7Qg5H0luo0"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Lewis Capaldi",
+   "titulo": "Before You Go",
+   "video": "Ope9onJ_yjs"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "The Weeknd",
+   "titulo": "Save Your Tears",
+   "video": "LLaAch1GTI8"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Silk Sonic",
+   "titulo": "Leave the Door Open",
+   "video": "y99wYrsfubE"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Shawn Mendes & Camila Cabello",
+   "titulo": "Señorita",
+   "video": "q2A7qYZLWnI"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Camila Cabello",
+   "titulo": "Havana",
+   "video": "0Drt7CIaoUg"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Ariana Grande",
+   "titulo": "Thank U, Next",
+   "video": "rHtCjR8C4c4"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Ariana Grande",
+   "titulo": "7 rings",
+   "video": "f6E1690dVaU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Benson Boone",
+   "titulo": "Beautiful Things",
+   "video": "0E0K8OmZcIM"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Chappell Roan",
+   "titulo": "Good Luck, Babe!",
+   "video": "Pq1W1kjIuLo"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "ROSÉ & Bruno Mars",
+   "titulo": "APT.",
+   "video": "h51k6Imtsk8"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Teddy Swims",
+   "titulo": "Lose Control",
+   "video": "t9ZaL7A5hw8"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Hozier",
+   "titulo": "Take Me to Church",
+   "video": "cPWGyqyh7cs"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Tones and I",
+   "titulo": "Dance Monkey",
+   "video": "jp67tX4i54c"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Calum Scott",
+   "titulo": "You Are the Reason",
+   "video": "DKJt1VsRU14"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "James Arthur",
+   "titulo": "Say You Won't Let Go",
+   "video": "C-A-ZsCkJbQ"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Sam Smith",
+   "titulo": "Stay with Me",
+   "video": "eVWEPM0blxw"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "John Legend",
+   "titulo": "All of Me",
+   "video": "x9vVGaxxiyI"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Christina Perri",
+   "titulo": "A Thousand Years",
+   "video": "-E0H0DJhd-I"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bruno Mars",
+   "titulo": "Locked Out of Heaven",
+   "video": "y0WNcy_ge3c"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Ed Sheeran",
+   "titulo": "Shivers",
+   "video": "w-mHQE40_Ko"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Doja Cat",
+   "titulo": "Say So",
+   "video": "Bl2AbaX85mw"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Lizzo",
+   "titulo": "Good as Hell",
+   "video": "yrvE3NQcupo"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Karol G",
+   "titulo": "Provenza",
+   "video": "753dfvomgf4"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bad Bunny",
+   "titulo": "Tití Me Preguntó",
+   "video": "bCrghsy-ZV0"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Shakira",
+   "titulo": "Te Felicito",
+   "video": "JfK4DRT904o"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Coldplay",
+   "titulo": "Hymn for the Weekend",
+   "video": "R2sxMVRgybI"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Coldplay & BTS",
+   "titulo": "My Universe",
+   "video": "ac4wuCM5T6Q"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "BTS",
+   "titulo": "Dynamite",
+   "video": "i3tyQSjh7wU"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Sia",
+   "titulo": "Unstoppable",
+   "video": "7aIreXQywmw"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Alicia Keys",
+   "titulo": "No One",
+   "video": "8AgBaZq_--c"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Rihanna",
+   "titulo": "Stay",
+   "video": "q7uOceQLPdk"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Lady Gaga",
+   "titulo": "Hold My Hand",
+   "video": "lYX3-CloRa8"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Gotye",
+   "titulo": "Somebody That I Used to Know",
+   "video": "BmgzY2R2NBc"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bruno Mars",
+   "titulo": "Count on Me",
+   "video": "DC3LY7K7WOI"
+  },
+  {
    "genero": "Rock",
    "artista": "Imagine Dragons",
    "titulo": "Believer",
@@ -4451,6 +5321,324 @@ window.KARAOKE_YOUTUBE = {
    "artista": "Supercombo",
    "titulo": "Amianto",
    "video": "SPbIPWiU9TU"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Ivete Sangalo",
+   "titulo": "Quando a Chuva Passar",
+   "video": "gF73KklLX6M"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Wesley Safadão",
+   "titulo": "Aquele 1%",
+   "video": "GDqV2qNZIaI"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Wesley Safadão",
+   "titulo": "Ninguém É de Ferro",
+   "video": "xkbR6pfjlQw"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Wesley Safadão",
+   "titulo": "Só Pra Castigar",
+   "video": "MGmfB5BYWhg"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Chiclete com Banana",
+   "titulo": "Voa Voa",
+   "video": "8NOiOQtJOkA"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Chiclete com Banana",
+   "titulo": "100% Você",
+   "video": "VhT5ObnmIDA"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "É o Tchan",
+   "titulo": "Ralando o Tchan (A Dança do Ventre)",
+   "video": "M_HCDwbP5yA"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "É o Tchan",
+   "titulo": "Bambolê",
+   "video": "nxbG8lBPWaY"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Léo Santana",
+   "titulo": "Santinha",
+   "video": "N0X6U7UVeH4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Léo Santana",
+   "titulo": "Posturado e Calibrado",
+   "video": "o6RBsnoH7rw"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Banda Calypso",
+   "titulo": "Dançando Calypso",
+   "video": "rIXr6b9CR4U"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Banda Calypso",
+   "titulo": "Isso É Calypso",
+   "video": "TZNew1Ym8S4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Banda Calypso",
+   "titulo": "Pra Te Esquecer",
+   "video": "g2n0rH3T1Mk"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Aline Barros",
+   "titulo": "Casa do Pai",
+   "video": "gghgrf-l1aE"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Aline Barros",
+   "titulo": "Rendido Estou",
+   "video": "zoz7JtYL3PI"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Fernandinho",
+   "titulo": "Teus Sonhos",
+   "video": "tbXGo6Wg_mQ"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Fernandinho",
+   "titulo": "Grandes Coisas",
+   "video": "U78ZlBTCSFY"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Gabriela Rocha",
+   "titulo": "Atos 2",
+   "video": "ts-ioPk8-oQ"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Gabriela Rocha",
+   "titulo": "Hey Pai",
+   "video": "GfaPz3fcMCk"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Backstreet Boys",
+   "titulo": "Incomplete",
+   "video": "B7kvv2VCe2k"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bruno Mars",
+   "titulo": "That's What I Like",
+   "video": "F3R6eJKAz4M"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bruno Mars",
+   "titulo": "Marry You",
+   "video": "0aP9LMmmdi8"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Ed Sheeran",
+   "titulo": "The A Team",
+   "video": "39B76VqUFgA"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Ed Sheeran",
+   "titulo": "Happier",
+   "video": "io5RuiXKzBc"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Shakira",
+   "titulo": "Antología",
+   "video": "FV8nes2mEUQ"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Os Paralamas do Sucesso",
+   "titulo": "Aonde Quer Que Eu Vá",
+   "video": "V2pJr-zMUuA"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Os Paralamas do Sucesso",
+   "titulo": "Cuide Bem do Seu Amor",
+   "video": "AD4viKc5eck"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Titãs",
+   "titulo": "Família",
+   "video": "CMRsKw_c8s0"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Titãs",
+   "titulo": "Comida",
+   "video": "9nLAKAwOhk8"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Queen",
+   "titulo": "Another One Bites the Dust",
+   "video": "buD9hfzBTrc"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Queen",
+   "titulo": "Radio Ga Ga",
+   "video": "awiQ7u3H0gI"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Cazuza",
+   "titulo": "Brasil",
+   "video": "OUphYX1U04A"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Capital Inicial",
+   "titulo": "Algum Dia",
+   "video": "AtxF41iikcc"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Engenheiros do Hawaii",
+   "titulo": "Ninguém = Ninguém",
+   "video": "UehfX425EGk"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Raul Seixas",
+   "titulo": "Como Vovó Já Dizia",
+   "video": "GJm5IQs-ZwM"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Raul Seixas",
+   "titulo": "Medo da Chuva",
+   "video": "okvf1j0-69M"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Bon Jovi",
+   "titulo": "You Give Love a Bad Name",
+   "video": "kbnIAia6ejs"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Bon Jovi",
+   "titulo": "Wanted Dead or Alive",
+   "video": "Yk1H8LxW0bI"
+  },
+  {
+   "genero": "Rock",
+   "artista": "The Beatles",
+   "titulo": "Help!",
+   "video": "syT2eAP08Q0"
+  },
+  {
+   "genero": "Rock",
+   "artista": "The Beatles",
+   "titulo": "Something",
+   "video": "fkmfbKXsZUI"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Raimundos",
+   "titulo": "Selim",
+   "video": "Oo_5BLmrUmY"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Mamonas Assassinas",
+   "titulo": "1406",
+   "video": "dTUDK3O_H5s"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Pitty",
+   "titulo": "Memórias",
+   "video": "qjuSghLpd1s"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Guns N' Roses",
+   "titulo": "Don't Cry",
+   "video": "L3eV3CSj6kw"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Guns N' Roses",
+   "titulo": "Welcome to the Jungle",
+   "video": "6DqkVVTaepI"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Coldplay",
+   "titulo": "Clocks",
+   "video": "BbaxinDH_C0"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Coldplay",
+   "titulo": "Paradise",
+   "video": "zjNh2dBv5_s"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Los Hermanos",
+   "titulo": "Sentimental",
+   "video": "Ga2Ja4O6k7c"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Ultraje a Rigor",
+   "titulo": "Rebelde Sem Causa",
+   "video": "yKy-Hinj_rI"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Linkin Park",
+   "titulo": "Crawling",
+   "video": "zm7bPm40DNk"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Avril Lavigne",
+   "titulo": "Girlfriend",
+   "video": "rInfsisenFQ"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Barão Vermelho",
+   "titulo": "Por Você",
+   "video": "NwPA-AhqW5M"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Barão Vermelho",
+   "titulo": "Maior Abandonado",
+   "video": "YUXl2TSSAaw"
   }
  ]
 };
