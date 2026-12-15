@@ -817,6 +817,12 @@
   let depoisDaNota = null, timerNota = 0, animNota = 0;
   const NOITE = 12 * 3600 * 1000;  // o "ranking da noite" vale as últimas 12 horas
 
+  // App do Windows (janela própria, WebView2): ele mesmo libera o microfone, sem perguntar; quem pode
+  // bloquear é a privacidade do Windows.
+  const appWin = !!window.KARAOKE_NATIVO && !appMac;
+  const AVISO_MIC_WINDOWS = "O Windows bloqueou o microfone: abra Configurações › Privacidade › Microfone e ligue " +
+    "\u201cPermitir que aplicativos acessem o microfone\u201d e \u201cPermitir que aplicativos da área de trabalho acessem o microfone\u201d. " +
+    "Depois feche e abra o Karaokê.";
   function mostrarBotaoPontuacao() {
     btnPontuacao.setAttribute("aria-pressed", pontuacaoLigada);
     btnPontuacao.querySelector("b").textContent = pontuacaoLigada ? "ligada" : "desligada";
@@ -868,9 +874,12 @@
         alert("Não consegui usar o microfone.\n\n" +
           (e && e.name === "NotAllowedError"
             ? (appMac ? "O Mac bloqueou: abra Ajustes do Sistema › Privacidade e Segurança › Microfone, ligue o Karaokê e abra o programa de novo."
+               : appWin ? AVISO_MIC_WINDOWS
                       : "O navegador bloqueou: clique no cadeado ao lado do endereço e permita o microfone.")
             : e && e.name === "NotFoundError" ? "Nenhum microfone encontrado neste computador."
-            : "Abra o Karaokê pelo atalho \u201cAbrir Karaokê\u201d e tente de novo."));
+            : e && e.name === "NotReadableError" ? "O microfone está ocupado por outro programa (Zoom, Teams, câmera…). Feche o outro programa e tente de novo."
+            : "Abra o Karaokê pelo atalho \u201cAbrir Karaokê\u201d e tente de novo.") +
+          (e && e.name ? `\n\n(código: ${e.name})` : ""));
       }
     }
     guardar("pontuacao", pontuacaoLigada);
@@ -960,7 +969,9 @@
   if (pontuacaoLigada && !TELAO && !P.nativo && navigator.mediaDevices?.getUserMedia) {
     navigator.mediaDevices.getUserMedia({ audio: true })
       .then((s) => { s.getTracks().forEach((t) => t.stop()); preencherMics(); })  // com a permissão, aparecem os nomes
-      .catch(() => {});
+      .catch((e) => {  // no app do Windows não há pergunta: avisa já ao abrir se o Windows bloqueou
+        if (appWin && e && e.name === "NotAllowedError") alert("A pontuação precisa do microfone.\n\n" + AVISO_MIC_WINDOWS);
+      });
   }
 
   // ------------------------------------------------------------ resumo da noite
