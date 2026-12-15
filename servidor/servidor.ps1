@@ -7,7 +7,9 @@
 #   GET  /api/info              {"celular": "http://IP:porta/celular.html" ou null, "sessao": "..."}
 #   POST /api/pedido            {"id": "...", "cantor": "..."}  -> {"ok": true, "n": N, "sessao": "..."}
 #   GET  /api/pedidos?desde=N   {"sessao": "...", "pedidos": [{"n", "id", "cantor"}, ...]}
-#   GET  /api/fila              o que o player publicou (a fila, para mostrar no celular)
+#        &espera=1              se nao houver pedido novo, segura a resposta ate chegar um (no maximo 20 s)
+#   GET  /api/fila              o que o player publicou (a fila, para mostrar no celular); cabecalho X-Fila-Versao
+#        ?versao=V&espera=1     segura a resposta ate a fila mudar da versao V (no maximo 20 s)
 #   POST /api/fila              so o proprio computador (o player) pode publicar
 #   POST /api/evento            {"tipo": "reacao", "valor": "<emoji>"}  (reacao para quem esta cantando)
 #   GET  /api/eventos?desde=N   {"sessao": "...", "eventos": [{"n", "tipo", "valor"}, ...]}
@@ -36,6 +38,7 @@ $reacoes = @(0x1F44F, 0x1F60D, 0x1F525, 0x1F929, 0x1F345, 0x1F44E, 0x1F602, 0x1F
 # frases (o texto fica no app.js e no celular.html)
 $reacoes += @("f:arrasou", "f:quevoz", "f:amei", "f:bis", "f:idolo", "f:patrao", "f:freddie", "f:saidai", "f:microfone", "f:franguinho", "f:porco")
 $script:filaPublicada = $utf8.GetBytes('{"fila":[],"agora":null}')
+$script:versaoFila = 0
 # mensagem livre: ate 40 letras; 5 seguidas, depois 1 a cada 20 s por celular (o mesmo no servidor.py e no celular.js)
 $mensagemMax = 40
 $mensagemSeguidas = 5
@@ -170,9 +173,11 @@ function Objeto($pares) {
   return "{" + ($itens -join ",") + "}"
 }
 
-function Json($stream, [string]$status, $obj) {
+function Json($stream, [string]$status, $obj, $extra) {
   if ($obj -is [byte[]]) { $b = $obj } else { $b = $utf8.GetBytes([string]$obj) }
-  Enviar $stream $status "application/json; charset=utf-8" $b @{ "Cache-Control" = "no-store" } $null
+  $h = @{ "Cache-Control" = "no-store" }
+  if ($extra) { foreach ($k in $extra.Keys) { $h[$k] = $extra[$k] } }
+  Enviar $stream $status "application/json; charset=utf-8" $b $h $null
 }
 
 function DoComputador($cliente) {
@@ -181,8 +186,11 @@ function DoComputador($cliente) {
   return [System.Net.IPAddress]::IsLoopback($a)
 }
 
-function Api($cliente, $stream, [string]$metodo, [string]$caminho, [byte[]]$corpo) {
+# Devolve "esperar" (sem responder) quando o GET pediu espera=1 e ainda nao ha novidade;
+# o laco principal guarda a conexao e chama de novo, com $podeEsperar falso quando passam 20 s.
+function Api($cliente, $stream, [string]$metodo, [string]$caminho, [byte[]]$corpo, [bool]$podeEsperar = $true) {
   $rota = $caminho.Split("?")[0]
+  $espera = $podeEsperar -and ($caminho -match '[?&]espera=1(&|$)')
   if ($metodo -eq "GET" -and $rota -eq "/api/info") {
     $ip = IpDaRede
     $cel = $null
@@ -192,6 +200,8 @@ function Api($cliente, $stream, [string]$metodo, [string]$caminho, [byte[]]$corp
   if ($metodo -eq "GET" -and $rota -eq "/api/pedidos") {
     $desde = 0
     if ($caminho -match 'desde=(\d{1,9})') { $desde = [int]$Matches[1] }
+    # desde > contador: o servidor foi reiniciado, responde ja para o player ver a sessao nova
+    if ($espera -and $desde -eq $script:contador) { return "esperar" }
     $novos = foreach ($p in $script:pedidos) {
       if ($p.n -gt $desde) { Objeto ([ordered]@{ n = (Texto $p.n); id = (Texto $p.id); cantor = (Texto $p.cantor) }) }
     }
@@ -235,7 +245,8 @@ function Api($cliente, $stream, [string]$metodo, [string]$caminho, [byte[]]$corp
     return Json $stream "200 OK" '{"ok":true}'
   }
   if ($metodo -eq "GET" -and $rota -eq "/api/fila") {
-    return Json $stream "200 OK" $script:filaPublicada
+    if ($espera -and $caminho -match '[?&]versao=(\d{1,9})' -and [int]$Matches[1] -eq $script:versaoFila) { return "esperar" }
+    return Json $stream "200 OK" $script:filaPublicada @{ "X-Fila-Versao" = [string]$script:versaoFila }
   }
   if ($metodo -eq "POST" -and $rota -eq "/api/pedido") {
     $o = $null
@@ -258,6 +269,7 @@ function Api($cliente, $stream, [string]$metodo, [string]$caminho, [byte[]]$corp
     if ($corpo.Length -gt 0 -and $corpo.Length -le 131072) { try { $null = $utf8.GetString($corpo) | ConvertFrom-Json; $ok = $true } catch { } }
     if (-not $ok) { return Json $stream "400 Bad Request" '{"erro":"fila invalida"}' }
     $script:filaPublicada = $corpo
+    $script:versaoFila++
     return Json $stream "200 OK" '{"ok":true}' 
   }
   return Json $stream "404 Not Found" '{"erro":"nao existe"}' 
@@ -334,6 +346,7 @@ function LerPedido([byte[]]$dados) {
 # Um cliente por vez, sem travar: o navegador abre conexoes "de reserva" que nao mandam nada,
 # entao cada conexao so e atendida quando o pedido inteiro chegou.
 $clientes = New-Object System.Collections.ArrayList
+$esperando = New-Object System.Collections.ArrayList  # GETs com espera=1 aguardando novidade
 $tmp = New-Object byte[] 65536
 while ($true) {
   $trabalhou = $false
@@ -356,8 +369,14 @@ while ($true) {
       $p = $null
       if ($cl.buf.Length -gt 0) { $p = LerPedido $cl.buf.ToArray() }
       if ($p) {
-        if ($p.caminho.StartsWith("/api/")) { Api $c $s $p.metodo $p.caminho $p.corpo }
+        $r = $null
+        if ($p.caminho.StartsWith("/api/")) { $r = Api $c $s $p.metodo $p.caminho $p.corpo }
         else { Arquivo $s $p.metodo $p.caminho $p.headers }
+        if (@($r) -contains "esperar") {
+          [void]$esperando.Add(@{ c = $c; p = $p; ate = [DateTime]::UtcNow.AddSeconds(20) })
+          $clientes.Remove($cl)
+          continue
+        }
         $s.Flush()
         $fechar = $true
       } elseif ($cl.buf.Length -gt 300000 -or ([DateTime]::UtcNow - $cl.t).TotalSeconds -gt 15) {
@@ -372,6 +391,22 @@ while ($true) {
     if ($fechar) {
       try { $c.Close() } catch { }
       $clientes.Remove($cl)
+    }
+  }
+  foreach ($e in @($esperando)) {
+    $c = $e.c; $fechar = $false
+    try {
+      if ($c.Client.Poll(0, [System.Net.Sockets.SelectMode]::SelectRead) -and $c.Available -eq 0) {
+        $fechar = $true  # o navegador desistiu de esperar
+      } else {
+        $s = $c.GetStream()
+        $r = Api $c $s $e.p.metodo $e.p.caminho $e.p.corpo ([DateTime]::UtcNow -lt $e.ate)
+        if (-not (@($r) -contains "esperar")) { $s.Flush(); $fechar = $true; $trabalhou = $true }
+      }
+    } catch { $fechar = $true }
+    if ($fechar) {
+      try { $c.Close() } catch { }
+      $esperando.Remove($e)
     }
   }
   if (-not $trabalhou) { Start-Sleep -Milliseconds 8 }

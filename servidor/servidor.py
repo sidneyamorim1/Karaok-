@@ -8,7 +8,9 @@ API do celular (a mesma no servidor.ps1 do Windows e no app do Mac):
                                "celular_ip": "http://IP:porta/celular.html" ou null, "sessao": "..."}
   POST /api/pedido            {"id": "...", "cantor": "..."}  -> {"ok": true, "n": N, "sessao": "..."}
   GET  /api/pedidos?desde=N   {"sessao": "...", "pedidos": [{"n", "id", "cantor"}, ...]}
-  GET  /api/fila              o que o player publicou (a fila, para mostrar no celular)
+       &espera=1              se não houver pedido novo, segura a resposta até chegar um (no máximo 20 s)
+  GET  /api/fila              o que o player publicou (a fila, para mostrar no celular); cabeçalho X-Fila-Versao
+       ?versao=V&espera=1     segura a resposta até a fila mudar da versão V (no máximo 20 s)
   POST /api/fila              só o próprio computador (o player) pode publicar
   POST /api/evento            {"tipo": "reacao", "valor": "🔥"}  (reação para quem está cantando)
                               {"tipo": "mensagem", "valor": "texto livre"}  (até 40 letras; 5 seguidas, depois 1 a cada 20 s por celular)
@@ -39,6 +41,8 @@ REACOES = {"👏", "😍", "🔥", "🤩", "🍅", "👎", "😂", "🤡", "🥱
            "f:arrasou", "f:quevoz", "f:amei", "f:bis", "f:idolo", "f:patrao", "f:freddie", "f:saidai", "f:microfone", "f:franguinho", "f:porco"}
 
 trava = threading.Lock()
+mudou = threading.Condition(trava)  # acorda quem espera um pedido novo ou uma fila nova
+ESPERA_MAX = 20       # segundos que um GET com espera=1 fica aguardando
 pedidos = []          # [{"n", "id", "cantor"}]
 contador = 0
 eventos = []          # [{"n", "tipo", "valor"}] reações mandadas pelo celular
@@ -55,6 +59,7 @@ def limpar_mensagem(t):
     return t if 0 < len(t) <= MENSAGEM_MAX else None
 contador_eventos = 0
 fila_publicada = b'{"fila":[],"agora":null}'
+versao_fila = 0
 porta_em_uso = 0
 
 
@@ -161,12 +166,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         super().end_headers()
 
     # ---------------------------------------------------------------- API
-    def _json(self, codigo, dados):
+    def _json(self, codigo, dados, extra=None):
         corpo = dados if isinstance(dados, bytes) else json.dumps(dados, ensure_ascii=False).encode("utf-8")
         self.send_response(codigo)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(corpo)))
         self.send_header("Cache-Control", "no-store")
+        for k, v in (extra or {}).items():
+            self.send_header(k, v)
         self.end_headers()
         self.wfile.write(corpo)
 
@@ -191,11 +198,15 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             pelo_nome = f"http://{NOME_LOCAL}{sufixo_porta()}/celular.html" if nome_anunciado else None
             return self._json(200, {"celular": pelo_nome or pelo_ip, "celular_ip": pelo_ip, "sessao": SESSAO})
         if url.path == "/api/pedidos":
+            q = parse_qs(url.query)
             try:
-                desde = int(parse_qs(url.query).get("desde", ["0"])[0])
+                desde = int(q.get("desde", ["0"])[0])
             except ValueError:
                 desde = 0
             with trava:
+                # desde > contador: o servidor foi reiniciado, responde já para o player ver a sessão nova
+                if q.get("espera") == ["1"] and desde <= contador:
+                    mudou.wait_for(lambda: contador > desde, timeout=ESPERA_MAX)
                 novos = [p for p in pedidos if p["n"] > desde]
             return self._json(200, {"sessao": SESSAO, "pedidos": novos})
         if url.path == "/api/eventos":
@@ -207,14 +218,18 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 novos = [e for e in eventos if e["n"] > desde]
             return self._json(200, {"sessao": SESSAO, "eventos": novos})
         if url.path == "/api/fila":
+            q = parse_qs(url.query)
             with trava:
-                return self._json(200, fila_publicada)
+                if q.get("espera") == ["1"] and q.get("versao") == [str(versao_fila)]:
+                    mudou.wait_for(lambda: q["versao"] != [str(versao_fila)], timeout=ESPERA_MAX)
+                corpo, versao = fila_publicada, versao_fila
+            return self._json(200, corpo, {"X-Fila-Versao": str(versao)})
         if url.path.startswith("/api/"):
             return self._json(404, {"erro": "não existe"})
         return super().do_GET()
 
     def do_POST(self):
-        global contador, contador_eventos, fila_publicada
+        global contador, contador_eventos, fila_publicada, versao_fila
         url = urlparse(self.path)
         if url.path == "/api/evento":
             try:
@@ -256,6 +271,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 pedidos.append({"n": contador, "id": mid, "cantor": cantor})
                 del pedidos[:-MAX_PEDIDOS]
                 n = contador
+                mudou.notify_all()
             return self._json(200, {"ok": True, "n": n, "sessao": SESSAO})
         if url.path == "/api/fila":
             if not self._do_computador():
@@ -267,6 +283,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 return self._json(400, {"erro": "fila inválida"})
             with trava:
                 fila_publicada = bruto
+                versao_fila += 1
+                mudou.notify_all()
             return self._json(200, {"ok": True})
         return self._json(404, {"erro": "não existe"})
 

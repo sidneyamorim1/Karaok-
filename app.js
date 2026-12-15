@@ -1223,14 +1223,17 @@
     }, 150);
   }
 
+  // Devolve true quando teve novidade (pedido ou sessão nova), para buscar de novo na hora.
   async function buscarPedidos() {
     try {
-      const r = await fetch(`api/pedidos?desde=${cel.visto}`, { cache: "no-store" });
-      if (!r.ok) return;
+      // espera=1: o servidor segura a resposta até chegar um pedido (até 20 s). Assim o pedido aparece
+      // na hora, e sem depender de relógio: com a janela do notebook escondida, os relógios atrasam.
+      const r = await fetch(`api/pedidos?desde=${cel.visto}&espera=1`, { cache: "no-store" });
+      if (!r.ok) return false;
       const d = await r.json();
       if (d.sessao !== cel.sessao) {  // o servidor foi reiniciado: a contagem recomeça
         cel.sessao = d.sessao; cel.visto = 0;
-        if (d.pedidos.length === 0) { guardar("celular", { sessao: cel.sessao, visto: 0 }); return; }
+        if (d.pedidos.length === 0) { guardar("celular", { sessao: cel.sessao, visto: 0 }); return true; }
       }
       let novos = 0;
       for (const p of d.pedidos) {
@@ -1245,7 +1248,17 @@
       guardar("celular", { sessao: cel.sessao, visto: cel.visto });
       if (novos) { guardar("nomes", nomes); salvarFila(); }
       else if (d.pedidos.length) publicarFila();
-    } catch {}
+      return d.pedidos.length > 0;
+    } catch { return false; }
+  }
+
+  async function lacoPedidos() {
+    for (;;) {
+      const t0 = Date.now();
+      const novidade = await buscarPedidos();
+      // resposta vazia e rápida = erro ou servidor sem espera: dá um respiro antes de tentar de novo
+      if (!novidade && Date.now() - t0 < 1000) await new Promise((ok) => setTimeout(ok, 2000));
+    }
   }
 
   // "karaoke.local/celular.html · ou 192.168.0.5/celular.html" (o IP fica de reserva para quem o nome não abrir)
@@ -1283,8 +1296,7 @@
       $("#cel-cartao").hidden = false;
     }
     publicarFila();
-    buscarPedidos();
-    setInterval(buscarPedidos, 2000);
+    lacoPedidos();
   }
 
   // reações mandadas pelo celular: vão direto para o telão

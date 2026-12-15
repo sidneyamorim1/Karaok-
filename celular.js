@@ -1,5 +1,5 @@
 /* Karaokê — página do celular: o convidado escolhe a música, escreve o nome e ela vai para a fila
-   do computador (POST /api/pedido no servidor local; o player busca os pedidos a cada 2 s). */
+   do computador (POST /api/pedido no servidor local; o player recebe o pedido na hora, por espera no servidor). */
 (() => {
   "use strict";
   const $ = (s) => document.querySelector(s);
@@ -224,15 +224,22 @@
     .some((x) => normalizar(x).trim() === normalizar(meuNome).trim());
   const porId = (id) => MUSICAS.find((m) => m.id === id) || { titulo: "?", artista: "" };
 
-  async function atualizarFila() {
+  // espera: o servidor segura a resposta até a fila mudar (até 20 s), então a fila aparece na hora
+  let versaoFila = null;
+  async function atualizarFila(espera) {
     try {
-      const r = await fetch("api/fila", { cache: "no-store" });
+      const q = espera && versaoFila !== null ? `?versao=${versaoFila}&espera=1` : "";
+      const r = await fetch("api/fila" + q, { cache: "no-store" });
       if (!r.ok) throw 0;
+      const v = r.headers.get("X-Fila-Versao");
+      const mudou = v === null || v !== versaoFila;
+      versaoFila = v;
       ultimaFila = await r.json();
       $("#sem-conexao").hidden = true;
+      if (espera && !mudou) return false;  // nada mudou (passaram os 20 s): não precisa redesenhar
     } catch {
       $("#sem-conexao").hidden = false;
-      return;
+      return false;
     }
     const f = ultimaFila || {};
     const fila = Array.isArray(f.fila) ? f.fila : [];
@@ -263,12 +270,21 @@
     badge.hidden = !todos.length;
     badge.textContent = todos.length;
     if (minhaVez === 0 && ag && !mesmoNome(ag.cantor)) badge.textContent = "você é o próximo!";
+    return true;
+  }
+
+  async function lacoFila() {
+    for (;;) {
+      const t0 = Date.now();
+      const mudou = await atualizarFila(true);
+      // sem conexão ou servidor sem espera: tenta de novo em 4 s, como antes
+      if (!mudou && Date.now() - t0 < 1000) await new Promise((ok) => setTimeout(ok, 4000));
+    }
   }
 
   renderGeneros();
   renderArtistas();
   renderMusicas();
-  atualizarFila();
-  setInterval(atualizarFila, 4000);
+  lacoFila();
   document.addEventListener("visibilitychange", () => { if (!document.hidden) atualizarFila(); });
 })();
