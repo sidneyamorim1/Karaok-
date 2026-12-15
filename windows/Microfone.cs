@@ -110,7 +110,7 @@ namespace Karaoke
             foreach (char c in s ?? "")
             {
                 if (c == '"' || c == '\\') sb.Append('\\').Append(c);
-                else if (c < 0x20 || c == ' ' || c == ' ') sb.AppendFormat("\\u{0:x4}", (int)c);
+                else if (c < 0x20 || c == '\u2028' || c == '\u2029') sb.AppendFormat("\\u{0:x4}", (int)c);
                 else sb.Append(c);
             }
             return sb.Append('"').ToString();
