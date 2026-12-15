@@ -813,7 +813,7 @@
   // ------------------------------------------------------------ pontuação
   const P = window.PontuacaoKaraoke;
   const elNota = $("#nota"), elMic = $("#mic"), btnPontuacao = $("#btn-pontuacao");
-  let pontuacaoLigada = ler("pontuacao", false);
+  let pontuacaoLigada = ler("pontuacao", true);
   let depoisDaNota = null, timerNota = 0, animNota = 0;
   const NOITE = 12 * 3600 * 1000;  // o "ranking da noite" vale as últimas 12 horas
 
@@ -1463,7 +1463,7 @@
     if (k === "fila") { fila = ler("fila", []).filter((f) => MUSICAS.some((m) => m.id === f.id)); renderFila(); }
     else if (k === "volPlay") { volPlay = ler("volPlay", volPlay); aplicarVolumes(); }
     else if (k === "pontuacao") {
-      pontuacaoLigada = ler("pontuacao", false);
+      pontuacaoLigada = ler("pontuacao", true);
       if (!pontuacaoLigada) P.desligar();
       mostrarBotaoPontuacao();
     }
