@@ -877,6 +877,12 @@
                : appWin ? AVISO_MIC_WINDOWS
                       : "O navegador bloqueou: clique no cadeado ao lado do endereço e permita o microfone.")
             : e && e.name === "NotFoundError" ? "Nenhum microfone encontrado neste computador."
+            : e && e.motivo === "bloqueado"   // app do Windows: há microfone, mas nenhum abriu
+              ? "O microfone existe, mas foi bloqueado. Quase sempre é o antivírus (Kaspersky, ESET, Norton, Avast…) " +
+                "protegendo o microfone de programas que ele não conhece.\n\n" +
+                "Abra o antivírus e coloque o Karaokê como “Confiável” (no Kaspersky: Configurações › " +
+                "Prevenção de intrusão de host › Gerenciar aplicativos › Karaoke › Confiável). " +
+                "Depois feche e abra o Karaokê."
             : e && e.name === "NotReadableError"
               ? (appWin ? "O Windows não deixou abrir o microfone. Confira:\n" +
                   "1. Configurações › Privacidade › Microfone: ligue \u201cPermitir que aplicativos acessem o microfone\u201d e \u201cPermitir que aplicativos da área de trabalho acessem o microfone\u201d.\n" +

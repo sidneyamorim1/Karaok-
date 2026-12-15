@@ -170,9 +170,22 @@ namespace Karaoke
                 if (string.IsNullOrEmpty(nome) || d.Value != nome) tentar.Add(new KeyValuePair<IntPtr, string>(new IntPtr(d.Key), d.Value));
 
             int r = -1;
+            bool ocupado = false;
             foreach (var t in tentar)
+            {
                 if ((r = Abrir(t.Key, t.Value)) == 0) break;
-            if (r != 0) { h = IntPtr.Zero; return lista.Count == 0 ? "nenhum" : "erro"; }
+                if (r == 4) ocupado = true;
+            }
+            if (r != 0)
+            {
+                h = IntPtr.Zero;
+                if (lista.Count == 0) return "nenhum";
+                if (ocupado) return "erro";
+                // há microfone, mas todos recusaram em todos os formatos (11): é o que acontece quando um
+                // antivírus (o Kaspersky, por exemplo) bloqueia o microfone de programas que ele não conhece
+                Registrar("todos os microfones recusaram: provável bloqueio de antivírus");
+                return "bloqueado";
+            }
 
             int bytesBuf = AMOSTRAS * 2 * canais;
             int tamHdr = Marshal.SizeOf(typeof(WAVEHDR));
