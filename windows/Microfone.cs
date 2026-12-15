@@ -13,9 +13,14 @@ namespace Karaoke
 {
     class Microfone
     {
-        const int TAXA = 44100, AMOSTRAS = 2048, BUFFERS = 4;
+        const int AMOSTRAS = 2048, BUFFERS = 4;
         const int WAVE_FORMAT_PCM = 1, WHDR_DONE = 1, CALLBACK_NULL = 0;
-        static readonly IntPtr WAVE_MAPPER = new IntPtr(-1);
+        // WAVE_MAPPER é ((UINT)-1): em 64 bits vale 0xFFFFFFFF, e não -1 de 64 bits
+        static readonly IntPtr WAVE_MAPPER = new IntPtr(0xFFFFFFFFL);
+        // formatos tentados, nesta ordem (taxa, canais): alguns microfones só abrem em 48000 ou em estéreo,
+        // e os fones Bluetooth ("viva-voz") só em 16000 ou 8000
+        static readonly int[,] FORMATOS = { { 44100, 1 }, { 48000, 1 }, { 44100, 2 }, { 48000, 2 }, { 32000, 1 }, { 22050, 1 }, { 16000, 1 }, { 8000, 1 } };
+        int taxa = 44100, canais = 1;
 
         [StructLayout(LayoutKind.Sequential)]
         struct WAVEFORMATEX
@@ -123,31 +128,58 @@ namespace Karaoke
         public object Dono { get; private set; }   // a janela (CoreWebView2) que está ouvindo
         Action<string> entregar;                  // manda o JavaScript para a janela que ouve
 
-        /// Liga o microfone ("" = o padrão do Windows). Devolve null se deu certo, ou o motivo.
+        // Abre o aparelho no primeiro formato que ele aceitar. Devolve o código do último waveInOpen (0 = ok).
+        int Abrir(IntPtr id, string nome)
+        {
+            int r = -1;
+            for (int f = 0; f < FORMATOS.GetLength(0); f++)
+            {
+                int t = FORMATOS[f, 0], c = FORMATOS[f, 1];
+                var fmt = new WAVEFORMATEX
+                {
+                    wFormatTag = WAVE_FORMAT_PCM, nChannels = (ushort)c, nSamplesPerSec = (uint)t, wBitsPerSample = 16,
+                    nBlockAlign = (ushort)(2 * c), nAvgBytesPerSec = (uint)(t * 2 * c), cbSize = 0,
+                };
+                r = waveInOpen(out h, id, ref fmt, IntPtr.Zero, IntPtr.Zero, CALLBACK_NULL);
+                if (r == 0) { taxa = t; canais = c; Registrar("abriu \"" + nome + "\" em " + t + " Hz, " + c + " canal(is)"); return 0; }
+                h = IntPtr.Zero;
+                if (r == 4) break;   // ocupado: outro formato não adianta
+            }
+            Registrar("não abriu \"" + nome + "\": waveInOpen=" + r + " (4=ocupado, 11=parâmetro inválido, 32=formato não aceito)");
+            return r;
+        }
+
+        /// Liga o microfone ("" = o padrão do Windows). Se o escolhido não abrir, tenta sozinho o padrão
+        /// e depois cada microfone do computador. Devolve null se deu certo, ou o motivo.
         public string Ligar(string nome, object dono, Action<string> entregarScript)
         {
             Desligar();
-            IntPtr id = WAVE_MAPPER;
+            var lista = Lista();   // lida agora: pega microfones ligados ou desligados depois que o app abriu
+            Registrar("microfones: " + (lista.Count == 0 ? "nenhum" : string.Join(", ", lista.ConvertAll(d => "[" + d.Key + "] " + d.Value))));
+
+            // ordem: o escolhido, o padrão do Windows, os outros
+            var tentar = new List<KeyValuePair<IntPtr, string>>();
             if (!string.IsNullOrEmpty(nome))
             {
-                var achou = Lista().Find(d => d.Value == nome);
-                if (achou.Value != null) id = new IntPtr(achou.Key);
+                var achou = lista.Find(d => d.Value == nome);
+                if (achou.Value != null) tentar.Add(new KeyValuePair<IntPtr, string>(new IntPtr(achou.Key), achou.Value));
                 else Registrar("microfone \"" + nome + "\" não encontrado: usando o padrão");
             }
-            var fmt = new WAVEFORMATEX
-            {
-                wFormatTag = WAVE_FORMAT_PCM, nChannels = 1, nSamplesPerSec = TAXA, wBitsPerSample = 16,
-                nBlockAlign = 2, nAvgBytesPerSec = TAXA * 2, cbSize = 0,
-            };
-            int r = waveInOpen(out h, id, ref fmt, IntPtr.Zero, IntPtr.Zero, CALLBACK_NULL);
-            Registrar("ligar \"" + (string.IsNullOrEmpty(nome) ? "(padrão)" : nome) + "\" waveInOpen=" + r + " (0=ok, 4=ocupado)");
-            if (r != 0) { h = IntPtr.Zero; return "erro"; }
+            tentar.Add(new KeyValuePair<IntPtr, string>(WAVE_MAPPER, "(padrão)"));
+            foreach (var d in lista)
+                if (string.IsNullOrEmpty(nome) || d.Value != nome) tentar.Add(new KeyValuePair<IntPtr, string>(new IntPtr(d.Key), d.Value));
 
+            int r = -1;
+            foreach (var t in tentar)
+                if ((r = Abrir(t.Key, t.Value)) == 0) break;
+            if (r != 0) { h = IntPtr.Zero; return lista.Count == 0 ? "nenhum" : "erro"; }
+
+            int bytesBuf = AMOSTRAS * 2 * canais;
             int tamHdr = Marshal.SizeOf(typeof(WAVEHDR));
             cabecalhos = new IntPtr[BUFFERS];
             for (int i = 0; i < BUFFERS; i++)
             {
-                var hdr = new WAVEHDR { lpData = Marshal.AllocHGlobal(AMOSTRAS * 2), dwBufferLength = AMOSTRAS * 2 };
+                var hdr = new WAVEHDR { lpData = Marshal.AllocHGlobal(bytesBuf), dwBufferLength = (uint)bytesBuf };
                 cabecalhos[i] = Marshal.AllocHGlobal(tamHdr);
                 Marshal.StructureToPtr(hdr, cabecalhos[i], false);
                 waveInPrepareHeader(h, cabecalhos[i], tamHdr);
@@ -170,7 +202,8 @@ namespace Karaoke
         {
             int tamHdr = Marshal.SizeOf(typeof(WAVEHDR));
             int offFlags = Marshal.OffsetOf(typeof(WAVEHDR), "dwFlags").ToInt32();
-            var amostras = new short[AMOSTRAS];
+            int nc = canais, sr = taxa;
+            var amostras = new short[AMOSTRAS * nc];
             var floats = new float[AMOSTRAS];
             var bytes = new byte[AMOSTRAS * 4];
             DateTime ultimoLog = DateTime.MinValue;
@@ -183,12 +216,18 @@ namespace Karaoke
                     var hdr = (WAVEHDR)Marshal.PtrToStructure(p, typeof(WAVEHDR));
                     if ((hdr.dwFlags & WHDR_DONE) == 0) continue;
                     algum = true;
-                    int n = (int)hdr.dwBytesRecorded / 2;
+                    int n = Math.Min((int)hdr.dwBytesRecorded / (2 * nc), AMOSTRAS);   // quadros
                     if (n > 0)
                     {
-                        Marshal.Copy(hdr.lpData, amostras, 0, n);
+                        Marshal.Copy(hdr.lpData, amostras, 0, n * nc);
                         double soma = 0;
-                        for (int i = 0; i < n; i++) { floats[i] = amostras[i] / 32768f; soma += floats[i] * floats[i]; }
+                        for (int i = 0; i < n; i++)
+                        {
+                            float v = 0;
+                            for (int k = 0; k < nc; k++) v += amostras[i * nc + k];   // estéreo vira mono
+                            floats[i] = v / (32768f * nc);
+                            soma += floats[i] * floats[i];
+                        }
                         if ((DateTime.Now - ultimoLog).TotalSeconds > 3)
                         {
                             ultimoLog = DateTime.Now;
@@ -196,7 +235,7 @@ namespace Karaoke
                         }
                         Buffer.BlockCopy(floats, 0, bytes, 0, n * 4);
                         string b64 = Convert.ToBase64String(bytes, 0, n * 4);
-                        entregar?.Invoke("window.PontuacaoKaraoke && PontuacaoKaraoke.__amostras('" + b64 + "', " + TAXA + ")");
+                        entregar?.Invoke("window.PontuacaoKaraoke && PontuacaoKaraoke.__amostras('" + b64 + "', " + sr + ")");
                     }
                     Marshal.WriteInt32(p, offFlags, (int)(hdr.dwFlags & ~(uint)WHDR_DONE));
                     if (ligado) waveInAddBuffer(h, p, tamHdr);

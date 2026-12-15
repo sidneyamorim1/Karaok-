@@ -47,7 +47,7 @@ window.PontuacaoKaraoke = (() => {
     nat.espera = null;
     if (!e) return;
     if (r === "ok") e.ok();
-    else enviarNativo("mic:log:falhou ao ligar: " + r), e.falha(Object.assign(new Error(r), { name: r === "negado" ? "NotAllowedError" : "NotReadableError" }));
+    else enviarNativo("mic:log:falhou ao ligar: " + r), e.falha(Object.assign(new Error(r), { name: r === "negado" ? "NotAllowedError" : r === "nenhum" ? "NotFoundError" : "NotReadableError" }));
   }
   function amostrasNativas(b64, sr) {  // Float32 do app, em base64: guarda as 2048 mais recentes
     nat.sr = sr;
