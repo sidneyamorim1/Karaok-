@@ -833,7 +833,8 @@
       } catch (e) {
         alert("Não consegui usar o microfone.\n\n" +
           (e && e.name === "NotAllowedError"
-            ? "O navegador bloqueou: clique no cadeado ao lado do endereço e permita o microfone."
+            ? (appMac ? "O Mac bloqueou: abra Ajustes do Sistema › Privacidade e Segurança › Microfone, ligue o Karaokê e abra o programa de novo."
+                      : "O navegador bloqueou: clique no cadeado ao lado do endereço e permita o microfone.")
             : e && e.name === "NotFoundError" ? "Nenhum microfone encontrado neste computador."
             : "Abra o Karaokê pelo atalho \u201cAbrir Karaokê\u201d e tente de novo."));
       }
@@ -920,6 +921,11 @@
     if (confirm("Zerar o ranking da noite?")) { guardar("ranking", []); renderRanking(); }
   });
   mostrarBotaoPontuacao();
+  // com a pontuação ligada, pede o microfone já ao abrir (e solta logo: quem ouve é a janela que toca a música)
+  if (pontuacaoLigada && !TELAO && navigator.mediaDevices?.getUserMedia) {
+    navigator.mediaDevices.getUserMedia({ audio: true })
+      .then((s) => s.getTracks().forEach((t) => t.stop())).catch(() => {});
+  }
 
   // ------------------------------------------------------------ resumo da noite
   // Cada música que começa entra no histórico (últimas 12 h, como o ranking).
