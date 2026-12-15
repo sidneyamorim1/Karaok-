@@ -72,8 +72,16 @@ window.PontuacaoKaraoke = (() => {
     if (stream) desligar();
     if (nativo) { await ligarNativo(id); dispositivo = id; return; }
     const audio = { echoCancellation: true, noiseSuppression: true, autoGainControl: true };
+    const pedir = (a) => navigator.mediaDevices.getUserMedia({ audio: id ? { ...a, deviceId: { exact: id } } : a });
     try {
-      stream = await navigator.mediaDevices.getUserMedia({ audio: id ? { ...audio, deviceId: { exact: id } } : audio });
+      try {
+        stream = await pedir(audio);
+      } catch (e) {
+        // NotReadableError: alguns microfones (no Windows, por exemplo) não abrem com o tratamento de
+        // eco/ruído; tenta de novo pedindo o som puro
+        if (e.name !== "NotReadableError") throw e;
+        stream = await pedir({ echoCancellation: false, noiseSuppression: false, autoGainControl: false });
+      }
     } catch (e) {
       // o microfone escolhido sumiu (desligado da USB): usa o padrão
       if (!id || (e.name !== "OverconstrainedError" && e.name !== "NotFoundError")) throw e;

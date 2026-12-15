@@ -877,7 +877,13 @@
                : appWin ? AVISO_MIC_WINDOWS
                       : "O navegador bloqueou: clique no cadeado ao lado do endereço e permita o microfone.")
             : e && e.name === "NotFoundError" ? "Nenhum microfone encontrado neste computador."
-            : e && e.name === "NotReadableError" ? "O microfone está ocupado por outro programa (Zoom, Teams, câmera…). Feche o outro programa e tente de novo."
+            : e && e.name === "NotReadableError"
+              ? (appWin ? "O Windows não deixou abrir o microfone. Confira:\n" +
+                  "1. Configurações › Privacidade › Microfone: ligue \u201cPermitir que aplicativos acessem o microfone\u201d e \u201cPermitir que aplicativos da área de trabalho acessem o microfone\u201d.\n" +
+                  "2. Feche outros programas que usam o microfone ou a câmera (Zoom, Teams, Câmera, WhatsApp).\n" +
+                  "3. Escolha outro microfone na lista ao lado do botão de pontuação.\n" +
+                  "Depois feche e abra o Karaokê."
+                : "O microfone está ocupado por outro programa (Zoom, Teams, câmera…). Feche o outro programa e tente de novo.")
             : "Abra o Karaokê pelo atalho \u201cAbrir Karaokê\u201d e tente de novo.") +
           (e && e.name ? `\n\n(código: ${e.name})` : ""));
       }
