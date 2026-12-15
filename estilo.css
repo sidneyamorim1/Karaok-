@@ -367,6 +367,15 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
 .btn-topo b { font-weight: 650; }
 #btn-pontuacao[aria-pressed="true"] { border-color: var(--destaque); color: var(--destaque); background: rgba(255,200,61,.08); }
 .contagem + .btn-topo { margin-left: 4px; }
+.escolha-mic { flex: none; position: relative; }
+.escolha-mic[hidden] { display: none; }
+.escolha-mic select {
+  appearance: none; -webkit-appearance: none; font: inherit; font-weight: 650; font-size: 14px; color: var(--texto-2);
+  background: var(--painel); border: 1px solid var(--linha); border-radius: 999px; padding: 8px 30px 8px 14px;
+  max-width: 220px; cursor: pointer; text-overflow: ellipsis;
+}
+.escolha-mic select:hover { color: var(--texto); border-color: var(--texto-3); }
+.escolha-mic::after { content: "▾"; position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--texto-3); pointer-events: none; }
 
 /* medidor do microfone no palco: barra que acende com a voz */
 .mic { display: inline-flex; align-items: center; gap: 8px; color: var(--texto-3); font-size: 13px; }

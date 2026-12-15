@@ -3,12 +3,12 @@
      presença — quanto da música a pessoa cantou (peso 25%);
      afinação  — se as notas caem perto de notas musicais, ≤ 10 cents = perfeito, ≥ 40 = desafinado (peso 50%);
      firmeza   — se a voz fica estável nas notas sustentadas (peso 25%).
-   Uso: PontuacaoKaraoke.ligar() (num clique, pede o microfone) → a cada quadro passo(agora, contando)
+   Uso: PontuacaoKaraoke.ligar(idDoMicrofone) (num clique, pede o microfone; vazio = o padrão do computador) → a cada quadro passo(agora, contando)
         → resultado() no fim da música. */
 window.PontuacaoKaraoke = (() => {
   "use strict";
 
-  let ctx = null, analisador = null, buf = null, stream = null;
+  let ctx = null, analisador = null, buf = null, stream = null, dispositivo = "";
   let m;
 
   const limitar = (x) => Math.max(0, Math.min(1, x));
@@ -21,11 +21,66 @@ window.PontuacaoKaraoke = (() => {
   }
   zerar();
 
-  async function ligar() {
-    if (stream) { if (ctx.state === "suspended") await ctx.resume(); return; }
-    stream = await navigator.mediaDevices.getUserMedia({
-      audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+  // ---- no app do Mac quem escuta o microfone é o próprio app (o WebKit, em alguns Macs, só recebia
+  // silêncio): ele manda as amostras por PontuacaoKaraoke.__amostras e a conta continua igual aqui.
+  const nativo = !!(window.KARAOKE_NATIVO && window.webkit?.messageHandlers?.karaoke);
+  const nat = { buf: new Float32Array(2048), sr: 48000, espera: null, lista: null };
+  const enviarNativo = (msg) => window.webkit.messageHandlers.karaoke.postMessage(msg);
+  async function ligarNativo(id) {
+    await new Promise((ok, falha) => {
+      nat.espera = { ok, falha };
+      enviarNativo("mic:ligar:" + id);
+      setTimeout(() => {
+        if (nat.espera) { nat.espera = null; enviarNativo("mic:log:o app não respondeu ao ligar"); falha(Object.assign(new Error("o app não respondeu"), { name: "NotReadableError" })); }
+      }, 8000);
     });
+    nat.buf.fill(0);
+    stream = { getTracks: () => [{ stop: () => enviarNativo("mic:desligar") }] };
+    ctx = { get sampleRate() { return nat.sr; }, state: "running", resume: async () => {}, close: async () => {} };
+    analisador = { getFloatTimeDomainData: (b) => b.set(nat.buf) };
+    buf = new Float32Array(nat.buf.length);
+  }
+  function estadoNativo(r) {  // resposta do app ao "mic:ligar"
+    const e = nat.espera;
+    nat.espera = null;
+    if (!e) return;
+    if (r === "ok") e.ok();
+    else enviarNativo("mic:log:falhou ao ligar: " + r), e.falha(Object.assign(new Error(r), { name: r === "negado" ? "NotAllowedError" : "NotReadableError" }));
+  }
+  function amostrasNativas(b64, sr) {  // Float32 do app, em base64: guarda as 2048 mais recentes
+    nat.sr = sr;
+    const bin = atob(b64), u8 = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+    const novo = new Float32Array(u8.buffer), B = nat.buf, n = novo.length;
+    if (n >= B.length) B.set(novo.subarray(n - B.length));
+    else { B.copyWithin(0, n); B.set(novo, B.length - n); }
+  }
+  // Microfones para escolher: no app do Mac, a lista vem do próprio Mac ([{id, nome}]); no navegador, null.
+  function listarMics() {
+    if (!nativo) return Promise.resolve(null);
+    return new Promise((ok) => {
+      nat.lista = ok;
+      enviarNativo("mic:lista");
+      setTimeout(() => { if (nat.lista === ok) { nat.lista = null; ok([]); } }, 3000);
+    });
+  }
+  function listaNativa(l) { const ok = nat.lista; nat.lista = null; if (ok) ok(Array.isArray(l) ? l : []); }
+
+  // id = microfone escolhido no app ("" = o padrão do computador). Trocar de microfone religa.
+  async function ligar(id = "") {
+    if (stream && id === dispositivo) { if (ctx.state === "suspended") await ctx.resume(); return; }
+    if (stream) desligar();
+    if (nativo) { await ligarNativo(id); dispositivo = id; return; }
+    const audio = { echoCancellation: true, noiseSuppression: true, autoGainControl: true };
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: id ? { ...audio, deviceId: { exact: id } } : audio });
+    } catch (e) {
+      // o microfone escolhido sumiu (desligado da USB): usa o padrão
+      if (!id || (e.name !== "OverconstrainedError" && e.name !== "NotFoundError")) throw e;
+      stream = await navigator.mediaDevices.getUserMedia({ audio });
+      id = "";
+    }
+    dispositivo = id;
     ctx = new (window.AudioContext || window.webkitAudioContext)();
     analisador = ctx.createAnalyser();
     analisador.fftSize = 2048;
@@ -88,13 +143,20 @@ window.PontuacaoKaraoke = (() => {
     m.ult = agora;
     analisador.getFloatTimeDomainData(buf);
     const r = detectarTom(buf, ctx.sampleRate);
-    const limiar = Math.max(0.01, m.piso * 3);
-    const voz = r.rms > limiar && r.clareza > 0.8 && r.freq > 70 && r.freq < 1100;
+    // Limiar com teto: com microfone longe (webcam) a caixa de som entra junto e, sem o teto, o "ruído
+    // de fundo" virava a própria música com a voz, e nenhuma voz passava (limiar chegava a 0,2).
+    const limiar = Math.max(0.01, Math.min(m.piso * 2.5, 0.03));
+    // clareza 0,7: voz misturada com a música do karaokê fica menos "limpa" que voz sozinha
+    const voz = r.rms > limiar && r.clareza > 0.7 && r.freq > 70 && r.freq < 1100;
     // o piso de ruído acompanha o ambiente (inclusive a música da caixa vazando no microfone)
     if (!voz) m.piso = m.piso * 0.98 + Math.min(r.rms, m.piso * 4) * 0.02;
     m.nivel = limitar(r.rms / 0.12);
     m.ultimo = { rms: +r.rms.toFixed(4), freq: Math.round(r.freq), clareza: +r.clareza.toFixed(2), limiar: +limiar.toFixed(4) };
     m.voz = voz;
+    if (nativo && contando && agora - (m.ultLog || 0) > 3000) {  // diagnóstico (mic.log do app do Mac)
+      m.ultLog = agora;
+      enviarNativo(`mic:log:leitura ${JSON.stringify(m.ultimo)} voz=${voz} · até agora ${m.cantando.toFixed(0)} s de voz em ${m.total.toFixed(0)} s`);
+    }
 
     if (!contando || !dt) { fecharSegmento(); return; }
     m.total += dt;
@@ -111,6 +173,8 @@ window.PontuacaoKaraoke = (() => {
 
   function resultado() {
     fecharSegmento();
+    if (nativo) enviarNativo(`mic:log:fim da música: contou ${m.total.toFixed(0)} s, com voz ${m.cantando.toFixed(0)} s, ` +
+                             `ligado=${!!stream}, última leitura ${JSON.stringify(m.ultimo || null)}`);
     if (m.total < 15) return null;                       // tocou muito pouco: não vale nota
     if (m.cantando < 6) return { semVoz: true };
     const presenca = limitar(m.cantando / (m.total * 0.5));  // ~metade da música costuma ter canto
@@ -121,7 +185,8 @@ window.PontuacaoKaraoke = (() => {
   }
 
   return {
-    ligar, desligar, zerar, passo, resultado,
+    ligar, desligar, zerar, passo, resultado, listarMics, nativo,
+    __estado: estadoNativo, __amostras: amostrasNativas, __lista: listaNativa,
     get ligado() { return !!stream; },
     get nivel() { return m.nivel; },
     get voz() { return m.voz; },

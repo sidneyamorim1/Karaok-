@@ -382,7 +382,7 @@
     pararContagem();
     elCartao.hidden = true;
     registrarHistorico();
-    if (pontuacaoLigada) { P.zerar(); P.ligar().catch(() => {}); }  // o clique permite ligar o microfone
+    if (pontuacaoLigada) { P.zerar(); P.ligar(micEscolhido()).catch(() => {}); }  // o clique permite ligar o microfone
     tocar();
   }
   $("#cartao-btn").addEventListener("click", comecar);
@@ -821,13 +821,47 @@
     btnPontuacao.setAttribute("aria-pressed", pontuacaoLigada);
     btnPontuacao.querySelector("b").textContent = pontuacaoLigada ? "ligada" : "desligada";
     elMic.hidden = !pontuacaoLigada;
+    $("#escolha-mic").hidden = !pontuacaoLigada || TELAO;
   }
+
+  // ---- escolha do microfone (fica guardada: id e nome, porque o id pode mudar quando o aparelho é religado)
+  const selMic = $("#sel-mic");
+  let mics = [];
+  function micEscolhido() {
+    const g = ler("microfone", null);
+    if (!g) return "";
+    const m = mics.find((d) => d.deviceId === g.id) || mics.find((d) => g.nome && d.label === g.nome);
+    return m ? m.deviceId : g.id || "";
+  }
+  async function preencherMics() {
+    if (P.nativo) {  // app do Mac: a lista vem do próprio Mac
+      mics = (await P.listarMics()).map((d) => ({ deviceId: d.id, label: d.nome }));
+    } else {
+    if (!navigator.mediaDevices?.enumerateDevices) return;
+    try {
+      // "default"/"communications" são apelidos do Chrome para o padrão: já existe a opção do padrão
+      mics = (await navigator.mediaDevices.enumerateDevices())
+        .filter((d) => d.kind === "audioinput" && d.deviceId && d.deviceId !== "default" && d.deviceId !== "communications");
+    } catch { return; }
+    }
+    const atualId = micEscolhido();
+    selMic.innerHTML = '<option value="">Microfone padrão do computador</option>' +
+      mics.map((d, i) => `<option value="${escapar(d.deviceId)}">${escapar(d.label || `Microfone ${i + 1}`)}</option>`).join("");
+    selMic.value = mics.some((d) => d.deviceId === atualId) ? atualId : "";
+  }
+  selMic.addEventListener("change", async () => {
+    const d = mics.find((x) => x.deviceId === selMic.value);
+    guardar("microfone", d ? { id: d.deviceId, nome: d.label } : null);
+    if (P.ligado) await P.ligar(micEscolhido()).catch(() => {});  // já escutando: troca na hora
+  });
+  navigator.mediaDevices?.addEventListener?.("devicechange", preencherMics);
+  preencherMics();
   btnPontuacao.addEventListener("click", async () => {
     if (pontuacaoLigada) {
       pontuacaoLigada = false; P.desligar();
     } else {
       try {
-        await P.ligar();
+        await P.ligar(micEscolhido());
         pontuacaoLigada = true;
         if (telaoLigado()) P.desligar();  // quem ouve o microfone é a janela do telão
       } catch (e) {
@@ -922,9 +956,11 @@
   });
   mostrarBotaoPontuacao();
   // com a pontuação ligada, pede o microfone já ao abrir (e solta logo: quem ouve é a janela que toca a música)
-  if (pontuacaoLigada && !TELAO && navigator.mediaDevices?.getUserMedia) {
+  // (no app do Mac quem pede é o próprio app, ao abrir)
+  if (pontuacaoLigada && !TELAO && !P.nativo && navigator.mediaDevices?.getUserMedia) {
     navigator.mediaDevices.getUserMedia({ audio: true })
-      .then((s) => s.getTracks().forEach((t) => t.stop())).catch(() => {});
+      .then((s) => { s.getTracks().forEach((t) => t.stop()); preencherMics(); })  // com a permissão, aparecem os nomes
+      .catch(() => {});
   }
 
   // ------------------------------------------------------------ resumo da noite
@@ -1472,6 +1508,9 @@
       pontuacaoLigada = ler("pontuacao", true);
       if (!pontuacaoLigada) P.desligar();
       mostrarBotaoPontuacao();
+    }
+    else if (k === "microfone") {  // escolhido no notebook: o telão, que escuta, troca na hora
+      preencherMics().then(() => { if (P.ligado) P.ligar(micEscolhido()).catch(() => {}); });
     }
     else if (TELAO && k === "cmd") { try { executarNoTelao(JSON.parse(e.newValue)); } catch {} }
     else if (!TELAO && k === "telao") { telao = ler("telao", null); renderRemoto(); }
