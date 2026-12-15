@@ -49,6 +49,8 @@ namespace Karaoke
         string relatorio = "";
         Form telao;
         WebView2 webTelao;
+        readonly Microfone mic = new Microfone();   // pontuação: o app escuta e manda o som para a página
+        int micPendente;                            // 1 = uma amostra a caminho da página
 
         public Principal()
         {
@@ -61,7 +63,7 @@ namespace Karaoke
             web = new WebView2 { Dock = DockStyle.Fill, DefaultBackgroundColor = Fundo };
             Controls.Add(web);
             Load += async (s, e) => await Iniciar();
-            FormClosed += (s, e) => PararServidor();
+            FormClosed += (s, e) => { mic.Desligar(); PararServidor(); };
         }
 
         async Task Iniciar()
@@ -157,6 +159,7 @@ namespace Karaoke
                 string m = null;
                 try { m = e.TryGetWebMessageAsString(); } catch { }
                 if (m == "telao") MostrarTelao();
+                else if (m != null && m.StartsWith("mic:")) TratarMic(c, janela, m);
             };
             c.ContainsFullScreenElementChanged += (s, e) => TelaCheia(janela, c.ContainsFullScreenElement);
             c.WindowCloseRequested += (s, e) => janela.Close();
@@ -189,7 +192,11 @@ namespace Karaoke
                     telao.Size = new Size(1280, 720);
                     telao.StartPosition = FormStartPosition.CenterScreen;
                 }
-                telao.FormClosed += (s, a) => { telao = null; webTelao = null; };
+                telao.FormClosed += (s, a) =>
+                {
+                    if (ReferenceEquals(mic.Dono, s)) mic.Desligar();
+                    telao = null; webTelao = null;
+                };
                 telao.Show();
                 await webTelao.EnsureCoreWebView2Async(ambiente);
                 Configurar(webTelao.CoreWebView2, telao);
@@ -200,6 +207,39 @@ namespace Karaoke
             {
                 adiar.Complete();
             }
+        }
+
+        // ------------------------------------------------------------ microfone da pontuação
+        void TratarMic(CoreWebView2 c, Form janela, string m)
+        {
+            if (m == "mic:lista")
+                _ = c.ExecuteScriptAsync("PontuacaoKaraoke.__lista(" + Microfone.ListaJson() + ")");
+            else if (m.StartsWith("mic:ligar:"))
+            {
+                string r = mic.Ligar(m.Substring(10), janela, js => Entregar(janela, c, js));
+                _ = c.ExecuteScriptAsync("PontuacaoKaraoke.__estado('" + (r ?? "ok") + "')");
+            }
+            else if (m == "mic:desligar")
+            {
+                if (ReferenceEquals(mic.Dono, janela)) mic.Desligar();  // o notebook não desliga o microfone do telão
+            }
+            else if (m.StartsWith("mic:log:"))
+                Microfone.Registrar("página: " + m.Substring(8));
+        }
+
+        // chamado pela leitura do microfone (outra thread): leva as amostras para a janela que ouve
+        void Entregar(Form janela, CoreWebView2 c, string js)
+        {
+            if (Interlocked.CompareExchange(ref micPendente, 1, 0) != 0) return;  // a anterior ainda não chegou
+            try
+            {
+                janela.BeginInvoke((Action)(async () =>
+                {
+                    try { await c.ExecuteScriptAsync(js); } catch { }
+                    finally { Interlocked.Exchange(ref micPendente, 0); }
+                }));
+            }
+            catch { Interlocked.Exchange(ref micPendente, 0); }
         }
 
         void MostrarTelao()

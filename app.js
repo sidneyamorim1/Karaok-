@@ -840,7 +840,7 @@
     return m ? m.deviceId : g.id || "";
   }
   async function preencherMics() {
-    if (P.nativo) {  // app do Mac: a lista vem do próprio Mac
+    if (P.nativo) {  // app do Mac/Windows: a lista vem do próprio sistema
       mics = (await P.listarMics()).map((d) => ({ deviceId: d.id, label: d.nome }));
     } else {
     if (!navigator.mediaDevices?.enumerateDevices) return;

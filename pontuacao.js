@@ -21,11 +21,13 @@ window.PontuacaoKaraoke = (() => {
   }
   zerar();
 
-  // ---- no app do Mac quem escuta o microfone é o próprio app (o WebKit, em alguns Macs, só recebia
-  // silêncio): ele manda as amostras por PontuacaoKaraoke.__amostras e a conta continua igual aqui.
-  const nativo = !!(window.KARAOKE_NATIVO && window.webkit?.messageHandlers?.karaoke);
+  // ---- nos apps do Mac e do Windows quem escuta o microfone é o próprio app (no Mac o WebKit só recebia
+  // silêncio; no Windows o WebView2 dava NotReadableError): ele manda as amostras por
+  // PontuacaoKaraoke.__amostras e a conta continua igual aqui.
+  const canal = window.webkit?.messageHandlers?.karaoke || window.chrome?.webview;
+  const nativo = !!(window.KARAOKE_NATIVO && canal);
   const nat = { buf: new Float32Array(2048), sr: 48000, espera: null, lista: null };
-  const enviarNativo = (msg) => window.webkit.messageHandlers.karaoke.postMessage(msg);
+  const enviarNativo = (msg) => canal.postMessage(msg);
   async function ligarNativo(id) {
     await new Promise((ok, falha) => {
       nat.espera = { ok, falha };
