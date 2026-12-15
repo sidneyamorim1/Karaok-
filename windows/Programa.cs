@@ -4,6 +4,8 @@
 // e mostra o player nesta janela. O telão ("Abrir telão") é uma segunda janela, que vai sozinha
 // para a outra tela (TV/projetor) em tela cheia. A música toca com som sem precisar de clique.
 using System;
+using System.Collections.Concurrent;
+using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
 using System.IO;
@@ -50,7 +52,9 @@ namespace Karaoke
         Form telao;
         WebView2 webTelao;
         readonly Microfone mic = new Microfone();   // pontuação: o app escuta e manda o som para a página
-        int micPendente;                            // 1 = uma amostra a caminho da página
+        readonly Dictionary<Form, CoreWebView2> ouvintes = new Dictionary<Form, CoreWebView2>();  // janelas com a pontuação ligada
+        readonly ConcurrentDictionary<Form, long> micPendente = new ConcurrentDictionary<Form, long>();  // hora da amostra a caminho (0 = nenhuma)
+        string micNome;                             // microfone aberto agora ("" = o padrão)
 
         public Principal()
         {
@@ -194,7 +198,7 @@ namespace Karaoke
                 }
                 telao.FormClosed += (s, a) =>
                 {
-                    if (ReferenceEquals(mic.Dono, s)) mic.Desligar();
+                    PararDeOuvir((Form)s);
                     telao = null; webTelao = null;
                 };
                 telao.Show();
@@ -210,36 +214,61 @@ namespace Karaoke
         }
 
         // ------------------------------------------------------------ microfone da pontuação
+        // Um só microfone para as duas janelas: o som vai para todas as que ligaram a pontuação (notebook e
+        // telão), e ele só desliga quando a última desliga. Antes ia só para a última que pediu, e a outra
+        // ficava "ligada" recebendo silêncio.
         void TratarMic(CoreWebView2 c, Form janela, string m)
         {
             if (m == "mic:lista")
                 _ = c.ExecuteScriptAsync("PontuacaoKaraoke.__lista(" + Microfone.ListaJson() + ")");
             else if (m.StartsWith("mic:ligar:"))
             {
-                string r = mic.Ligar(m.Substring(10), janela, js => Entregar(janela, c, js));
+                string nome = m.Substring(10), r = null;
+                lock (ouvintes) ouvintes[janela] = c;
+                if (!mic.Ligado || nome != micNome)   // outro microfone escolhido: troca para todas as janelas
+                {
+                    r = mic.Ligar(nome, this, Entregar);
+                    micNome = r == null ? nome : null;
+                    if (r != null) lock (ouvintes) ouvintes.Clear();
+                }
                 _ = c.ExecuteScriptAsync("PontuacaoKaraoke.__estado('" + (r ?? "ok") + "')");
             }
             else if (m == "mic:desligar")
-            {
-                if (ReferenceEquals(mic.Dono, janela)) mic.Desligar();  // o notebook não desliga o microfone do telão
-            }
+                PararDeOuvir(janela);
             else if (m.StartsWith("mic:log:"))
                 Microfone.Registrar("página: " + m.Substring(8));
         }
 
-        // chamado pela leitura do microfone (outra thread): leva as amostras para a janela que ouve
-        void Entregar(Form janela, CoreWebView2 c, string js)
+        void PararDeOuvir(Form janela)
         {
-            if (Interlocked.CompareExchange(ref micPendente, 1, 0) != 0) return;  // a anterior ainda não chegou
+            bool vazio;
+            lock (ouvintes) { ouvintes.Remove(janela); vazio = ouvintes.Count == 0; }
+            if (vazio) { mic.Desligar(); micNome = null; }
+        }
+
+        // chamado pela leitura do microfone (outra thread): leva as amostras para cada janela que ouve
+        void Entregar(string js)
+        {
+            KeyValuePair<Form, CoreWebView2>[] lista;
+            lock (ouvintes) lista = ouvintes.ToArray();
+            foreach (var o in lista) EntregarA(o.Key, o.Value, js);
+        }
+
+        void EntregarA(Form janela, CoreWebView2 c, string js)
+        {
+            // uma entrega por vez em cada janela; se uma ficar pendurada (página recarregando), libera depois de 1 s
+            long agora = DateTime.UtcNow.Ticks, antes = micPendente.GetOrAdd(janela, 0);
+            if (antes != 0 && agora - antes < TimeSpan.TicksPerSecond) return;
+            if (!micPendente.TryUpdate(janela, agora, antes)) return;
             try
             {
                 janela.BeginInvoke((Action)(async () =>
                 {
                     try { await c.ExecuteScriptAsync(js); } catch { }
-                    finally { Interlocked.Exchange(ref micPendente, 0); }
+                    finally { micPendente[janela] = 0; }
                 }));
             }
-            catch { Interlocked.Exchange(ref micPendente, 0); }
+            catch { micPendente[janela] = 0; }
         }
 
         void MostrarTelao()

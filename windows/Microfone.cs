@@ -125,7 +125,8 @@ namespace Karaoke
         IntPtr[] cabecalhos;
         Thread laco;
         volatile bool ligado;
-        public object Dono { get; private set; }   // a janela (CoreWebView2) que está ouvindo
+        public object Dono { get; private set; }   // quem ligou (a janela principal do app)
+        public bool Ligado => ligado;
         Action<string> entregar;                  // manda o JavaScript para a janela que ouve
 
         // Abre o aparelho no primeiro formato que ele aceitar. Devolve o código do último waveInOpen (0 = ok).
