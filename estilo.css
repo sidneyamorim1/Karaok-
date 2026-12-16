@@ -377,6 +377,25 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
 .escolha-mic select:hover { color: var(--texto); border-color: var(--texto-3); }
 .escolha-mic::after { content: "▾"; position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--texto-3); pointer-events: none; }
 
+/* teste do microfone (ao escolher ou ligar a pontuação): barrinha que sobe com o som */
+#tela-biblioteca > .topo { position: relative; }
+.mic-teste {
+  position: absolute; right: 32px; top: calc(100% - 14px); z-index: 30; box-shadow: 0 8px 24px rgba(0,0,0,.5);
+  display: inline-flex; align-items: center; gap: 8px; font: inherit; font-size: 13px; font-weight: 650;
+  color: var(--texto-3); background: var(--painel); border: 1px solid var(--linha); border-radius: 999px;
+  padding: 8px 14px; cursor: pointer; white-space: nowrap;
+}
+.mic-teste[hidden] { display: none; }
+.mic-teste::before { content: "🎤"; font-size: 15px; }
+.mic-teste i { width: 90px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.1); overflow: hidden; position: relative; }
+.mic-teste i::after {
+  content: ""; position: absolute; inset: 0; transform-origin: left; transform: scaleX(var(--nivel, 0));
+  background: var(--texto-2);
+}
+.mic-teste.voz i::after { background: #6be39a; }
+.mic-teste.ouviu { color: #6be39a; border-color: rgba(107,227,154,.45); }
+.mic-teste.falhou { color: #ff8a7a; border-color: rgba(255,138,122,.45); }
+
 /* medidor do microfone no palco: barra que acende com a voz */
 .mic { display: inline-flex; align-items: center; gap: 8px; color: var(--texto-3); font-size: 13px; }
 .mic[hidden] { display: none; }
