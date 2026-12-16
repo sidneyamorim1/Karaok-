@@ -75,7 +75,14 @@ namespace Karaoke
             try
             {
                 Directory.CreateDirectory(Dados);
-                var opcoes = new CoreWebView2EnvironmentOptions("--autoplay-policy=no-user-gesture-required");
+                // Sem economia de energia nas janelas: coberto por outra janela (o notebook por cima do telão,
+                // numa tela só) o WebView parava a animação — a barra e a letra congelavam e a nota não contava.
+                var opcoes = new CoreWebView2EnvironmentOptions(
+                    "--autoplay-policy=no-user-gesture-required" +
+                    " --disable-features=CalculateNativeWinOcclusion" +
+                    " --disable-backgrounding-occluded-windows" +
+                    " --disable-renderer-backgrounding" +
+                    " --disable-background-timer-throttling");
                 ambiente = await CoreWebView2Environment.CreateAsync(null, Path.Combine(Dados, "Janela"), opcoes);
                 await web.EnsureCoreWebView2Async(ambiente);
             }

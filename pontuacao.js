@@ -149,7 +149,9 @@ window.PontuacaoKaraoke = (() => {
   function passo(agora, contando) {
     if (!analisador) return;
     if (agora - m.ult < 45) return;
-    const dt = m.ult ? Math.min(0.2, (agora - m.ult) / 1000) : 0;
+    // até 0,6 s por leitura: com a janela coberta o player atualiza ~4 vezes por segundo (ou 1, se o
+    // navegador segurar o relógio), e com teto menor a música "durava" menos que 15 s e ficava sem nota
+    const dt = m.ult ? Math.min(0.6, (agora - m.ult) / 1000) : 0;
     m.ult = agora;
     analisador.getFloatTimeDomainData(buf);
     const r = detectarTom(buf, ctx.sampleRate);

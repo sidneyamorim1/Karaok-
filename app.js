@@ -777,7 +777,30 @@
   $("#btn-tela-cheia").addEventListener("click", telaCheia);
 
   // ------------------------------------------------------------ laço de animação
+  // Quando a janela do telão fica coberta por outra ou minimizada, o navegador (e o WebView do app)
+  // para de chamar o requestAnimationFrame — o som continua, mas a barra congelava e a pontuação
+  // parava de contar (no fim, sem nota). Um relógio de reserva segue atualizando nesses casos.
+  // E um erro num quadro não pode mais matar o laço para sempre.
+  let ultimoQuadro = 0, ultimoErroQuadro = 0;
   function quadro() {
+    requestAnimationFrame(quadro);
+    ultimoQuadro = performance.now();
+    rodarQuadro();
+  }
+  function rodarQuadro() {
+    try {
+      atualizarPalco();
+    } catch (e) {
+      const agora = performance.now();
+      if (agora - ultimoErroQuadro < 10000) return;  // registra no máximo um a cada 10 s
+      ultimoErroQuadro = agora;
+      console.error("quadro:", e);
+      const nativo = window.webkit?.messageHandlers?.karaoke || window.chrome?.webview;
+      if (window.KARAOKE_NATIVO && nativo) nativo.postMessage("mic:log:erro no quadro: " + (e && e.stack || e));
+    }
+  }
+  setInterval(() => { if (performance.now() - ultimoQuadro > 400) rodarQuadro(); }, 250);
+  function atualizarPalco() {
     if (atual) {
       // positivo = letra aparece depois (atrasa)
       if (!ehYT()) atualizarLetra(aPlay.currentTime - offset);
@@ -795,7 +818,6 @@
         elMic.classList.toggle("voz", P.voz);
       }
     }
-    requestAnimationFrame(quadro);
   }
   requestAnimationFrame(quadro);
 
