@@ -997,6 +997,8 @@
 
   // Fim de uma música: com a pontuação ligada mostra a nota antes de seguir.
   function encerrarComNota(depois) {
+    // nota já na tela (o YouTube avisa o fim mais de uma vez, ou pediram "próxima"): só segue em frente
+    if (!elNota.hidden) return continuarNota();
     const r = pontuacaoLigada && atual ? P.resultado() : null;
     P.zerar();
     if (!r) return depois();
@@ -1042,12 +1044,24 @@
     }
     elNota.hidden = false;
     $("#nota-btn").focus();
-    clearTimeout(timerNota);
-    timerNota = setTimeout(continuarNota, 25000);
+    // segue sozinha: com fila em 12 s, sem fila em 25 s. Conferido a cada 250 ms pelo relógio
+    // (um setTimeout só podia ficar parado com a janela do telão coberta, e a tela travava na nota)
+    notaFim = Date.now() + (fila.length ? NOTA_COM_FILA : NOTA_SEM_FILA) * 1000;
+    clearInterval(timerNota);
+    timerNota = setInterval(relogioNota, 250);
+    relogioNota();
+  }
+  const NOTA_COM_FILA = 12, NOTA_SEM_FILA = 25;  // segundos
+  let notaFim = 0;
+  function relogioNota() {
+    if (elNota.hidden) return clearInterval(timerNota);
+    const falta = Math.ceil((notaFim - Date.now()) / 1000);
+    if (falta <= 0) return continuarNota();
+    $("#nota-btn").textContent = (fila.length ? "Próximo ⏎ " : "Continuar ⏎ ") + `(${falta})`;
   }
   function fecharNota() {
     elNota.hidden = true;
-    clearTimeout(timerNota);
+    clearInterval(timerNota);
     cancelAnimationFrame(animNota);
     depoisDaNota = null;
   }

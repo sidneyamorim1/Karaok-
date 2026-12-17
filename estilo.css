@@ -287,6 +287,12 @@ dialog::backdrop { background: rgba(5,4,10,.7); backdrop-filter: blur(4px); }
 .yt-aviso-botoes a { text-decoration: none; color: var(--texto); }
 .yt-aviso-botoes [hidden] { display: none; }
 .modo-yt .letra, .modo-yt .so-convertida, .modo-yt .contagem-regressiva, .modo-yt .pular-intro { display: none; }
+/* vídeo ocupa o palco inteiro; a barra de cima e os controles flutuam por cima (e somem com o mouse parado) */
+.modo-yt .yt-area { position: absolute; inset: 0; margin: 0; }
+.modo-yt .yt-area iframe, .modo-yt #yt-player, .modo-yt .yt-tampa, .modo-yt .yt-aviso { border-radius: 0; }
+.modo-yt .palco-topo { position: absolute; top: 0; left: 0; right: 0; background: linear-gradient(rgba(0,0,0,.6), transparent); }
+.modo-yt .controles { position: absolute; bottom: 0; left: 0; right: 0; }
+#tela-palco.ocioso .controles, #tela-palco.ocioso .palco-topo { pointer-events: none; }
 
 .contagem-regressiva {
   position: absolute; z-index: 3; left: 50%; top: 30%; transform: translateX(-50%);
