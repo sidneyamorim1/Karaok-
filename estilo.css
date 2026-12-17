@@ -85,6 +85,9 @@ kbd { font: 600 .72em var(--fonte); border: 1px solid var(--linha); border-radiu
 .busca input { flex: 1; background: none; border: 0; outline: none; padding: 14px 0; font-size: 18px; }
 .contagem { color: var(--texto-3); font-size: 14px; margin-left: auto; text-align: right; line-height: 1.3; }
 .contagem small { display: block; font-size: 12px; opacity: .8; }
+/* a contagem de músicas não aparece na barra de cima; os botões continuam encostados à direita */
+#tela-biblioteca > .topo .contagem { display: none; }
+#tela-biblioteca > .topo #btn-telao { margin-left: auto; }
 
 .filtros { display: flex; align-items: center; gap: 12px; padding: 14px 32px 0; flex: none; min-width: 0; }
 .generos { display: flex; gap: 8px; overflow-x: auto; min-width: 0; }
@@ -401,6 +404,10 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
 .mic-teste.voz i::after { background: #6be39a; }
 .mic-teste.ouviu { color: #6be39a; border-color: rgba(107,227,154,.45); }
 .mic-teste.falhou { color: #ff8a7a; border-color: rgba(255,138,122,.45); }
+/* fixa na barra de cima (fica o tempo todo): compacta, sem cobrir a fileira de gêneros; o texto só aparece se falhar */
+#tela-biblioteca > .topo .mic-teste { position: static; box-shadow: none; flex: none; padding: 8px 12px; }
+#tela-biblioteca > .topo .mic-teste i { width: 70px; }
+#tela-biblioteca > .topo .mic-teste:not(.falhou) span { display: none; }
 
 /* medidor do microfone no palco: barra que acende com a voz */
 .mic { display: inline-flex; align-items: center; gap: 8px; color: var(--texto-3); font-size: 13px; }

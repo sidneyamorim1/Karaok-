@@ -884,11 +884,10 @@
     else if (P.ligado) await P.ligar(micEscolhido()).catch(() => {});  // já escutando: troca na hora
   });
 
-  // ---- teste do microfone: ao escolher um microfone (ou ligar a pontuação), uma barrinha mostra por
-  // 20 s o som que chega, para conferir antes de cantar. No app do Mac/Windows o som vai para as duas
-  // janelas, então testar aqui não atrapalha o telão.
+  // ---- medidor do microfone: com a pontuação ligada, uma barrinha na tela 1 (notebook) mostra o tempo
+  // todo o som que chega. No app do Mac/Windows o som vai para as duas janelas, então medir aqui não
+  // atrapalha o telão.
   const elMicTeste = $("#mic-teste"), elMicTesteTxt = $("#mic-teste-txt");
-  const TESTE_MIC = 20000;
   let testeN = 0, testeAte = 0, testeAbriu = false, testeOuviu = false, testeLaco = 0;
   let testeNivel = 0, testeUltimo = 0, testeVozAte = 0, testeLog = 0;
   const appNativo = window.KARAOKE_NATIVO && (window.webkit?.messageHandlers?.karaoke || window.chrome?.webview);
@@ -912,8 +911,9 @@
       testeAte = performance.now() + 8000;
     } else {
       elMicTesteTxt.textContent = "fale ou cante…";
-      testeAte = performance.now() + TESTE_MIC;
+      testeAte = Infinity;  // fica sempre na tela 1 enquanto a pontuação estiver ligada
     }
+    const testeInicio = performance.now();
     const passo = () => {
       if (n !== testeN) return;
       const agora = performance.now();
@@ -929,7 +929,7 @@
         elMicTeste.style.setProperty("--nivel", testeNivel.toFixed(3));
         if (P.voz) testeVozAte = agora + 400;  // o verde fica um pouco, sem piscar a cada sílaba
         elMicTeste.classList.toggle("voz", agora < testeVozAte);
-        if (appNativo && agora - testeLog > 2000) {  // diagnóstico no mic.log do app
+        if (appNativo && agora - testeLog > 2000 && agora - testeInicio < 20000) {  // diagnóstico no mic.log do app (só no começo)
           testeLog = agora;
           appNativo.postMessage(`mic:log:teste da barrinha ${JSON.stringify(P.diagnostico)} voz=${P.voz}`);
         }
@@ -954,6 +954,8 @@
   elMicTeste.addEventListener("click", testarMic);
   navigator.mediaDevices?.addEventListener?.("devicechange", preencherMics);
   preencherMics();
+  // ao abrir com a pontuação já ligada, a barrinha já aparece
+  if (pontuacaoLigada && !TELAO) setTimeout(testarMic, 1500);
   btnPontuacao.addEventListener("click", async () => {
     if (pontuacaoLigada) {
       pontuacaoLigada = false; fimTesteMic(); P.desligar();
