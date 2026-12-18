@@ -1,6 +1,6 @@
 window.KARAOKE_YOUTUBE = {
- "atualizado_em": "2026-12-18T10:28",
- "pendentes": 98,
+ "atualizado_em": "2026-12-18T12:03",
+ "pendentes": 97,
  "playlists": {
   "POP": "PLVfkS3wiWp7Q",
   "Internacional": "PLevj16tg7u5Q",
@@ -7343,48 +7343,6 @@ window.KARAOKE_YOUTUBE = {
    "artista": "Elba Ramalho",
    "titulo": "Chão de Giz",
    "video": "529lPyeNXN4"
-  },
-  {
-   "genero": "Forró e Axé",
-   "artista": "Arriba Saia",
-   "titulo": "Libera o Toim",
-   "video": "33aMUuTHLUo"
-  },
-  {
-   "genero": "Forró e Axé",
-   "artista": "Arriba Saia",
-   "titulo": "Enche Bailão",
-   "video": "iYNrpBE0G98"
-  },
-  {
-   "genero": "Forró e Axé",
-   "artista": "Arriba Saia",
-   "titulo": "Caminho da Roça",
-   "video": "6fOKyYOYfas"
-  },
-  {
-   "genero": "Forró e Axé",
-   "artista": "Arriba Saia",
-   "titulo": "Maria Gasolina",
-   "video": "bzqHYIU0ea8"
-  },
-  {
-   "genero": "Forró e Axé",
-   "artista": "Arriba Saia",
-   "titulo": "Carol",
-   "video": "Fem8ltLKmVs"
-  },
-  {
-   "genero": "Forró e Axé",
-   "artista": "Arriba Saia",
-   "titulo": "Junho",
-   "video": "L-emnmVLqHs"
-  },
-  {
-   "genero": "Forró e Axé",
-   "artista": "Arriba Saia",
-   "titulo": "Sala de Reboco",
-   "video": "KAAWPtitEZM"
   },
   {
    "genero": "Sertanejo",
