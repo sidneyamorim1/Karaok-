@@ -213,7 +213,9 @@ dialog::backdrop { background: rgba(5,4,10,.7); backdrop-filter: blur(4px); }
 .dlg-botoes { display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px; }
 
 /* ---------- palco ---------- */
-#tela-palco { position: relative; overflow: hidden; background: #07060b; }
+/* overflow: clip, e não hidden: com hidden o navegador ainda rola o palco sozinho (ao dar foco a um botão),
+   porque a faixa de frases e os emojis ficam escondidos abaixo da borda; a imagem subia e sobrava espaço embaixo */
+#tela-palco { position: relative; overflow: hidden; overflow: clip; background: #07060b; }
 .fundo { position: absolute; inset: 0; z-index: 0; }
 .fundo img { width: 100%; height: 100%; object-fit: cover; filter: blur(60px) saturate(1.3); transform: scale(1.3); opacity: .35; }
 .fundo img:not([src]), .fundo img[src=""] { display: none; }
@@ -427,8 +429,10 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
 .nota[hidden] { display: none; }
 .nota-caixa { text-align: center; width: min(560px, 100%); animation: surgir .5s ease both; }
 .nota-rotulo { margin: 0; color: var(--texto-2); font-size: clamp(16px, 1.8vw, 22px); font-weight: 600; }
+/* tela baixa (TV 1280x720): o número, o ranking e os espaços encolhem com a altura, para o botão caber */
+.nota { overflow-y: auto; align-content: safe center; }
 .nota-numero {
-  font-size: clamp(90px, 16vw, 200px); font-weight: 900; line-height: 1; letter-spacing: -.04em; margin: .08em 0;
+  font-size: clamp(64px, min(16vw, 20vh), 200px); font-weight: 900; line-height: 1; letter-spacing: -.04em; margin: .08em 0;
   color: var(--destaque); font-variant-numeric: tabular-nums; text-shadow: 0 0 60px rgba(255,200,61,.35);
 }
 .nota-frase { margin: 0 0 22px; font-size: clamp(20px, 2.4vw, 30px); font-weight: 700; }
@@ -448,6 +452,8 @@ input[type=range] { accent-color: var(--destaque); height: 4px; cursor: pointer;
 .nota-ranking small, .ranking-lista small { color: var(--texto-3); font-weight: 500; margin-left: 8px; }
 .nota-ranking b, .ranking-lista b { font-size: 20px; color: var(--destaque); font-variant-numeric: tabular-nums; }
 .nota .btn { font-size: 18px; padding: .75em 1.6em; }
+.nota-frase, .nota-partes, .nota-ranking { margin-bottom: min(22px, 2.4vh); }
+.nota-ranking li { padding-block: min(8px, .8vh); }
 
 .dlg-titulo { margin: 0 0 16px; font-size: 22px; }
 .ranking-lista { max-height: 55vh; overflow-y: auto; }

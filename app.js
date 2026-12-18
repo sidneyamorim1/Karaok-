@@ -274,6 +274,9 @@
 
   // ============================================================ PALCO
   const telaBib = $("#tela-biblioteca"), telaPalco = $("#tela-palco");
+  // o palco nunca rola (garantia extra para navegadores sem overflow: clip)
+  telaPalco.addEventListener("scroll", () => { telaPalco.scrollTop = 0; telaPalco.scrollLeft = 0; });
+  document.addEventListener("scroll", () => { if (telaPalco.classList.contains("ativa")) scrollTo(0, 0); });
   const aPlay = $("#audio-play");
   const elLetra = $("#letra"), elContReg = $("#contagem-regressiva");
   const elBarra = $("#barra"), btnPlay = $("#btn-play");
