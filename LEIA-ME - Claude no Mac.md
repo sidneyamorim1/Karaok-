@@ -6,7 +6,7 @@ Quando terminar tudo, pode apagar este arquivo (com a autorização do usuário)
 
 ## O que mudou (branch `main`)
 
-O usuário pediu 132 músicas novas. Elas já estão em `_estado/repertorio_completo.csv` (números 1150 a 1281)
+O usuário pediu 141 músicas novas. Elas já estão em `_estado/repertorio_completo.csv` (números 1150 a 1290)
 e em `_estado/youtube.csv` com a situação `pendente`:
 
 | Commit | Músicas |
@@ -28,5 +28,23 @@ Reginaldo Rossi já estavam); forró em **Forró e Axé**; as duplas em **Sertan
    oficial, ao vivo sem letra, nem "lyric video" com a voz do cantor por cima, se houver versão karaokê.
 3. Se não houver versão karaokê com letra, marque `não achou` em vez de pegar outro vídeo, e conte ao
    usuário quais ficaram de fora.
-4. Os nomes das músicas foram escritos de memória (exceto Arriba Saia, tirados do Letras). Se um nome
+4. **Qualidade:** prefira vídeo em HD (720p ou mais), com som limpo e letra grande e bem sincronizada, de
+   canais caprichados como o Singer! Karaokê. Entre duas versões karaokê, fique com a de melhor imagem e som.
+5. Os nomes das músicas foram escritos de memória (exceto Arriba Saia, tirados do Letras). Se um nome
    estiver errado e a música certa for óbvia, corrija o nome nos dois CSVs.
+
+## Tarefa 2: Mamonas Assassinas com mais qualidade
+
+O usuário reclamou da qualidade dos vídeos do Mamonas Assassinas. Além das 9 novas (pendentes), **troque o
+vídeo** destas 4, que já estão `adicionada` no `youtube.csv`, por uma versão karaokê melhor (HD, som limpo,
+letra legível), se existir:
+
+| Música | Vídeo atual | Canal atual |
+|---|---|---|
+| Vira-Vira | `8OSRAbaD_3s` | Alysson Peña Karaokê² |
+| Robocop Gay | `9QixvHLawwI` | Karaokê Club |
+| Chopis Centis | `q6RUVVrUM_Y` | Karaokê Club |
+| 1406 | `dTUDK3O_H5s` | Kante Karaokê |
+
+"Pelados em Santos" (`_vvsLBBBP_U`, Singer! Karaokê) é a referência de qualidade; troque só se achar melhor.
+Se nenhum vídeo for melhor que o atual, mantenha o atual (não deixe a música sumir do app).
