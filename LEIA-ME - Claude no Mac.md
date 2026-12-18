@@ -37,6 +37,17 @@ Reginaldo Rossi já estavam); forró em **Forró e Axé**; as duplas em **Sertan
 5. Os nomes das músicas foram escritos de memória (exceto Arriba Saia, tirados do Letras). Se um nome
    estiver errado e a música certa for óbvia, corrija o nome nos dois CSVs.
 
+## Tarefa 0 (antes de tudo): levar a página nova para o app do Mac
+
+O `app.js` e o `estilo.css` mudaram no Windows (testado lá na TV 1280x720). Traga do `main` para as pastas
+`player/` e `biblioteca/`, como de costume:
+
+| Commit | O que fez |
+|---|---|
+| `d2ee2d1` | Vídeo do YouTube ocupa o palco inteiro (barras flutuam por cima). Nota segue sozinha: 12 s com fila, 25 s sem, com contagem no botão |
+| `380a280` | Barrinha do microfone fixa na tela 1 (dentro da barra de cima); sem a contagem de músicas no topo |
+| `01acff0` | Palco com `overflow: clip` (não rola mais ao trocar de cantor) e tela da nota ajustada à altura da tela |
+
 ## Tarefa 2: Mamonas Assassinas com mais qualidade
 
 O usuário reclamou da qualidade dos vídeos do Mamonas Assassinas. Além das 9 novas (pendentes), **troque o
