@@ -6,7 +6,7 @@ Quando terminar tudo, pode apagar este arquivo (com a autorização do usuário)
 
 ## O que mudou (branch `main`)
 
-O usuário pediu 141 músicas novas. Elas já estão em `_estado/repertorio_completo.csv` (números 1150 a 1290)
+O usuário pediu 151 músicas novas. Elas já estão em `_estado/repertorio_completo.csv` (números 1150 a 1300)
 e em `_estado/youtube.csv` com a situação `pendente`:
 
 | Commit | Músicas |
@@ -15,6 +15,8 @@ e em `_estado/youtube.csv` com a situação `pendente`:
 | `5efac69` | 71: reggae internacional (Bob Marley, UB40, Jimmy Cliff, Shaggy…), reggae nacional (Cidade Negra, Edson Gomes, Maneva…), brega (Amado Batista, Waldick Soriano, Fernando Mendes…) e forró das antigas / risca-faca (Mastruz com Leite, Limão com Mel, Jackson do Pandeiro…) |
 | `7a60bd2` | 8: Arriba Saia (banda de forró) |
 | `9c3dc38` + seguinte | 38 sertanejo: Bruno & Marrone, João Bosco & Vinícius, Rio Negro & Solimões, Chitãozinho & Xororó (as últimas 23 tiradas das "mais tocadas" do letras.com.br) |
+| `438bdb2` | 9: Mamonas Assassinas (veja a Tarefa 2) |
+| (seguinte) | 10: Cezar & Paulinho (Morto de Saudade Sua, Noite Maravilhosa…), em Sertanejo |
 
 Gêneros: reggae internacional em **Internacional**; reggae nacional e brega em **POP** (como Cidade Negra e
 Reginaldo Rossi já estavam); forró em **Forró e Axé**; as duplas em **Sertanejo**.
