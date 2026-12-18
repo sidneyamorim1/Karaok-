@@ -277,6 +277,8 @@ dialog::backdrop { background: rgba(5,4,10,.7); backdrop-filter: blur(4px); }
   opacity: .9;
 }
 #tela-palco.ocioso .yt-area:not(.pausado) .yt-tampa { cursor: none; }
+/* com a nota na tela, o botão de play do vídeo (pausado no fim) não aparece através dela */
+#tela-palco:has(.nota:not([hidden])) .yt-tampa::after { display: none; }
 /* anúncio do YouTube (sem Premium): some a tampa, para ver o anúncio e clicar em "Pular anúncio" */
 .yt-area.anuncio .yt-tampa { display: none; }
 
