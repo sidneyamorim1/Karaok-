@@ -1,6 +1,6 @@
 window.KARAOKE_YOUTUBE = {
- "atualizado_em": "2026-12-18T12:03",
- "pendentes": 97,
+ "atualizado_em": "2026-12-18T12:36",
+ "pendentes": 83,
  "playlists": {
   "POP": "PLVfkS3wiWp7Q",
   "Internacional": "PLevj16tg7u5Q",
@@ -1168,7 +1168,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "Rock",
    "artista": "Capital Inicial",
    "titulo": "Primeiros Erros (Chove)",
-   "video": "3nTzaiTptNE"
+   "video": "J4iyXA2joyc"
   },
   {
    "genero": "Rock",
@@ -1618,7 +1618,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "Rock",
    "artista": "Oasis",
    "titulo": "Don't Look Back in Anger",
-   "video": "hwDqwdWQzD4"
+   "video": "EfSQoQDtxGA"
   },
   {
    "genero": "Rock",
@@ -2308,7 +2308,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "Sertanejo",
    "artista": "Zezé Di Camargo & Luciano",
    "titulo": "Dois Corações e uma História",
-   "video": "wC2KUD6toKE"
+   "video": "LwEL2k4xkRk"
   },
   {
    "genero": "Sertanejo",
@@ -2386,7 +2386,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "Sertanejo",
    "artista": "Milionário & José Rico",
    "titulo": "Estrada da Vida",
-   "video": "Rk2eEiAeI9Y"
+   "video": "KUShzeFBcv4"
   },
   {
    "genero": "Sertanejo",
@@ -2584,7 +2584,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "Sertanejo",
    "artista": "Zé Neto & Cristiano",
    "titulo": "Largado às Traças",
-   "video": "-cm0ei2v7eU"
+   "video": "e_BUEgpuzKA"
   },
   {
    "genero": "Sertanejo",
@@ -3340,7 +3340,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "MPB",
    "artista": "Zélia Duncan",
    "titulo": "Catedral",
-   "video": "s266ebC_xlQ"
+   "video": "7Cr6Z87bnCw"
   },
   {
    "genero": "MPB",
@@ -3556,7 +3556,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "Forró e Axé",
    "artista": "Araketu",
    "titulo": "Mal Acostumado",
-   "video": "XnBjoHnQzFY"
+   "video": "7MhVLl9ZMig"
   },
   {
    "genero": "Forró e Axé",
@@ -3850,7 +3850,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "POP",
    "artista": "Biquini Cavadão",
    "titulo": "Janaína",
-   "video": "cZmn8SogFkg"
+   "video": "4tGAEXqS3M4"
   },
   {
    "genero": "Rock",
@@ -4060,7 +4060,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "Rock",
    "artista": "Evanescence",
    "titulo": "My Immortal",
-   "video": "lJqzFXRQbNs"
+   "video": "jwgit-uMX8E"
   },
   {
    "genero": "Rock",
@@ -5914,7 +5914,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "Rock",
    "artista": "Os Paralamas do Sucesso",
    "titulo": "Aonde Quer Que Eu Vá",
-   "video": "V2pJr-zMUuA"
+   "video": "rVY_xtS8mFw"
   },
   {
    "genero": "Rock",
@@ -7480,7 +7480,7 @@ window.KARAOKE_YOUTUBE = {
    "genero": "Sertanejo",
    "artista": "Rio Negro & Solimões",
    "titulo": "Frio da Madrugada",
-   "video": "fBwAWiq2blU"
+   "video": "CHkimgWhsfI"
   },
   {
    "genero": "Sertanejo",
@@ -7769,6 +7769,8010 @@ window.KARAOKE_YOUTUBE = {
    "artista": "Henrique & Juliano",
    "titulo": "Não Tô Valendo Nada",
    "video": "CHFL6QcVfu8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Meu Ex-Amor",
+   "video": "y1AJ8RMjGPM"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Carta Sobre a Mesa",
+   "video": "TfXwCkNqwvg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Seresteiro das Noites",
+   "video": "U7kL9Da8Dhc"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Legião Urbana",
+   "titulo": "Vento no Litoral",
+   "video": "kbPNaxGyeF0"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Legião Urbana",
+   "titulo": "Que País É Este",
+   "video": "yumBKhihBDI"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Legião Urbana",
+   "titulo": "Geração Coca-Cola",
+   "video": "-AT_o6W7AU4"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Legião Urbana",
+   "titulo": "Perfeição",
+   "video": "FFiCW0sXS2o"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Barão Vermelho",
+   "titulo": "Puro Êxtase",
+   "video": "SJoR7s4Bdg0"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Frejat",
+   "titulo": "Amor pra Recomeçar",
+   "video": "VezmEBGdpUM"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Capital Inicial",
+   "titulo": "Quatro Vezes Você",
+   "video": "3pG6IwsgVtc"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Capital Inicial",
+   "titulo": "Independência",
+   "video": "H45qWkqjbVI"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Titãs",
+   "titulo": "Homem Primata",
+   "video": "X2uVQRMmyRY"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Titãs",
+   "titulo": "É Preciso Saber Viver",
+   "video": "UdogcopSVHU"
+  },
+  {
+   "genero": "POP",
+   "artista": "Roupa Nova",
+   "titulo": "Seguindo no Trem Azul",
+   "video": "gpKQZhnP5m8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rick & Renner",
+   "titulo": "Cara de Pau",
+   "video": "j9sC6DceAu8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Eu Só Penso em Você",
+   "video": "Tu7ET70CWmg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Só Pro Meu Prazer",
+   "video": "NUAwgClUARk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Victor & Leo",
+   "titulo": "Sem Limites pra Sonhar",
+   "video": "pImg8W466DY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Joaquim e Manuel",
+   "titulo": "Boate Azul",
+   "video": "yzVhqj64-hs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rick & Renner",
+   "titulo": "Só Pensando em Você",
+   "video": "N3Rwi7AZ4PU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Paulo e Daniel",
+   "titulo": "Só Dá Você na Minha Vida",
+   "video": "JGbTcmIk--s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Não olhe assim",
+   "video": "Z5bR3IzMFyk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Cheiro de shampoo",
+   "video": "YPw72Ks3RaU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Amor de Carnaval",
+   "video": "dZ_bMe36EGs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Victor & Leo",
+   "titulo": "Lembranças de amor",
+   "video": "eaPxktZBCLI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Solidão",
+   "video": "D6IEYZa7vLs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Depois Que Você Matar Meu Coração",
+   "video": "j-1nJ1bdVP0"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Luiz Gonzaga",
+   "titulo": "No Meu Pé De Serra",
+   "video": "AE_bSIBZWck"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Nando Cordel",
+   "titulo": "Você Endoideceu Meu Coração",
+   "video": "EBOvGB1ORyk"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Flávio José",
+   "titulo": "Espumas Ao Vento",
+   "video": "PBLPzplFn40"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chico Rey & Paraná",
+   "titulo": "Um degrau na escada",
+   "video": "E7PsGniuq-Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Memória",
+   "video": "mFnFP0U9FY0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Bijuteria",
+   "video": "Lxk3gZGjM6c"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Será",
+   "video": "yLFmJjJXyRg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Deixa",
+   "video": "nykVOt0sRWk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Cadê Você",
+   "video": "542Imwd_OCw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Olha Onde Eu Tô",
+   "video": "m03Xn-7J8oA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leonardo, Eduardo Costa",
+   "titulo": "Garçon",
+   "video": "RRvxlQPHtNE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leonardo, Eduardo Costa",
+   "titulo": "Laço Aberto",
+   "video": "wlKwOzh9kVc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Eduardo Costa e Leonardo",
+   "titulo": "De igual pra igual",
+   "video": "VBITpoxbo-M"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Eduardo Costa e Leonardo",
+   "titulo": "Um degrau na escada",
+   "video": "bgZBgaHNhOw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Coração De Pedra",
+   "video": "4et4QQyvVtc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Mil vezes cantarei",
+   "video": "RpdhdoF4C38"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme & Santiago",
+   "titulo": "Perdi você",
+   "video": "vGIuP9P8d20"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Último Adeus",
+   "video": "oi58BYodv34"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe e Falcão",
+   "titulo": "Deixa Eu Te Amar por Favor",
+   "video": "n9ODKxxxtrU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Na hora do adeus",
+   "video": "LRmWZ15iMxQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Banda Pancanejo",
+   "titulo": "A Moda Dos Traiados",
+   "video": "xSdd6GcoIbw"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Leãozinho do Forró",
+   "titulo": "Vestidinho Preto",
+   "video": "fjETBu6ebG4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rick & Renner",
+   "titulo": "Eu sem você",
+   "video": "aqDuRa-S0sU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Diz Pro Meu Olhar",
+   "video": "LGD41sGbYVs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Cleiton & Camargo",
+   "titulo": "Agenda Rabiscada",
+   "video": "Zd2ScO7aw-0"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Pitty",
+   "titulo": "Teto de vidro",
+   "video": "GeTxaUOMMWo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima e Luis Fonsi",
+   "titulo": "Vagabundo",
+   "video": "kOyeunMfbzE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Roberta Miranda",
+   "titulo": "Dói",
+   "video": "LdnauqTNjpE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Xand Avião feat Henrique & Juliano",
+   "titulo": "Não é o Lugar, é a pessoa",
+   "video": "-L2j6nVqjlY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Porque brigamos",
+   "video": "F5xVsD71DGc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rio Negro & Solimões",
+   "titulo": "Tô Por aí",
+   "video": "elzbXjSrtEY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Pedro & Thiago",
+   "titulo": "Toque de Mágica",
+   "video": "mTMFW37hpcE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Esqueci Você",
+   "video": "Dg_rSNxpWgE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Paula Fernandes",
+   "titulo": "Sensações",
+   "video": "j1S50AidLz0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Caminheiro",
+   "video": "EVV88LJQAxQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Daniel",
+   "titulo": "Alguém",
+   "video": "aZqVRmUu5eM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Sonho de Um Caminhoneiro",
+   "video": "gs-Pd4hw-qc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Tarde Demais",
+   "video": "ocy-VEAPtEI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Danilo e Davi",
+   "titulo": "Apaga Apaga Apaga",
+   "video": "XZ4hjG2n3GY"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Grupo Menos É Mais, Simone Mendes",
+   "titulo": "P do Pecado",
+   "video": "MsMD-QkNm0U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo",
+   "titulo": "Tubarões",
+   "video": "-uhAwUvDVec"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "A carta",
+   "video": "e2B2g8D1o_8"
+  },
+  {
+   "genero": "Rock",
+   "artista": "O Surto",
+   "titulo": "A cera (pirou o cabeção karaoke)",
+   "video": "OTE8ThLmXSc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Eduardo Costa",
+   "titulo": "Separação",
+   "video": "vEYq-kuF3v4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Brigue comigo, mas não vá",
+   "video": "dMjPtwNwLzM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Edson & Hudson",
+   "titulo": "Te Quero Pra Mim (It Matters To Me)",
+   "video": "c2WMRjFWxRk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Paula Fernandes",
+   "titulo": "Eu sem você",
+   "video": "bGs_BcoCELo"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "Proposta",
+   "video": "j0JOKhW0K5s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Não Tente Me Impedir",
+   "video": "gA1i7OVvAyg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Frio da solidão",
+   "video": "qveweJqL9N8"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Charlie Brown Jr.",
+   "titulo": "Só por uma noite",
+   "video": "67SLLRdgHxA"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "Não Se Esqueça de Mim",
+   "video": "9C2Lh_tdtuI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "A Noite",
+   "video": "fKlJzFXYsoY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Pode Chorar",
+   "video": "ZtoRFjW8nuU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "De Tanto Te Querer",
+   "video": "Gytho3JhxRw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Vontade dividida",
+   "video": "bRjtkREpF4o"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Hinos",
+   "titulo": "Hino do Botafogo",
+   "video": "nnuNw7rqZ_g"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Marmalade",
+   "titulo": "Reflections of My Life",
+   "video": "QGJyUuM43B4"
+  },
+  {
+   "genero": "POP",
+   "artista": "Evaldo Freire",
+   "titulo": "Chega",
+   "video": "7vWmaKzcvDg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Chamego Bom",
+   "video": "8GPuiZspif0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone Mendes",
+   "titulo": "Dois Tristes",
+   "video": "p3-4IBdFjR4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Solidão",
+   "video": "w0sY-YLRp3E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Pra mudar minha vida",
+   "video": "PZVeRz3XDR4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe e Rodrigo",
+   "titulo": "Gosta de Rua",
+   "video": "_yTRADorayc"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "Como Vai Você",
+   "video": "9F4xaQ-WQiA"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Hinos",
+   "titulo": "Hino Nacional",
+   "video": "HLKXtjETPJc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Ausência",
+   "video": "4-JmOvQK-Fk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Chora peito (Com Segunda Voz)",
+   "video": "r2pvgfHwQLo"
+  },
+  {
+   "genero": "POP",
+   "artista": "Bartô Galeno",
+   "titulo": "Pelo menos uma palavra",
+   "video": "LOzQLmmjU58"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Loucura demais",
+   "video": "ydCgLL7zNrM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "De igual pra igual",
+   "video": "sYIw_XaVrGY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Maurício Manieri",
+   "titulo": "Bem querer",
+   "video": "D0GGnoiHhsk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Crises de Amor",
+   "video": "Ew8K-R0UiJk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Por amor te deixo ir",
+   "video": "ggnD34B2JYY"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Nenhum de Nós",
+   "titulo": "O astronauta de mármore",
+   "video": "0kJMgFB-POI"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Ivan Lins",
+   "titulo": "Um feliz Natal",
+   "video": "x2mHNCLcy60"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Sonhei Com Você",
+   "video": "ThimlKRz-jc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "As andorinhas",
+   "video": "t313jn-0Dtw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Tentei Te Esquecer",
+   "video": "f6elMPNQTgQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "LS Jack",
+   "titulo": "Sem radar",
+   "video": "xVSgdXhjaLI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Decida",
+   "video": "Iaek3Vm1NCM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Saudade da Minha Vida",
+   "video": "LEa-ISE9qYI"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Vaqueiro",
+   "titulo": "Coladin",
+   "video": "jYCOerdSRZA"
+  },
+  {
+   "genero": "Rock",
+   "artista": "NX Zero",
+   "titulo": "Cedo ou Tarde",
+   "video": "gy_vZnl7u9s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "A maior saudade",
+   "video": "M_TSUiCnvrs"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Tchakabum",
+   "titulo": "Onda Onda (Olha a Onda)",
+   "video": "6hqU-p6KsCI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Menina",
+   "video": "4duI1RpRLdg"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Hinos",
+   "titulo": "Hino do Corinthians",
+   "video": "aUzV82dpuQI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Fui Eu",
+   "video": "7uEckkiTHv4"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Hinos",
+   "titulo": "Hino do Flamengo",
+   "video": "PIHh0My8rFc"
+  },
+  {
+   "genero": "POP",
+   "artista": "Márcio Greyck",
+   "titulo": "Impossível Acreditar Que Perdi Você",
+   "video": "64fpu8F_Mkc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Nuvem de Lágrimas",
+   "video": "vR5J7788H-s"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Nattan e Nivaldo Marques",
+   "titulo": "Tem Cabaré essa Noite",
+   "video": "6gYrvHqb2qQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "KLB",
+   "titulo": "Minha timidez",
+   "video": "2L6kfO79fuA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Paula Fernandes",
+   "titulo": "Dust In The Wind",
+   "video": "ZCfqzAwJQVs"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Ceian Muniz",
+   "titulo": "Vou Sumir Daqui",
+   "video": "kRNtUoHsdcI"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Ivete Sangalo",
+   "titulo": "Deixo",
+   "video": "lxyAex3BexM"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Forrozão Tropykália",
+   "titulo": "Não Dá Prazer",
+   "video": "eHLFVRTl1ko"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Francis Lopes",
+   "titulo": "A Carta",
+   "video": "j6y04q7DYH4"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Mãe",
+   "video": "A5fLVLv7bR4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo",
+   "titulo": "Banalizaram",
+   "video": "RAGTkNoPFw4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Simone & Simaria, Zé Felipe",
+   "titulo": "Vontade de Morder",
+   "video": "Gbrac7huz6A"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Imperfeito",
+   "video": "mott4u_UmuA"
+  },
+  {
+   "genero": "POP",
+   "artista": "The Fevers",
+   "titulo": "Mar De Rosas",
+   "video": "cp_yMxemHhc"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Belo",
+   "titulo": "Tua Boca",
+   "video": "joBqQksw68g"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jair Rodrigues",
+   "titulo": "O Cravo e a Rosa",
+   "video": "6PsToOEWD4g"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça & Maiara & Maraisa",
+   "titulo": "Todo Mundo Menos Você",
+   "video": "hFr5Jvz3rmM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Tristeza do Jeca",
+   "video": "HPcOSJq6kaA"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Meu Doce Amor",
+   "video": "ZkrJlpKJmc4"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Gabriela Rocha",
+   "titulo": "Aleluia",
+   "video": "Lg8lVbvj8Jg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Reginaldo Rossi",
+   "titulo": "Tão Sofrido",
+   "video": "9nZ3tN7phR0"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Peppino di Capri",
+   "titulo": "Roberta",
+   "video": "Bn4c1rw3XYc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Linda, Linda",
+   "video": "nRA4SQePScY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Adilson Ramos",
+   "titulo": "Lêda, Solidão, Olga",
+   "video": "lBgQCdZwC_8"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Marcynho Sensação",
+   "titulo": "Revoada no Colchão",
+   "video": "DaRsTYpxDm0"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Tierry",
+   "titulo": "Cabeça Branca",
+   "video": "o5iDGOEDde8"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Natalina",
+   "titulo": "Bate o Sino",
+   "video": "_BIR_ZVn7p0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Rosana",
+   "titulo": "Nem um Toque",
+   "video": "1x2uVa-c8F4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Vivendo por viver",
+   "video": "Dx4NTRYuNts"
+  },
+  {
+   "genero": "POP",
+   "artista": "Taty Pink & Romeu",
+   "titulo": "Antes de Ir",
+   "video": "nJ2BcnNrOR4"
+  },
+  {
+   "genero": "POP",
+   "artista": "The Fevers",
+   "titulo": "Por Causa de Você",
+   "video": "0Ijkhpl9Wq0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio & Tchelo",
+   "titulo": "Te Busquei Nas Avenidas",
+   "video": "xrTNGw7yNzE"
+  },
+  {
+   "genero": "POP",
+   "artista": "LS Jack",
+   "titulo": "Carla",
+   "video": "SDtyJzBLYc8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Victor & Leo",
+   "titulo": "Quando Você Some",
+   "video": "X3JcBitCO_w"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Brisa Star ft Thiago Jhonathan",
+   "titulo": "Se Joga No Passinho",
+   "video": "s_YF58VJP5A"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Marcynho Sensação",
+   "titulo": "Rolê",
+   "video": "84kw-mEM8B0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Eu E Meu Pai",
+   "video": "4d7NtGi1eUo"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Católicas",
+   "titulo": "Ninguém Te Ama Como Eu",
+   "video": "7Wa_Ca3p5ss"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Vaqueiro",
+   "titulo": "Volta comigo bb",
+   "video": "CDD4QE1WETw"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Xand Avião",
+   "titulo": "Batom de Cereja",
+   "video": "q7cs08z4nwc"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "DJ Guuga e DJ Ivis",
+   "titulo": "Volta Bebê, Volta Neném",
+   "video": "akJ6eUve9R8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo, Bruno & Marrone",
+   "titulo": "Facas",
+   "video": "kzYo3sDVOdo"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Gerson Rufino",
+   "titulo": "Vai Passar",
+   "video": "FFyaRplPYcI"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Nattan & Elias Monkbel",
+   "titulo": "O Carpinteiro",
+   "video": "cn9S3ulKAn8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rick & Renner",
+   "titulo": "Mãe",
+   "video": "eexCt6a-ZZI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Doce Mistério",
+   "video": "c0xpq1Za9ec"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Padre Marcelo Rossi",
+   "titulo": "Força e Vitória",
+   "video": "goRcGStt3Jc"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Dave Maclean",
+   "titulo": "Me And You",
+   "video": "Un7caXKfUIU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Um cantinho do seu coração",
+   "video": "61jRwOHs1t4"
+  },
+  {
+   "genero": "POP",
+   "artista": "KLB",
+   "titulo": "Meu Primeiro Amor",
+   "video": "b3Btn_DEF_s"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Padre Zezinho",
+   "titulo": "Maria de Nazaré",
+   "video": "pfLrwKIyvwY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Esse Amor Que Me Mata",
+   "video": "7tyJt8QOR7s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Salva Meu Coração",
+   "video": "FYk0wJhg8X4"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Grupo Desejos",
+   "titulo": "Mel Na Minha Boca",
+   "video": "_QDYF1eZCT4"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Rod Stewart",
+   "titulo": "Every Beat of My Heart",
+   "video": "kg3ugIw0FIA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Coração Bandido",
+   "video": "JbWdwRvPgaI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Roupa Nova",
+   "titulo": "A Força do Amor",
+   "video": "j13mg8J3sKk"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Padre Zezinho",
+   "titulo": "Mãe do Céu Morena",
+   "video": "6BA9YMx0XeE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone & Simaria",
+   "titulo": "Amoreco",
+   "video": "BRS3UgN1PAk"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Católicas",
+   "titulo": "Eu Navegarei",
+   "video": "qhqNzxzU7L0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Leno",
+   "titulo": "A Pobreza",
+   "video": "PA6aoXEiPag"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Os Barões da Pisadinha",
+   "titulo": "Mamãe Que É Mamãe",
+   "video": "Qczu1FIfdQ4"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Católicas",
+   "titulo": "Segura Na Mão de Deus",
+   "video": "hEyi7gICvBc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Trânsito Parado",
+   "video": "kftnUTCE2PU"
+  },
+  {
+   "genero": "POP",
+   "artista": "Paulo Sérgio",
+   "titulo": "Quero Ver Você Feliz (Meu Filho Deus Que Lhe Proteja)",
+   "video": "HNvUY7ins7w"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Zé Ramalho",
+   "titulo": "Mistérios da Meia-Noite",
+   "video": "6hRnzLj-qiE"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Católicas",
+   "titulo": "Pelos Prados e Campinas (Salmo 22)",
+   "video": "mw_NmvFYkeQ"
+  },
+  {
+   "genero": "Rock",
+   "artista": "The Beatles",
+   "titulo": "Day Tripper",
+   "video": "H2K5375e_mk"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "Sentado À Beira do Caminho",
+   "video": "4KfAJdodLJo"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Católicas",
+   "titulo": "Um Coração Para Amar",
+   "video": "xBMgQNQNnIY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Xand Avião",
+   "titulo": "Algo Mais (Amante)",
+   "video": "KbmM_q2WHcI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Manoel Gomes",
+   "titulo": "Caneta Azul",
+   "video": "Ntss7opqBW0"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bee Gees",
+   "titulo": "I Started a Joke",
+   "video": "LtQvosFBSLY"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Lambasaia",
+   "titulo": "Viajo Nela",
+   "video": "sD44dL2_yHA"
+  },
+  {
+   "genero": "POP",
+   "artista": "A Turma do Balão Mágico",
+   "titulo": "Superfantástico",
+   "video": "GDj-DBqqQVw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Daniel",
+   "titulo": "Declaração de Amor",
+   "video": "7UjTzHAYSSo"
+  },
+  {
+   "genero": "Rock",
+   "artista": "RPM",
+   "titulo": "London, London",
+   "video": "Hfd_h43-9q8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gian e Giovani",
+   "titulo": "Caçador de Corações",
+   "video": "GQnFZvw2V4U"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Católicas",
+   "titulo": "A Barca",
+   "video": "T7DtMneZAXY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Pele de Maçã",
+   "video": "s0-J5GtWynE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "A Dama de Vermelho",
+   "video": "W_Zl-AG35Y4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Boate Azul",
+   "video": "BwROf9rPvIo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Nova York",
+   "video": "3GeLozuYH54"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Barões da Pisadinha",
+   "titulo": "Atrasadinha",
+   "video": "Z5LPdDRSlEQ"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Católicas",
+   "titulo": "O Povo de Deus",
+   "video": "CaW8-fb7Z3c"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Roberta Miranda",
+   "titulo": "A Mulher em Mim",
+   "video": "CN28p7sQiDE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Wesley Safadão",
+   "titulo": "Igual Ela Só Uma",
+   "video": "eFibboGe7M0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Diana",
+   "titulo": "Foi Tudo Culpa do Amor",
+   "video": "Bx1_vZV_Pec"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Padre Zezinho",
+   "titulo": "Oração da Noite",
+   "video": "oO4MGc2Ozdo"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "Amigo",
+   "video": "W8xqlKvXNi0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Peninha",
+   "titulo": "Sonhos",
+   "video": "xgndjmHjIkk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Paulo e Daniel",
+   "titulo": "Estou Apaixonado",
+   "video": "yyw8tqMImxY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "César Menotti & Fabiano",
+   "titulo": "Crença ou Religião",
+   "video": "Ot8BKIxpx-M"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Red Hot Chili Peppers",
+   "titulo": "Scar Tissue",
+   "video": "oREjJegrbhM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Meu Jeito de Sentir",
+   "video": "y-IIoPP9YjE"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Fagner",
+   "titulo": "Você Endoideceu Meu Coração",
+   "video": "BqQ-gSZww9s"
+  },
+  {
+   "genero": "Rock",
+   "artista": "RPM",
+   "titulo": "Alvorada Voraz",
+   "video": "FTdiWKhOfU8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Paulo Sérgio",
+   "titulo": "A Última Canção",
+   "video": "EHTb5ULMgyU"
+  },
+  {
+   "genero": "POP",
+   "artista": "Reginaldo Rossi",
+   "titulo": "Eu Devia te Odiar",
+   "video": "0jAYocBkz-w"
+  },
+  {
+   "genero": "POP",
+   "artista": "KLB",
+   "titulo": "Um Anjo",
+   "video": "Wc6itTXIPMQ"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Zé Ramalho",
+   "titulo": "Garoto de Aluguel",
+   "video": "hcXyA0CUS7I"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "É Por Você Que Canto",
+   "video": "svM8A4pcIiE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Luiz Bandeira",
+   "titulo": "Voltei Recife",
+   "video": "Vp_gHT_fQ-s"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pais Tropical / Arerê / Taj Mahal",
+   "titulo": "Ivete Sangalo",
+   "video": "Rchnei6AvPY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Sonho de Amor",
+   "video": "mEBmqBnvCMc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Eu Te Amo",
+   "video": "ZTepIRwR-vs"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Araketu",
+   "titulo": "Nossa Guerra Santa",
+   "video": "6ktorbVhRV4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Araketu",
+   "titulo": "Amantes",
+   "video": "-5If14bRlfY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Kevinho e MC Kekel",
+   "titulo": "O Bebê",
+   "video": "Tjadhj2EhCo"
+  },
+  {
+   "genero": "POP",
+   "artista": "Os Incríveis",
+   "titulo": "Era Um Garoto Que Como Eu Amava os Beatles e os Rolling Stones",
+   "video": "qp2DzHwsHHM"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Simone",
+   "titulo": "Então É Natal",
+   "video": "S_DcXsPs3dc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Paulo e Daniel",
+   "titulo": "Minha Estrela Perdida",
+   "video": "uFOe0R1n78o"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Gabriel Diniz",
+   "titulo": "Jenifer",
+   "video": "pOTSek_Abuo"
+  },
+  {
+   "genero": "POP",
+   "artista": "Zé Geraldo",
+   "titulo": "Senhorita",
+   "video": "ioUuGmVqtrI"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Elba Ramalho",
+   "titulo": "De Volta Pro Meu Aconchego",
+   "video": "vMU8mMXKZMU"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Chiclete com Banana",
+   "titulo": "Menina Me Dá Seu Amor",
+   "video": "gLG83mo7JCE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Chiclete com Banana",
+   "titulo": "Não Vou Chorar",
+   "video": "od0gMz2yW-U"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Asa de Águia",
+   "titulo": "Manivela",
+   "video": "JTpf4xUvkwQ"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Asa de Águia",
+   "titulo": "Com Amor",
+   "video": "IzO4LfgGCCs"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Asa de Águia",
+   "titulo": "Não Tem Lua",
+   "video": "zmRQKm2ZECM"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "Ta-hí",
+   "video": "fG2sdDxELhA"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "Quem Sabe, Sabe",
+   "video": "Ymk49lJbLK8"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "O Teu Cabelo Não Nega",
+   "video": "uuPfwRhuraA"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "Marcha do Remador ( Se a canoa não virar )",
+   "video": "C20wSWYbHEE"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Padre Zezinho",
+   "titulo": "Amar Como Jesus Amou",
+   "video": "trJyIIyu8jA"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Technotronic",
+   "titulo": "Pump Up The Jam",
+   "video": "iChn4hGdWHI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Pholhas",
+   "titulo": "My Mistake",
+   "video": "BnVNJVqMquo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "O Homem de Nazaré",
+   "video": "TWwPYcIKpBc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Como Um Anjo",
+   "video": "dHyKIzFEInA"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "Alô",
+   "video": "KrmiVM3yfBY"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Cássia Eller",
+   "titulo": "Por Enquanto",
+   "video": "PBQ7bCO41RU"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Legião Urbana",
+   "titulo": "Eu Sei",
+   "video": "rO0HXvDsqWw"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Zé Ramalho",
+   "titulo": "Entre a Serpente e a Estrela",
+   "video": "N2WoF0iBSuI"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Padre Zezinho",
+   "titulo": "Estou Pensando Em Deus",
+   "video": "nQ8w1J31sUs"
+  },
+  {
+   "genero": "POP",
+   "artista": "Kiko Zambianchi",
+   "titulo": "Hey Jude",
+   "video": "mr2YazrKfA4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Humberto e Ronaldo",
+   "titulo": "Não Fala Não Pra Mim",
+   "video": "aKUhDX-kbaQ"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Forró Boys",
+   "titulo": "Baladeiro",
+   "video": "HX0F8yHfdZA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Roberta Miranda",
+   "titulo": "Vá Com Deus",
+   "video": "f4tKlYqrDGs"
+  },
+  {
+   "genero": "POP",
+   "artista": "Fábio Jr.",
+   "titulo": "Só Você",
+   "video": "avxI26qo9Uc"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Skank",
+   "titulo": "Acima do Sol",
+   "video": "GfPTAbmcxTk"
+  },
+  {
+   "genero": "POP",
+   "artista": "Sandy & Junior",
+   "titulo": "Olha o Que o Amor Me Faz",
+   "video": "gFTQGpV3ZB8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Markinhos Moura",
+   "titulo": "Meu Mel",
+   "video": "GgcplfHE0AE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gian e Giovani",
+   "titulo": "Mil Corações",
+   "video": "FiniW_HpCvo"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Aviões do Forró",
+   "titulo": "Naquele Mesmo Bar",
+   "video": "DKBT1QuhS4M"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chico Rey e Paraná",
+   "titulo": "Liguei Pra Te Dizer Que Eu Te Amo",
+   "video": "oNQSNpBd9Vo"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Ivete Sangalo",
+   "titulo": "Não Precisa Mudar",
+   "video": "tIsewGm3Ry8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marcos e Belutti",
+   "titulo": "Domingo de Manhã",
+   "video": "EnhvzFmSGvk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Estranho",
+   "video": "Wi_juON8x8U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Sou Eu",
+   "video": "kBpDvrXXEQA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Roberta Miranda",
+   "titulo": "São Tantas Coisas",
+   "video": "2eRS9IQITYw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Tenho Ciúme de Tudo",
+   "video": "2fNoPB0sDUI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Altemar Dutra",
+   "titulo": "Brigas",
+   "video": "EoFUBFLq2nU"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Legião Urbana",
+   "titulo": "Hoje a Noite Não Tem Luar",
+   "video": "Kw2XqwmEgXY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Paulo Ricardo",
+   "titulo": "Tudo Por Nada",
+   "video": "VdxtXgTlwnA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Cleber e Cauan",
+   "titulo": "1,2,3",
+   "video": "7FskCLHfhPo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leonardo, Eduardo Costa",
+   "titulo": "Mal Acostumado",
+   "video": "Xq-jefwSRNc"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Aldair Playboy",
+   "titulo": "Amor Falso",
+   "video": "x7KaiApkiuc"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Padre Zezinho",
+   "titulo": "Oração Pela Família",
+   "video": "0wclARUJlsw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Louca de Saudade",
+   "video": "uWfPNWXkrHw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Agarrada Em Mim",
+   "video": "D3AdksDOHew"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rio Negro & Solimões",
+   "titulo": "A Gente Se Entrega",
+   "video": "Lu26KpiPlSg"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Legião Urbana",
+   "titulo": "O Teatro dos Vampiros (Acústico)",
+   "video": "GBWDBmRdw4o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Paula Fernandes",
+   "titulo": "Não Precisa",
+   "video": "Zr-aCSsUtuw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Victor & Leo",
+   "titulo": "Fotos",
+   "video": "_VpXNEXNTQs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Roberta Miranda",
+   "titulo": "Majestade O Sabiá",
+   "video": "zv73lAvTJHM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marlon e Maicon",
+   "titulo": "Por te amar Assim",
+   "video": "CELatfwydDk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Teodoro e Sampaio",
+   "titulo": "Mulher Chorona",
+   "video": "1irZv2mSh24"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Bosco & Vinícius",
+   "titulo": "Parece Castigo",
+   "video": "CxdN9x7tWws"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo Pena e Gabriel",
+   "titulo": "Estrela",
+   "video": "AoWH6Moens8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rick & Renner",
+   "titulo": "Mais que Pai e Filho",
+   "video": "LGrcrwwBcfI"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "Meu Querido Meu Velho Meu Amigo",
+   "video": "MK5_RCkrRGw"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Padre Zezinho",
+   "titulo": "Utopia",
+   "video": "A_WIVFstM_w"
+  },
+  {
+   "genero": "POP",
+   "artista": "Reginaldo Rossi",
+   "titulo": "Era Domingo",
+   "video": "hxGPBpo7DW0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ray Douglas",
+   "titulo": "L'amour",
+   "video": "uxxh0-vYr2w"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Agora Ou Nunca Mais",
+   "video": "OKbYmCpXlcE"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Raça Negra",
+   "titulo": "Dono do Seu Beijo",
+   "video": "OrpwGMXK0AI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Dalto",
+   "titulo": "Muito Estranho (Cuida Bem de Mim)",
+   "video": "zo2yolsFhH8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Roupa Nova",
+   "titulo": "Chuva De Prata",
+   "video": "lXoLawJ2HSM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leonardo",
+   "titulo": "A Desconhecida",
+   "video": "bBCSuH4Q1mY"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "The Originals",
+   "titulo": "Amar Você (Segredo Do Meu Coração)",
+   "video": "E1XzJe03p3Y"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "O Portão",
+   "video": "dUzegO0_3Yc"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "Nossa Canção",
+   "video": "DRHZEIGGr1w"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ataíde e Alexandre",
+   "titulo": "Laço Aberto",
+   "video": "0aMZSr2mB1c"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Hinos",
+   "titulo": "Hino Nacional Brasileiro",
+   "video": "FruKwpz1ies"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pablo",
+   "titulo": "Porque Homem Não Chora",
+   "video": "DwBBHMnM3vk"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pablo",
+   "titulo": "Embolou",
+   "video": "k5qYiWGKPbQ"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pablo",
+   "titulo": "Bilu Bilu",
+   "video": "FWvt1BWq5a0"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Rastapé",
+   "titulo": "Colo de Menina",
+   "video": "r_5e2l_gtZE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mel com Terra",
+   "titulo": "Eu, Você e o Amor",
+   "video": "26F2avll7xs"
+  },
+  {
+   "genero": "POP",
+   "artista": "Joelma",
+   "titulo": "Não Teve Amor",
+   "video": "RYchTMLMEtU"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Gilberto Gil",
+   "titulo": "Eu Só Quero Um Xodó",
+   "video": "vbfQzCdL9fY"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Luiz Gonzaga",
+   "titulo": "O Xote Das Meninas",
+   "video": "wZCASpID3PU"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Falamansa",
+   "titulo": "Xote da Alegria",
+   "video": "FzDFZW5-3aM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Léo Magalhães",
+   "titulo": "Oi",
+   "video": "Di_CeVq_9F0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Eduardo Costa",
+   "titulo": "Saudade",
+   "video": "frkxPYngxwU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gabriel Diniz",
+   "titulo": "Acabou Acabou (Quando Eu Digo Que Acabou)",
+   "video": "ZL4wrQOh-NE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Transplante",
+   "video": "yjA8NEDggjk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Neto e Frederico",
+   "titulo": "Rapariga Não",
+   "video": "vwgnDj0zcSM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Fernando & Sorocaba",
+   "titulo": "Bom Rapaz",
+   "video": "rx_HRemFAy0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Fernando & Sorocaba",
+   "titulo": "Terapinga",
+   "video": "JGKMB9DIK8w"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Sua Melhor Versão",
+   "video": "pOXZZmfyuFA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Juras de Amor",
+   "video": "oJqo2RPhKV8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Quem Disse Que Esqueci",
+   "video": "6ZaGhOx5aCs"
+  },
+  {
+   "genero": "POP",
+   "artista": "Joanna",
+   "titulo": "Tô Fazendo Falta",
+   "video": "Mq5ut0hf7gg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rick & Renner",
+   "titulo": "Mil Vezes Cantarei",
+   "video": "YaKS63IyQzs"
+  },
+  {
+   "genero": "POP",
+   "artista": "KLB",
+   "titulo": "Ela Não Está Aqui",
+   "video": "rRpG79aPjUg"
+  },
+  {
+   "genero": "POP",
+   "artista": "KLB",
+   "titulo": "Por Que Tem Que Ser Assim",
+   "video": "wqxUodIBl-s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme e Santiago",
+   "titulo": "Me Esqueça",
+   "video": "l3ul9mTDbwM"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Tim Maia",
+   "titulo": "Um Dia de Domingo",
+   "video": "3DraBqT-Hd0"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Zé Ramalho",
+   "titulo": "Kryptônia",
+   "video": "OesVe9JDG_E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Naiara Azevedo",
+   "titulo": "Avisa Que Eu Cheguei",
+   "video": "RGbBzXkzE9w"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Martinho da Vila",
+   "titulo": "Devagar, Devagarinho",
+   "video": "Ug6cBVTl4L0"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Adoniran Barbosa",
+   "titulo": "Trem das Onze",
+   "video": "kIiga0TzydE"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "Saca-Rolha",
+   "video": "eLh5JTnittY"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "Cidade Maravilhosa",
+   "video": "VLNXp9sQblU"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Só Pra Contrariar",
+   "titulo": "Quando é Amor",
+   "video": "UxV_ga7cRtU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Medida Certa",
+   "video": "-88PB4ZUp08"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe Araújo",
+   "titulo": "Chave Cópia",
+   "video": "TyMEjJmTcZc"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Jammil e Uma Noites",
+   "titulo": "Tchau, I Have To Go Now",
+   "video": "dAwtEkIm98k"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone & Simaria",
+   "titulo": "Quando o mel é bom",
+   "video": "lkgZ_B2Z160"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "Me dá um dinheiro aí",
+   "video": "4D3DQdXJ0x4"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "Mamãe eu quero",
+   "video": "tBL-LC4FZUQ"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "A Jardineira",
+   "video": "U1pbf3uBcR8"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "Cachaça não é água",
+   "video": "Z-4Gh9foLuM"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Marchinha de Carnaval",
+   "titulo": "Cabeleira do Zezé",
+   "video": "_KYph9ElIQU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Michel Teló",
+   "titulo": "Modão Duído",
+   "video": "xupddZMaAeo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "George Henrique e Rodrigo",
+   "titulo": "De Copo em Copo",
+   "video": "uDywtg-JGd4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gian e Giovani",
+   "titulo": "Não Vivo Sem Você",
+   "video": "QJYmqFJxjFk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Lábios Divididos",
+   "video": "JS-X1jnLnGc"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Aviões do Forró",
+   "titulo": "Inquilina",
+   "video": "BwmQUDAz_E4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Aviões do Forró",
+   "titulo": "Motel Disfarçado",
+   "video": "DT1Y_hzV63s"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Aviões do Forró",
+   "titulo": "Só Se For Gelada",
+   "video": "xCrXxSNUOEw"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Aviões do Forró",
+   "titulo": "Enfinca",
+   "video": "B8owQX1U-WM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "De Quem é a Culpa?",
+   "video": "GX-urDwbXF4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Eu Vou Te Buscar Cha la la la la",
+   "video": "Rk5dDH5XMrg"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Comemorativa fim de Ano",
+   "titulo": "Marcas Do Que Se Foi",
+   "video": "zp5OjaJdSwI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Acertou a Mão",
+   "video": "5cI_q-6Wdus"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Natalina",
+   "titulo": "Noite Feliz",
+   "video": "VL3axfmP4h4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone & Simaria",
+   "titulo": "Pássaro Noturno",
+   "video": "MifX5npQclg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Fábio Jr.",
+   "titulo": "O Que é Que Há",
+   "video": "osz73dXX3Ls"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Na Conta da Loucura",
+   "video": "IXz-ivStZrs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Lucas e Marcelo",
+   "titulo": "Louquinha",
+   "video": "Mq0GMvUeVBY"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Ivete Sangalo",
+   "titulo": "Eva",
+   "video": "ArQA_uAVPac"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Claudia Leitte",
+   "titulo": "Taquitá",
+   "video": "q__2xC086UQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "Carlos Dafé",
+   "titulo": "Pra Que Vou Recordar O Que Chorei",
+   "video": "TwVhQXhO474"
+  },
+  {
+   "genero": "POP",
+   "artista": "Franco",
+   "titulo": "Black Samba",
+   "video": "Je6Xkcq855M"
+  },
+  {
+   "genero": "POP",
+   "artista": "Tetê Espindola",
+   "titulo": "Escrito Nas Estrelas",
+   "video": "72Yk7iBYKzs"
+  },
+  {
+   "genero": "POP",
+   "artista": "3030",
+   "titulo": "Mundo de Ilusões",
+   "video": "NnHD4W3TVz0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Rosana",
+   "titulo": "Onde O Amor Me Leva",
+   "video": "p514ggSM5yw"
+  },
+  {
+   "genero": "POP",
+   "artista": "Afonso Nigro",
+   "titulo": "Talvez Seja Amor",
+   "video": "_--JyYvRJXM"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Leonardo Gonçalves & Tatiana Costa",
+   "titulo": "Quando Deus Criou Você",
+   "video": "_ZBvnAMtz60"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ari Acústico",
+   "titulo": "Quem Me Dera Eu Te Encontrar",
+   "video": "H5XhvvvqK40"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Luis Miguel",
+   "titulo": "El Dia Que Me Quieras",
+   "video": "s2cCo6XhaEc"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Norah Jones",
+   "titulo": "Don't Know Why",
+   "video": "owQ176Tqabw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Cleber e Cauan",
+   "titulo": "Sonho",
+   "video": "6LtpGAxO-vk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Ele Quer Ser Eu",
+   "video": "aoAUmAnimHQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Neto e Frederico",
+   "titulo": "Te Amo e Nada Mais",
+   "video": "kYBOJVIFiDw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marcos e Belutti",
+   "titulo": "Aquele 1%",
+   "video": "GDqV2qNZIaI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Ou Some ou Soma",
+   "video": "fbo974z1lQQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matheus & Kauan",
+   "titulo": "A Rosa e o Beija Flor",
+   "video": "E46bxRdDQ5M"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruninho & Davi",
+   "titulo": "Vamo Mexê",
+   "video": "8-4Waaigez4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Deixa ela saber",
+   "video": "FGL499-1ELU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Loubet",
+   "titulo": "Made In Roça",
+   "video": "zHqvKHWJjnQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jads e Jadson",
+   "titulo": "Tô te querendo",
+   "video": "L91lxd_lKK4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Fica Só Um Pouco Mais",
+   "video": "Zy6pth9BAdk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Thaeme & Thiago",
+   "titulo": "Bem Feito",
+   "video": "Ybv6_Cqjd1o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Camila e Haniel",
+   "titulo": "Gelo na Balada",
+   "video": "dBH8G9ixF64"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lucas Lucco",
+   "titulo": "Quando Deus Quer",
+   "video": "K2ApP9kdH8Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Eduardo Costa",
+   "titulo": "Sapequinha",
+   "video": "FJQ3iAIJuNA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jads & Jadson",
+   "titulo": "Noite Fracassada",
+   "video": "Ptnroh1VtXg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruninho e Davi",
+   "titulo": "Se Namorar Fosse Bom",
+   "video": "XbzIKjA3LZM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Paula Fernandes",
+   "titulo": "Piração",
+   "video": "yywuh1qzyoQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Pra Sempre com Você",
+   "video": "xhW8ZHp1QUc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matheus & Kauan",
+   "titulo": "Decide Aí",
+   "video": "Dh4PeDMoWNI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Antônimos",
+   "video": "aUSJLZpe2-o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Cantada",
+   "video": "u0xJQNFzs-o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "E Aí",
+   "video": "ADcdNLNPI24"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Eu, Você, o Mar e Ela",
+   "video": "huprptJ5yB4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Eduardo Costa",
+   "titulo": "Pronto Falei",
+   "video": "ZimD7n1YvmY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Como É Que a Gente Fica",
+   "video": "TccYFkNQWQM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marcos e Belutti",
+   "titulo": "Romântico Anônimo",
+   "video": "T836oaZ_Xh4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone & Simaria",
+   "titulo": "Duvido Você Não Tomar Uma",
+   "video": "C4Rn64mNHaw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leonardo",
+   "titulo": "Pergunte ao Dono do Bar",
+   "video": "p82J6T1e2UQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lucas Lucco",
+   "titulo": "Batom Vermelho",
+   "video": "X-fAchgD3S4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Victor & Leo",
+   "titulo": "Vai Me Perdoando",
+   "video": "DOfQIGAjACM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno e Barretto",
+   "titulo": "40 Graus de Amor",
+   "video": "hdrISEHQJQM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Paula Fernandes",
+   "titulo": "Depende da Gente",
+   "video": "QhFDbgSROVI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Garotos de Ouro",
+   "titulo": "Universitário Apaixonado",
+   "video": "PVOaJBDNlXg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Que Pena que Acabou",
+   "video": "aWHtkXPVJIU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maiara & Maraisa",
+   "titulo": "Você Faz Falta Aqui",
+   "video": "qihS3EUezEg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Bosco & Vinícius",
+   "titulo": "Colo Colo",
+   "video": "BeEpASLO-4o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Dia, Lugar e Hora",
+   "video": "V4A3b99n7Z8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Saudade do Meu Ex",
+   "video": "lOZAe1XYNFA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Eu sei De Cor",
+   "video": "TnC6cBcbn2g"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Fantasma",
+   "video": "PK10JzBEGBo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Sonha Comigo",
+   "video": "8dmwjgicSoc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone & Simaria",
+   "titulo": "126 Cabides",
+   "video": "sFst-LLLQD8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jads e Jadson",
+   "titulo": "Zé Trovão",
+   "video": "ExMZxSEBXzE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "RG",
+   "video": "eYj-yUaXncE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Você Me Trocou",
+   "video": "2nHVyT4Pf0Q"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matheus & Kauan",
+   "titulo": "Nessas Horas",
+   "video": "q3H0E0rkspI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Munhoz e Mariano",
+   "titulo": "Camaro Amarelo",
+   "video": "BEzC3J0FJ2U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Mudou A Estação",
+   "video": "I5iimADs1jw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe Araújo",
+   "titulo": "A Mala É Falsa",
+   "video": "PueU1-RLk0E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "De Trás Pra Frente",
+   "video": "TFvJbdmSzks"
+  },
+  {
+   "genero": "POP",
+   "artista": "Anavitória",
+   "titulo": "Fica",
+   "video": "UjmX2o0RFn4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Enquanto Eu Brindo Ce Chora",
+   "video": "bQne5NXUOUs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Cadeira de Aço",
+   "video": "mRFTyGXJsMY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Neto e Frederico",
+   "titulo": "Saudade do Caramba",
+   "video": "KUDfhvjj3UA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gustavo Mioto",
+   "titulo": "Impressionando os Anjos",
+   "video": "Yb_aJIDMiHA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme e Santiago",
+   "titulo": "Casa Amarela",
+   "video": "FnwrYB01JXs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Nego do Borel",
+   "titulo": "Eu Esqueci Como Namora",
+   "video": "hqIY8fHQaUs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Naiara Azevedo",
+   "titulo": "Printou Nossa Intimidade",
+   "video": "8xlFVxmwasw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Thaeme e Thiago",
+   "titulo": "Sarcasmo",
+   "video": "5mE9eWDa3yQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Fernando & Sorocaba",
+   "titulo": "Menina Pipoco",
+   "video": "4rp-goCt8QQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Fernando & Sorocaba",
+   "titulo": "As Mina Pira",
+   "video": "X5Wz5qc-2_o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Flor",
+   "video": "5YTLZWWF40A"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gabriel Gava",
+   "titulo": "Fiorino",
+   "video": "zVVpqL5yUVs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Humberto e Ronaldo",
+   "titulo": "Só Vou Beber Mais Hoje",
+   "video": "ev0OkxwkcD8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme e Santiago",
+   "titulo": "Vou Até o Fim",
+   "video": "jdahQJlM4-Q"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Adalberto e Adriano",
+   "titulo": "Me Deixe Só",
+   "video": "XehFTPlbP1Q"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Thiago Brava",
+   "titulo": "Dona Maria",
+   "video": "ayFBk7-s68E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Eu Vou Te Buscar",
+   "video": "ovJMBOxjftc"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Raça Negra",
+   "titulo": "Quando Te Encontrei",
+   "video": "ra0hQSdaxrg"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Exaltasamba",
+   "titulo": "Louca Paixão",
+   "video": "Ew1lpYCFH1c"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Sorriso Maroto",
+   "titulo": "Vai e Chora",
+   "video": "G5CHInYqd9c"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Art Popular",
+   "titulo": "Encontro",
+   "video": "SqCjL4vPYsw"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Sorriso Maroto",
+   "titulo": "Dependente",
+   "video": "wrECq5QQX3s"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Diogo Nogueira",
+   "titulo": "Nó na Madeira",
+   "video": "CSYv9t7wbp4"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Raça Negra",
+   "titulo": "Raiva de Você",
+   "video": "upvPmAUU9ko"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Grupo Revelação",
+   "titulo": "Deixa Acontecer",
+   "video": "Q0Lr4BZLixg"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Bokaloka",
+   "titulo": "Bate Nele",
+   "video": "FPOby-iXLtM"
+  },
+  {
+   "genero": "POP",
+   "artista": "Fábio Jr.",
+   "titulo": "Rio e Canoa",
+   "video": "0qvBorwZf94"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno e Barretto",
+   "titulo": "Texana 37",
+   "video": "s_OA810qePw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marco e Mário",
+   "titulo": "Quem é Ela",
+   "video": "NWs_UmmfMAI"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Canção natalina",
+   "titulo": "Bom Natal, um Feliz Natal Pra Você",
+   "video": "0nHs_Ay8UDY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe e Rodrigo",
+   "titulo": "Dois Gumes",
+   "video": "A1I5fD9uOzc"
+  },
+  {
+   "genero": "POP",
+   "artista": "Fernando Mendes",
+   "titulo": "A Menina do Subúrbio",
+   "video": "930HiQQfiIo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Dom Marcos e Davi",
+   "titulo": "Maldita Flor",
+   "video": "ZJ8raVrB30A"
+  },
+  {
+   "genero": "POP",
+   "artista": "Filipe Ret",
+   "titulo": "Suor e Lágrima",
+   "video": "8ja-7-BynRM"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Oswaldo Montenegro",
+   "titulo": "Lua e Flor",
+   "video": "Ug0JgySWRkU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Cleber e Cauan",
+   "titulo": "Até Ficar Velhinho",
+   "video": "tiCmMFCmCTg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Tokiodk",
+   "titulo": "Desfile Bélico",
+   "video": "PK_wyRLHco0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Balthazar",
+   "titulo": "Se Ainda Existe Amor",
+   "video": "m4EIdm6M5io"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Valderi e Mizael",
+   "titulo": "Avião Das Nove",
+   "video": "ybhS-5WdnVY"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Jvila",
+   "titulo": "Geme Baixo",
+   "video": "X3Ap9FzgC70"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tião Carreiro e Pardinho",
+   "titulo": "Pai João",
+   "video": "R15UYl1mwpc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Nenhuma Esperança",
+   "video": "m_fb_NMJ3IA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simaria",
+   "titulo": "Tô Bem",
+   "video": "lOAU8591HIA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Olha a Moral",
+   "video": "1Hnctn3VPLI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Fábio Jr.",
+   "titulo": "Pareço um Menino",
+   "video": "S-B_sblTYs8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe e Rodrigo",
+   "titulo": "Fala Pra Sua Saudade",
+   "video": "zR8rbBg7YnM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Aconchego",
+   "video": "b4ycpF2a0UA"
+  },
+  {
+   "genero": "POP",
+   "artista": "Almir Rogério",
+   "titulo": "Fuscão Preto",
+   "video": "85p0i4rjxME"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe e Rodrigo",
+   "titulo": "Eu me Rendo",
+   "video": "uSAZYUHti0I"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Junio e Júlio",
+   "titulo": "Filho Pródigo",
+   "video": "jyfnjWOOveY"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Nattan",
+   "titulo": "Aproveita Que eu to Brigado",
+   "video": "2bcXZc1PXs0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sula Mazurega",
+   "titulo": "Quero Ver Aquele Que Não Chora",
+   "video": "aaV_M_IMxas"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Um Peão Desse",
+   "video": "pHL-R4pU9aI"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Alcione",
+   "titulo": "Valeu Demais",
+   "video": "6YBJvOBpcq8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo & Guilherme",
+   "titulo": "Flash",
+   "video": "q-DJFFO0T30"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe e Rodrigo",
+   "titulo": "Ignora",
+   "video": "4UOwcQN9JU0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Netto Brito",
+   "titulo": "Mega Hair",
+   "video": "7BEDmbHUelg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Débora e Daniela",
+   "titulo": "Me Visto de Solteiro",
+   "video": "ndq0qdjjJJM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe e Rodrigo",
+   "titulo": "PÓS",
+   "video": "vb2RelLVakU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Raphaela Santos",
+   "titulo": "Perdeu",
+   "video": "YaqgNjkZXXw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Gustavo e Murilo",
+   "titulo": "Postinho de Gasolina",
+   "video": "NtExpHzrp80"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Teodoro e Sampaio",
+   "titulo": "Campeão do Milênio",
+   "video": "7PSqTKokIP0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Plano c",
+   "video": "syO59qUWt4g"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Cadeira Cativa",
+   "video": "DiLuDQWT1wo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rick & Renner",
+   "titulo": "Casa de Caboclo",
+   "video": "bByZtjg5qHs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Júnior e Cézar",
+   "titulo": "Cheiro de Culpado",
+   "video": "09LVvLY_Bgw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Nonô e Naná",
+   "titulo": "Uma Casa de Caboclo",
+   "video": "8hfvKpBM--s"
+  },
+  {
+   "genero": "POP",
+   "artista": "Filipe Ret",
+   "titulo": "Absolvido Por Deus",
+   "video": "PvmbPpOqQzM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Duduca e Dalvan",
+   "titulo": "Rastros na Areia",
+   "video": "jdzYOu46740"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Flávio Venturini",
+   "titulo": "Céu de Santo Amaro",
+   "video": "vqV6QaJ5o_0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Seu Amor é Minha Estrada",
+   "video": "wZ06ixx18sI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Rincon",
+   "titulo": "Não é Pressa é Pressão",
+   "video": "0vDjYMVyR4w"
+  },
+  {
+   "genero": "POP",
+   "artista": "Paulo Sérgio",
+   "titulo": "Não Creio em Mais Nada",
+   "video": "oUhs7g8TuNE"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Emílio Santiago",
+   "titulo": "Lembra de Mim",
+   "video": "fxJgSoo-LGU"
+  },
+  {
+   "genero": "POP",
+   "artista": "Netto Brito",
+   "titulo": "A Cena",
+   "video": "nS4GK2a6Isk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jads e Jadson",
+   "titulo": "Chão de Giz",
+   "video": "UhZlKGp5V24"
+  },
+  {
+   "genero": "POP",
+   "artista": "Murilo Huff",
+   "titulo": "Turbulência",
+   "video": "CW6w3UOnJ3Y"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "O Julgamento",
+   "video": "datQEkdFHMU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bison e Comassetto",
+   "titulo": "Sete Gramas",
+   "video": "pB0rn4Z7aCo"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nattan",
+   "titulo": "Mordidinha no pescoço",
+   "video": "BMALkI3utxo"
+  },
+  {
+   "genero": "POP",
+   "artista": "Panda",
+   "titulo": "200 reais",
+   "video": "H9msFfYS3vI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chico Rey e Paraná",
+   "titulo": "Dona da verdade",
+   "video": "lsH6PEsH9jw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matheus & Kauan",
+   "titulo": "Meu silêncio",
+   "video": "OpamKakrLqc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Voltei pra ficar",
+   "video": "Rh3yMHhAVws"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Bala alojada",
+   "video": "cUTfOPpUAbY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Enaldinho",
+   "titulo": "Rei do bafo",
+   "video": "5sgIcJmQxJQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "Adeus Mariana",
+   "video": "kEyv4bfM7Tw"
+  },
+  {
+   "genero": "POP",
+   "artista": "Panda",
+   "titulo": "Baqueado",
+   "video": "Pfrhc8g10kA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Quando abraço a solidão",
+   "video": "T_RxNe3GEr4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mariana Fagundes",
+   "titulo": "Peão todo tatuado",
+   "video": "m6dFhjy-BDA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Paulo e Daniel",
+   "titulo": "A loira do carro branco",
+   "video": "4BgsRgFd1MY"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Padre Zezinho",
+   "titulo": "Cidadão do infinito",
+   "video": "YQwgGCJwh7I"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Isa Buzzi",
+   "titulo": "Pesadelo",
+   "video": "W1PpAHY8Rdg"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Daniel e Samuel",
+   "titulo": "Deus indecifrável",
+   "video": "dO_XPfMGxyI"
+  },
+  {
+   "genero": "POP",
+   "artista": "DJ Dart",
+   "titulo": "É na sola do six, é na palma do seven",
+   "video": "o0e1iqvsJP4"
+  },
+  {
+   "genero": "POP",
+   "artista": "Barrerito",
+   "titulo": "Morto por dentro",
+   "video": "3y7t51tnE9Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Noite colorida",
+   "video": "o2PnEsKJusw"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Marcos e Matteus",
+   "titulo": "Derrama o teu amor em mim",
+   "video": "3sacXfcTwXs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maiara & Maraisa",
+   "titulo": "80 nomes",
+   "video": "v4VS_ffdpn4"
+  },
+  {
+   "genero": "POP",
+   "artista": "M4ia",
+   "titulo": "Brasil",
+   "video": "6ZvlAH6kBMg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Rafaela Santos",
+   "titulo": "Amor de adolescente",
+   "video": "5nw-jNgxX2Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Hoje eu lembrei de você",
+   "video": "UUt8518OJqk"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Bruninho",
+   "titulo": "Sou favela",
+   "video": "tv7hcEfTjss"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Léo Magalhães",
+   "titulo": "Não é amor",
+   "video": "19q7Mp1WK6c"
+  },
+  {
+   "genero": "POP",
+   "artista": "Brutusmano",
+   "titulo": "Passinho do sabor",
+   "video": "_qmTEuSQzcs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Cama fria",
+   "video": "YNNmEg1upjo"
+  },
+  {
+   "genero": "POP",
+   "artista": "DJ Oreia",
+   "titulo": "Diário de um cafajeste",
+   "video": "nUeL7a6_rOo"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Banda Presença Sertaneja",
+   "titulo": "Milagre no caixa 7",
+   "video": "GNH7Q9DcJBw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "De longe também se ama",
+   "video": "CyfPmDjOQdo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Quase todo dia",
+   "video": "R8pQmpH-OhE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Amor a três",
+   "video": "xTyN2cr_zBk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gustavo Mioto",
+   "titulo": "Pedido de socorro",
+   "video": "ADMXpIzvRbY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Laurinha Costa",
+   "titulo": "Six seven",
+   "video": "jxCvqWrIEM0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Edson & Hudson",
+   "titulo": "A Deus agradeço",
+   "video": "__nGSXpcqEw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo",
+   "titulo": "Beijei a cura",
+   "video": "zy1v-NUTT6U"
+  },
+  {
+   "genero": "POP",
+   "artista": "Resenha da Muierada",
+   "titulo": "Pilantra e meio",
+   "video": "nVsjYNY5fEs"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais",
+   "titulo": "Champanhe",
+   "video": "QNDhQcBGKEY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Rancorosa",
+   "video": "EhpfJbPHTZo"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Vine 7",
+   "titulo": "Relíquia do 2T",
+   "video": "WkwS_QtYN0c"
+  },
+  {
+   "genero": "POP",
+   "artista": "Yasmin Santos",
+   "titulo": "Me segura",
+   "video": "EqliceRX1L0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Lua",
+   "video": "JRKNjvqXla0"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pablo",
+   "titulo": "Quem ama não machuca",
+   "video": "VR0Q-RT78wU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone Mendes",
+   "titulo": "Direitos iguais",
+   "video": "WVyBldXsO4c"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme & Benuto",
+   "titulo": "Eu duvido",
+   "video": "jT0V5xc2bwI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Alan e Aladim",
+   "titulo": "Não vá",
+   "video": "UZCLy6f0DeA"
+  },
+  {
+   "genero": "POP",
+   "artista": "Cristiano Araújo",
+   "titulo": "Bem melhor assim",
+   "video": "E4I55sNhJ6k"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ronnie Von",
+   "titulo": "A praça",
+   "video": "V95_aIMsyIk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo & Guilherme",
+   "titulo": "Corolla Preto",
+   "video": "Su4SnJx-Uxs"
+  },
+  {
+   "genero": "POP",
+   "artista": "Murilo Huff",
+   "titulo": "Deixa eu",
+   "video": "YSPLb0x5GBU"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nattan",
+   "titulo": "Beber pra esquecer",
+   "video": "rg5EWwn28fQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "A pilantra e o vagabundo",
+   "video": "LttLr9KjZto"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Deluccas & Lucian",
+   "titulo": "Um jantar para Jesus",
+   "video": "JlOVxh5gZoQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "Raphaela Santos",
+   "titulo": "Impossível",
+   "video": "Xn4EMz2neFs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Mamãe, não deixe seu filho ser um cowboy",
+   "video": "Pr7tSe9dLa4"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "É proibido fumar",
+   "video": "LpQSiAEwIgc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Seca verde",
+   "video": "ACpfZklGcjw"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Meno K e DJ Japa NK",
+   "titulo": "Amo minha favela",
+   "video": "xVMNl05WeJw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Dê amor para quem te ama",
+   "video": "48FD1LCByWg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Murilo Huff",
+   "titulo": "Saudade estranha",
+   "video": "Tg6_wDz-HJc"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "No chão da sala",
+   "video": "9YbqVUdvazE"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Paralamas do Sucesso",
+   "titulo": "Meu erro",
+   "video": "Ys-7sxxkSgw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Daniel",
+   "titulo": "Proposta",
+   "video": "PcETNq0P_G8"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Padre Alessandro Campos",
+   "titulo": "O que é que eu sou sem Jesus?",
+   "video": "FYrKeVBtFcA"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Jacaré",
+   "titulo": "Carnívoro",
+   "video": "HKa1CPaaPrQ"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais",
+   "titulo": "Coração partido",
+   "video": "e9NCBTl4Yd8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Pedro Sampaio",
+   "titulo": "Jetski",
+   "video": "t-Y-fPtWO3U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Juliano e Jardel",
+   "titulo": "Sorriso mudo",
+   "video": "j_hhsOpgDI0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Gaivota",
+   "video": "lBLSfde1Hko"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Turma do Pagode",
+   "titulo": "Deixa a vida me levar",
+   "video": "P_WPdXYtukw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Mayke e Rodrigo",
+   "titulo": "Bebe, beija e trai",
+   "video": "IYzWrWtOCKo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bison e Comassetto",
+   "titulo": "Se Zé Rico estivesse vivo",
+   "video": "CjZPLSG63O0"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Ryan SP",
+   "titulo": "Posso até não te dar flores",
+   "video": "KFId2BT1K-U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Pra você lembrar de mim",
+   "video": "1q3xE_N2B7E"
+  },
+  {
+   "genero": "POP",
+   "artista": "Panda Cantor",
+   "titulo": "Eu te seguro",
+   "video": "sdF9uV62uk8"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Vitinho Imperador",
+   "titulo": "Eu me apaixonei",
+   "video": "1AXzBRlhwek"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Câmera da frente",
+   "video": "CspSQ2IMous"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Naiara Azevedo",
+   "titulo": "Traz uma cerveja urgente",
+   "video": "ZCOII1olfKA"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Saudade do carai",
+   "video": "PQnpEpjbMTs"
+  },
+  {
+   "genero": "POP",
+   "artista": "Filipe Ret",
+   "titulo": "Rap da lealdade",
+   "video": "wPvypMZ6vUk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Dom & Ravel",
+   "titulo": "Obrigado ao homem do campo",
+   "video": "Oq71F8c8icA"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Martinho da Vila",
+   "titulo": "Madalena do Jucu",
+   "video": "-k-oTuJB1Oc"
+  },
+  {
+   "genero": "POP",
+   "artista": "Yasmin Sensação",
+   "titulo": "Fanatismo",
+   "video": "69SkvHdAT4o"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Bruno Mars",
+   "titulo": "I Just Might",
+   "video": "3r95sI6QDJM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe Araújo",
+   "titulo": "Estranho de novo",
+   "video": "jSYP5a1GMzE"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Alan e Aladim",
+   "titulo": "Oração pela família",
+   "video": "jR4An_wStfA"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Zé Ramalho",
+   "titulo": "Batendo na porta do céu",
+   "video": "caGAaUTi178"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Elba Ramalho",
+   "titulo": "Nosso Xote",
+   "video": "ydmCiIFuo0U"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Los Lobos",
+   "titulo": "La Bamba",
+   "video": "Vj9TrYLOltQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gilberto e Gilmar",
+   "titulo": "Assino com X",
+   "video": "NZkZ4mNU_ms"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Johnny Rivers",
+   "titulo": "Do You Wanna Dance?",
+   "video": "OK830nzpDyI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Netto Brito",
+   "titulo": "Banco do carona",
+   "video": "O9V6NJduIes"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maiara & Maraisa",
+   "titulo": "Quem sente saudade sou eu",
+   "video": "qR_4aD0hGyU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Levando a vida",
+   "video": "sYylHP5x1Bg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Netto Brito",
+   "titulo": "Triplex",
+   "video": "rhTB5CYxU40"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone Mendes",
+   "titulo": "Amor no escuro",
+   "video": "S62fjinyEJQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lourenço e Lourival",
+   "titulo": "Pedido de um pai",
+   "video": "3WtlqFfBpQI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo",
+   "titulo": "Por hoje é só",
+   "video": "KvZss9iVmE0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Porca Véia",
+   "titulo": "Gineteada",
+   "video": "xI8p5MU7k98"
+  },
+  {
+   "genero": "POP",
+   "artista": "Matuê",
+   "titulo": "Meu cemitério",
+   "video": "MNGNYYsEFg8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Roupa Nova",
+   "titulo": "Natal todo dia",
+   "video": "RN1mPosoUE0"
+  },
+  {
+   "genero": "Datas e Festas",
+   "artista": "Canção Natalina",
+   "titulo": "Noite Feliz",
+   "video": "9cugrjb1Mxk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Cristiano Araújo",
+   "titulo": "Quebrou a cara",
+   "video": "BvlMZqRwgng"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes",
+   "titulo": "Juazeiro Petrolina",
+   "video": "5p8ZGF9wWtw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme & Benuto",
+   "titulo": "Mudar pra lua",
+   "video": "3HaiEUvmSFA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Barrerito",
+   "titulo": "Vestido colado",
+   "video": "_3qvfwOQPj4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno e Barreto",
+   "titulo": "Gerente da Sicredi",
+   "video": "LeZf905F8Zc"
+  },
+  {
+   "genero": "POP",
+   "artista": "Paulo de Paula",
+   "titulo": "Quarto de mansão",
+   "video": "BmWcVPJljeM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Panda Cantor",
+   "titulo": "Calcinha de renda",
+   "video": "1OARf8n6zj8"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Ferrugem",
+   "titulo": "Flashback",
+   "video": "1GRVfdnOLKI"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Padre Zezinho",
+   "titulo": "Um certo Galileu",
+   "video": "u-mRnVbkT4A"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Alan e Aladim",
+   "titulo": "Parabéns amor",
+   "video": "A0psnM_mh4g"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Felipe",
+   "titulo": "Homem é homem, moleque é moleque",
+   "video": "Wx9RqTSJTjY"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais",
+   "titulo": "Amei te ver",
+   "video": "Vo7jnl_KJ9Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo",
+   "titulo": "Seco",
+   "video": "nDOK9SYe93g"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Vira Virou",
+   "video": "AuS8X638yjI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Meu nome é saudade",
+   "video": "3rybcQ-_IZ0"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Toquinho",
+   "titulo": "Aquarela",
+   "video": "I-t3apTY2Zw"
+  },
+  {
+   "genero": "POP",
+   "artista": "Bob Zoom",
+   "titulo": "A barata",
+   "video": "e-6UZxyTRFI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Kaique e Felipe",
+   "titulo": "Aceita que acabou",
+   "video": "omJcy8tcf0g"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Vaqueiro",
+   "titulo": "Solteira que é fiel",
+   "video": "tGl0IYkIvb4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Humberto e Ronaldo",
+   "titulo": "Artimanhas",
+   "video": "kzReKMB9fZs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Aprendi a viver",
+   "video": "1hB2tI4-dQo"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Serenata",
+   "video": "hRidYuQwfac"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Pereira",
+   "titulo": "Lençol de seda",
+   "video": "hEiIr9a9tZ0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Filho de Maria",
+   "video": "DR1GidZbjIQ"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pablo",
+   "titulo": "Imprevistos",
+   "video": "Ve2oJu5o-08"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone Mendes",
+   "titulo": "Se é pra brigar",
+   "video": "9cRPv1KTayo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone Mendes",
+   "titulo": "Eu menti",
+   "video": "XPjRE6SXUi8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Renes e Reny",
+   "titulo": "Ausência",
+   "video": "QyBTJmrOHHk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "CountryBeat",
+   "titulo": "Ninguém Pode Saber",
+   "video": "A03JncWAcEc"
+  },
+  {
+   "genero": "POP",
+   "artista": "Filipe Ret",
+   "titulo": "Grama verde",
+   "video": "O98TG27hKRQ"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Ivete Sangalo e Dilsinho",
+   "titulo": "Mó Loucura",
+   "video": "g_ibtgld0Mk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "César Menotti & Fabiano",
+   "titulo": "Tá chorando por que?",
+   "video": "-himagfXVSE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone Mendes",
+   "titulo": "Mesmice",
+   "video": "Z8yXOrp6bNo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Vagabundo",
+   "video": "a90U7l1MtRs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Não é o lugar, é a pessoa",
+   "video": "iqeypjBOIVE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Você é mais forte que eu",
+   "video": "LeXMjotUbDo"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Boney M.",
+   "titulo": "Rivers Of Babylon",
+   "video": "Cc6Da3qQs1s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Felipe",
+   "titulo": "Sua boca mente",
+   "video": "-2pSS-wVCmc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Edson & Hudson",
+   "titulo": "Have You Ever Seen the Rain",
+   "video": "PnuVSYQpKII"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Olho marrom",
+   "video": "--rOzqN3ObU"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nenho",
+   "titulo": "Camisa G",
+   "video": "Sbxou8cfRWI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Esta noite como lembrança",
+   "video": "3ixEkdz57-M"
+  },
+  {
+   "genero": "POP",
+   "artista": "Enzo Rabelo",
+   "titulo": "Perfeitinha",
+   "video": "RvV4QoUd6-U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo",
+   "titulo": "Andar de baixo",
+   "video": "c8_znnGU4Ts"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo & Guilherme",
+   "titulo": "Todo mundo menos eu",
+   "video": "1ta_F-PMBVo"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Padre Marcelo Rossi",
+   "titulo": "Eu te levantarei",
+   "video": "_O0MQm34if0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rio Negro & Solimões",
+   "titulo": "Cuitelinho",
+   "video": "aI0iBBwGPSg"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais",
+   "titulo": "P do Pecado",
+   "video": "M3q_YpvNBJg"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Nando Cordel",
+   "titulo": "Minha doce estrela",
+   "video": "CQm3ytThhac"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Felipe",
+   "titulo": "Se não tivesse ido",
+   "video": "y8pRH6coFzc"
+  },
+  {
+   "genero": "POP",
+   "artista": "Walter Guimarães",
+   "titulo": "Ronda",
+   "video": "GCwKHQ9Bkvw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Retrovisor",
+   "video": "mXXWJ61RqQY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Esperando na janela, Nosso xote, Chora me liga",
+   "video": "QYCX38IqImw"
+  },
+  {
+   "genero": "POP",
+   "artista": "Rosana",
+   "titulo": "O amor e o poder",
+   "video": "t7GuCl5JmJ0"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Pé na rua",
+   "video": "cmNRHdGbSas"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Par de olhos",
+   "video": "098pm72W-2A"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Queen",
+   "titulo": "We are the champions",
+   "video": "GVz2PshW5Ao"
+  },
+  {
+   "genero": "POP",
+   "artista": "Bartô Galeno",
+   "titulo": "No toca fita do meu carro",
+   "video": "4Zg9YZJWE7o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Jogo do amor",
+   "video": "yeZbV843PlQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Quem vem de longe",
+   "video": "HoawkvgIXRY"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais",
+   "titulo": "Grau de maluca",
+   "video": "cnEmdmSdKos"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Shakira",
+   "titulo": "Estoy Aquí",
+   "video": "6KZuiIm8-SA"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Luan Pereira",
+   "titulo": "Apostar em você",
+   "video": "XP1L7x_EEao"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Princesa não levanta",
+   "video": "YUuoEe-yZTM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Duduca e Dalvan",
+   "titulo": "Pirâmide do amor",
+   "video": "lRyY1d-aLnw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo",
+   "titulo": "Camisola e Fio",
+   "video": "xMAfcozsCW4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gustavo Mioto",
+   "titulo": "Princesa",
+   "video": "ddfhdANY4fY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "Pinga ni mim",
+   "video": "l5XL8I9Oe_o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Dona",
+   "video": "2pA8kPU8Ido"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Eduardo Costa",
+   "titulo": "Travesseiro azul",
+   "video": "vzeo2afsUS4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Dona de casa",
+   "video": "b_m-Y_yudXA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Israel & Rodolffo",
+   "titulo": "Não mas quase",
+   "video": "BkkxkEqSzQQ"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Alexandre Pires",
+   "titulo": "De ex pra ex",
+   "video": "ksL6hg3U3YI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Natan Por Aí",
+   "titulo": "Funk da Colméia",
+   "video": "8MbRUQkYYRE"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Homo Sapiens",
+   "titulo": "Tornerai, Tornerò",
+   "video": "mj0LhewTmJ0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Luan Pereira",
+   "titulo": "Não era love",
+   "video": "ssCluohjNwc"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Dilsinho",
+   "titulo": "Pequenos Detalhes",
+   "video": "5jsp_3i9CeA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Enquanto o sol brilhar",
+   "video": "7gFWUQfr1Zs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Sofrimento simultaneo",
+   "video": "cSfeHxpzzEU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gino e Geno",
+   "titulo": "Bebo pa carai",
+   "video": "T4WCBsL8kZM"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "I Santo California",
+   "titulo": "Tornerò",
+   "video": "8vOZkCZQZbw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "César Menotti & Fabiano",
+   "titulo": "Prepara o teu psicológico",
+   "video": "Ns4bHGXNj4g"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Nossas roupas",
+   "video": "W16KZS2nqjI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Veneno",
+   "video": "JBEY39TGa2w"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Caipira",
+   "video": "YxqQ7ADmgCY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Uma noite especial",
+   "video": "Zy5yVMV3TP8"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais",
+   "titulo": "Aquele lugar",
+   "video": "2swem_-4AUU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Aluga-se",
+   "video": "XgfedgotWfc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Proibido terminar",
+   "video": "1UEmQUfSS_U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone Mendes",
+   "titulo": "Me ama ou me larga",
+   "video": "v97neC_hDVY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe Araújo",
+   "titulo": "Copo americano",
+   "video": "zrskkK_rg9k"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Chuá chuá",
+   "video": "IU0g_JfFZMQ"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Padre Marcelo Rossi",
+   "titulo": "Coração agradecido",
+   "video": "DcByLMiGAdY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Roupa Nova",
+   "titulo": "Amar é",
+   "video": "_HLpD7aeAIo"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Isadora Pompeo",
+   "titulo": "Hey, Pai",
+   "video": "X1oXyXf6iXI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado e Simone Mendes",
+   "titulo": "Saudade burra",
+   "video": "t3HKeSxtdp4"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais",
+   "titulo": "Memórias",
+   "video": "x1fo5gmmK9k"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo",
+   "titulo": "Conselho bom",
+   "video": "P9u3EHbZkJQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Adalberto e Adriano",
+   "titulo": "Você só precisa dizer que me quer",
+   "video": "p8aYjSuvNiA"
+  },
+  {
+   "genero": "POP",
+   "artista": "Filipe Ret",
+   "titulo": "Quero paz",
+   "video": "yYJVZzUULeI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Leozin e Robson",
+   "titulo": "Marry me",
+   "video": "q63_nB0-xsM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Amigo da minha saudade",
+   "video": "TI4izd1bTMk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo & Guilherme",
+   "titulo": "Mentirosa",
+   "video": "8UqwJPO6t_0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Emilly Vick e Katlen",
+   "titulo": "Duas princesas",
+   "video": "CIcMBkdaVVM"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Brenno e Matheus",
+   "titulo": "Descer pra BC",
+   "video": "pqH03ZReT8U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Sublime renúncia",
+   "video": "eCP9mmWcUng"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes",
+   "titulo": "Vira lata",
+   "video": "FOUfjoBCPog"
+  },
+  {
+   "genero": "POP",
+   "artista": "Hungria",
+   "titulo": "Minha quebrada",
+   "video": "3sSLciwwgbw"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Agepê",
+   "titulo": "Deixa eu te amar",
+   "video": "th1NEJfNhZ4"
+  },
+  {
+   "genero": "POP",
+   "artista": "Liniker",
+   "titulo": "Tudo",
+   "video": "l6Xid42MZx8"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Só sei ser fiel",
+   "video": "ZlDsZ75HTPc"
+  },
+  {
+   "genero": "POP",
+   "artista": "Grelo",
+   "titulo": "Paredões",
+   "video": "XdoG2PXqUhc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Parece",
+   "video": "N1awu1mHSJ0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Pereira",
+   "titulo": "De antes pra hoje",
+   "video": "KkARDBe64VY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Alan e Aladim",
+   "titulo": "Nossa estrela",
+   "video": "Lypv0Y8BHlY"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais",
+   "titulo": "Mais do mesmo",
+   "video": "Jo3HnXOsem4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rio Negro & Solimões",
+   "titulo": "Fivela com fivela",
+   "video": "ikaJtubf758"
+  },
+  {
+   "genero": "POP",
+   "artista": "Filipe Ret",
+   "titulo": "Acima de mim só Deus",
+   "video": "nZD3Nw2KX88"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Obrigado Deus",
+   "video": "Z-syn6bVGKQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "Kysha e Mine",
+   "titulo": "Lance de escola 07",
+   "video": "yQ3pqGZ0Dt8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Quem é você",
+   "video": "gvBfkfxOyd8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Manu Bahtidão",
+   "titulo": "Universo",
+   "video": "r8Ufi49cWAg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Se arrependimento matasse",
+   "video": "YR50LkvGycQ"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Shakira",
+   "titulo": "Soltera",
+   "video": "nDhvn6lIz24"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gian e Giovani",
+   "titulo": "Taça de pranto",
+   "video": "xKSyRVagwFE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Conde do Forró",
+   "titulo": "Daminha de honra",
+   "video": "lk-bvCo9pqs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Convite de casamento",
+   "video": "EcKBKJn6Ca0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Israel & Rodolffo",
+   "titulo": "Arruma um bão",
+   "video": "WLjpPgyArac"
+  },
+  {
+   "genero": "POP",
+   "artista": "Pholhas",
+   "titulo": "She Made Me Cry",
+   "video": "XGYLDrvcYAA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Última saudade",
+   "video": "4qmYxtyUX2s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Pássaro de fogo",
+   "video": "sk05rv5Pczw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "A tal da paz",
+   "video": "SHkFPbisc-A"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jão",
+   "titulo": "Mal",
+   "video": "imOcw2L8Ur0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Hungria",
+   "titulo": "Chevette do Jacó",
+   "video": "8GBUcEIXiAs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Veterinário",
+   "video": "mPpKje1R2S0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Traia Véia",
+   "titulo": "O lugar mais triste do mundo",
+   "video": "oR-FLrpMa1M"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Pereira",
+   "titulo": "Depois do rodeio",
+   "video": "tOxwh81kN5M"
+  },
+  {
+   "genero": "POP",
+   "artista": "Katlen",
+   "titulo": "Na tua",
+   "video": "QoImUg7SCcI"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Maria Bethânia",
+   "titulo": "Gostoso demais",
+   "video": "eNvULPmFJYU"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Corpo e Alma",
+   "titulo": "Aquela dos olhos negros",
+   "video": "Z0Jev6dYvwc"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Léo Santana",
+   "titulo": "2 Descaradinhos",
+   "video": "dsL0pC8WwI8"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Sabrina Carpenter",
+   "titulo": "Taste",
+   "video": "T-6D66lyqrw"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Ferrugem",
+   "titulo": "Apaguei pra todos",
+   "video": "Gy1eJuwEY_s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Clone",
+   "video": "cWPstKDlJXY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Grelo",
+   "titulo": "De graça ou pagando",
+   "video": "OuclBfloQs0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Grelo",
+   "titulo": "Só fé",
+   "video": "20na_e3yQzg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Kysha e Mine",
+   "titulo": "Conselho da Mine",
+   "video": "-CtHNAPRbko"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Xonei",
+   "video": "2VEP0khfcRc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Nattan",
+   "titulo": "Modo Pilantra",
+   "video": "Ty757NcrQdk"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Raimundos",
+   "titulo": "Reggae do Manero",
+   "video": "liZtkYp07g4"
+  },
+  {
+   "genero": "POP",
+   "artista": "Kysha e Mine",
+   "titulo": "Lance de Escola",
+   "video": "0Uk3B2OLF9I"
+  },
+  {
+   "genero": "POP",
+   "artista": "Matuê",
+   "titulo": "Reza do milhão",
+   "video": "jyXmOdVQdwM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Eduardo Costa",
+   "titulo": "Antes de voltar pra casa",
+   "video": "k6cLj2ulVIk"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Charli xcx",
+   "titulo": "Guess",
+   "video": "t6t0Yk9nm3w"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Menino do laço comprido",
+   "video": "3G1d0ig6OIk"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Papel de amiga",
+   "video": "mx-8f7RQQyE"
+  },
+  {
+   "genero": "POP",
+   "artista": "Emilly Vick e Robson",
+   "titulo": "Chiclete",
+   "video": "Opdx3fJXAqQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "Fábio Jr.",
+   "titulo": "Volta ao começo",
+   "video": "glmeewK2lS0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Enzo Rabelo",
+   "titulo": "Pai, por que?",
+   "video": "iOqcnsW02io"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Vamos morar nesse motel",
+   "video": "c8FvQBjWHSY"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Vengaboys",
+   "titulo": "Shaalala lala",
+   "video": "u4q8XXMoOXA"
+  },
+  {
+   "genero": "POP",
+   "artista": "João Luiz Corrêa",
+   "titulo": "O pau que dá cavaco",
+   "video": "OZkDrz-ubTI"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Louco louco",
+   "video": "4S37WyMfH0I"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Traia Véia",
+   "titulo": "Wi-fi",
+   "video": "-mdsTBnbKII"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nadson o Ferinha",
+   "titulo": "Vacilão",
+   "video": "pxwFPFakElU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Pega cabuloso",
+   "video": "BvyYMGparLU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Melaçao",
+   "video": "Zqo-UBHE1xk"
+  },
+  {
+   "genero": "POP",
+   "artista": "Raffa Torres",
+   "titulo": "Moça do caixa",
+   "video": "RfqAc17T0rs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gino e Geno",
+   "titulo": "Fica nervoso não",
+   "video": "NfuMjihh21Q"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Rogerinho",
+   "titulo": "Sereia do Nordeste",
+   "video": "h32Uf7Q1b1E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Bosco & Vinícius",
+   "titulo": "Tempo ao tempo",
+   "video": "fhk3DJe3I7k"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Tentei te esquecer",
+   "video": "5dmXDIV8D3Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Entre ela e eu",
+   "video": "xBOxQYp5FwM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "Triste berrante",
+   "video": "H5MDr5tui-I"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Yasmin Santos",
+   "titulo": "Nem a pau",
+   "video": "s2vrsIThsfg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "As andorinhas",
+   "video": "BAmhFdDC2wE"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nattan",
+   "titulo": "Cama e mesa",
+   "video": "UUGRvNVYst0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Edivan e Gisele",
+   "titulo": "Casebre de palha",
+   "video": "OSbglyV-sdE"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Erasmo Carlos",
+   "titulo": "Mulher",
+   "video": "8WQOY24doXc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Cachaceiro",
+   "video": "IZsRvO2DmDg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Sombra desconhecida",
+   "video": "rgrbvKfzAt4"
+  },
+  {
+   "genero": "POP",
+   "artista": "Fiduma e Jeca",
+   "titulo": "Paz interior",
+   "video": "jmSPqD6S7cc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Cezar & Paulinho",
+   "titulo": "Santa Maria do Brasil",
+   "video": "InKzpcUmtZE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Wesley Safadão",
+   "titulo": "Novinha não chora",
+   "video": "R0ARlG790-E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Mercedita",
+   "video": "JkHZxE-5NYI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Kid Abelha e os Abóboras Selvagens",
+   "titulo": "Como eu quero",
+   "video": "KVqzEkBvTv0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Murilo Huff",
+   "titulo": "Me caiu tão bem",
+   "video": "FBT1d-IspR0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "10 de setembro",
+   "video": "od3POoz7eEw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana e Luan Pereira",
+   "titulo": "Eu sou sentimento",
+   "video": "y5fDB6rEEbY"
+  },
+  {
+   "genero": "Católicas",
+   "artista": "Padre Zezinho",
+   "titulo": "Canção para meu Deus",
+   "video": "lno4eYx4GmQ"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Diogo Nogueira",
+   "titulo": "Eu e você sempre",
+   "video": "fsMHQrjfWec"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "Filho adotivo",
+   "video": "d9gTqLnI4uM"
+  },
+  {
+   "genero": "POP",
+   "artista": "Luísa Sonza",
+   "titulo": "Sagrado profano",
+   "video": "iw0NYZ2Kcss"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Minha herança",
+   "video": "2di2HUAiZGA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Canção do nosso adeus",
+   "video": "EKO4trkSrfo"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Amor impossível",
+   "video": "XP1zaAuGwog"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Daniel e José Camillo",
+   "titulo": "Meu reino encantado",
+   "video": "hCQV85OrtAw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Pedro Paulo e Alex",
+   "titulo": "Se eu beber uma lata",
+   "video": "RL181RUtf9s"
+  },
+  {
+   "genero": "POP",
+   "artista": "Void e Katlen",
+   "titulo": "Melhor momento",
+   "video": "QXzrHcir4oI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Pereira",
+   "titulo": "Falta de que?",
+   "video": "5DImxBU-9U4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Só lamento",
+   "video": "rrSZ9BTVy0o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Barco de papel",
+   "video": "b2kJSDpzBtQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "Mc ph",
+   "titulo": "Fivela da Lacoste",
+   "video": "ZnCrjDNDvIk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Fiorella",
+   "titulo": "Outro Estado",
+   "video": "Yx1XwTxoTWE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Edson & Hudson",
+   "titulo": "Meu anjo",
+   "video": "q2JeRXuErOk"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Ryan SP",
+   "titulo": "Filho da noite",
+   "video": "DpZXgeE7FRI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Hungria",
+   "titulo": "Última vez",
+   "video": "HoN-XWBMFaY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Foi intenso",
+   "video": "N8YyX1AwtTs"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Felipe",
+   "titulo": "Minha ex",
+   "video": "2l6UTif4aCE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Olhos de luar",
+   "video": "cV3dBPlAFkM"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes",
+   "titulo": "Coração de vaqueiro",
+   "video": "H9J5APdIgEo"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Página de ex",
+   "video": "G5GDYH0T-0U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Minha serenata",
+   "video": "i1yqJ9ahCYg"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Os Mateadores",
+   "titulo": "História dos passarinhos",
+   "video": "eRwpih98XGE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Manu Bahtidão",
+   "titulo": "Família",
+   "video": "fTbciQSIat0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lourenço e Lourival",
+   "titulo": "Velha porteira",
+   "video": "P8JtVEC_KPs"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Junior Marra",
+   "titulo": "Talentinho",
+   "video": "xKjIlWPcJro"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Deu moral",
+   "video": "Wi2-agpuT_Q"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Roberta Miranda",
+   "titulo": "Amanhã",
+   "video": "tgMFqrc5CgM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Devia ser proibido",
+   "video": "mIQiPjL5duA"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Fernanda Takai",
+   "titulo": "I Don't Want To Talk About It",
+   "video": "KBSMOZ-ztto"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "A mulher do palhaço",
+   "video": "Nv4BECU8_nQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gustavo Mioto",
+   "titulo": "Voltando pra mim",
+   "video": "Ny6tONdRVgQ"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes",
+   "titulo": "Só pra você lembrar",
+   "video": "c8gkUp20m2w"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Se for passar em Gioânia",
+   "video": "-kyJJ6RkIUQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Carreiro",
+   "titulo": "Mareja os zóio",
+   "video": "CVu8EGwBP-0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Minha Gioconda",
+   "video": "Dky96N6lOZ4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo & Guilherme",
+   "titulo": "Vazou na braquiara",
+   "video": "9kx7Itj0g7g"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Pais e filhos",
+   "video": "2etDGzibOGY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Theuzinho",
+   "titulo": "Três fases",
+   "video": "jCnVnNFmHHo"
+  },
+  {
+   "genero": "POP",
+   "artista": "Joelma",
+   "titulo": "Voando pro Pará",
+   "video": "NTXqlxbonPw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Sofrimento líquido",
+   "video": "n_dtRffY1fQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Di Paullo e Paulino",
+   "titulo": "A resposta está no ar",
+   "video": "PtZ9Vn_8rH4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Israel & Rodolffo",
+   "titulo": "Greve de Beijo",
+   "video": "TPC5hkLXG6Q"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Mara Lima",
+   "titulo": "Divino Companheiro",
+   "video": "dcch0p9yI80"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "60 dias apaixonado",
+   "video": "eobCOB3x3xc"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Reino",
+   "titulo": "Bom dia princesa",
+   "video": "SX_cKPH3sV0"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pedrinha Moraes",
+   "titulo": "Pi Po Po Po Ro Po",
+   "video": "J9RCcc3qbA8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Odair José",
+   "titulo": "Vou tirar você desse lugar",
+   "video": "qFeZyNWyUVk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Manu Bahtidão",
+   "titulo": "Torre Eiffel",
+   "video": "c0vAxG5JrgI"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Xande de Pilares",
+   "titulo": "Tá escrito",
+   "video": "vsDehnLjez0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Duduca e Dalvan",
+   "titulo": "Mulher maravilha",
+   "video": "_CVN9WtJzxk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Haverá sinais",
+   "video": "l_icBXgFwlI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Relação errada",
+   "video": "BKMWiZ-JaxA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Alan e Aladim",
+   "titulo": "A dois graus",
+   "video": "bQ7HUNSrtC8"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Volnei da Costa e Grupo C",
+   "titulo": "Grandioso és Tu",
+   "video": "aL_fxEbwceo"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez e Melody",
+   "titulo": "Virou love",
+   "video": "R3fRQb9tZAo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Duo Glacial",
+   "titulo": "Camisa branca",
+   "video": "LHXPXtW1ubA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "No colo da noite",
+   "video": "YJiEKjGpPRY"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Poze do Rodo",
+   "titulo": "Ordem do mano",
+   "video": "B5NxIYtYKro"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maiara & Maraisa",
+   "titulo": "Só pensando em você",
+   "video": "MMYcmmylChQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "Rádio Táxi",
+   "titulo": "Eva",
+   "video": "tF3EzgiJsiw"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Parangolé",
+   "titulo": "Perna bamba",
+   "video": "uBweMoC1qrg"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Dilsinho",
+   "titulo": "Passada de mão",
+   "video": "C64H8aCqfGw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Fortuna e Pitangueira",
+   "titulo": "Paineira velha",
+   "video": "EiASCjg3704"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Hariel",
+   "titulo": "Até o sol raiar",
+   "video": "sIi41FOp70g"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ludmilla",
+   "titulo": "Maliciosa",
+   "video": "y-5gFGpW_1c"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Fantasma da saudade",
+   "video": "EAW8buog-Us"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "É disso que o velho gosta",
+   "video": "sEEs-7lhhNA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matheus & Kauan",
+   "titulo": "Não Sirvo",
+   "video": "dEhk05a2Aak"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Cai na real",
+   "video": "hTn2sWH8Y8o"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Manu Bahtidão",
+   "titulo": "Ainda tem amor",
+   "video": "8e36dH1U-6k"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pabllo Vittar (com back vocal)",
+   "titulo": "Pede Pra Eu Ficar",
+   "video": "RP6aeailFI0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Alok",
+   "titulo": "Não Estamos Sós",
+   "video": "vfyvJsJkFcU"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Meno Dani",
+   "titulo": "Maria Mariah",
+   "video": "zCBTnIpaKiA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Eu volto amanhã",
+   "video": "D_rT7bVlsOs"
+  },
+  {
+   "genero": "POP",
+   "artista": "Enzo Rabelo",
+   "titulo": "Meu mundo acabou",
+   "video": "lNqd7sOVeuc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Valderi e Mizael",
+   "titulo": "Olho de vidro",
+   "video": "ualbeT9Mebw"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Luan Piseiro do Barão",
+   "titulo": "O menino de vó vai deixar vovó",
+   "video": "_LGkoD83JaQ"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Karametade",
+   "titulo": "Não sei se te aceito",
+   "video": "6VliEWb1tcg"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Raul Seixas",
+   "titulo": "Meu amigo Pedro",
+   "video": "qXWwL3ZUdUA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme & Benuto",
+   "titulo": "Vestido curto",
+   "video": "fxFwgyGhbRo"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ana Castela e Ludmilla",
+   "titulo": "Dia de fluxo",
+   "video": "-MXr3sZkMaY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Se é amor não sei",
+   "video": "LHMMVIi1x3c"
+  },
+  {
+   "genero": "POP",
+   "artista": "Wando",
+   "titulo": "Mordida na maçã",
+   "video": "ytrGU6I23ps"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Tô voltando",
+   "video": "5m8WqBRtUh4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Biá e Dino Franco",
+   "titulo": "Pedaço de poema",
+   "video": "rsoR4lKnur0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Manu Bahtidão e Simone Mendes",
+   "titulo": "Daqui pra sempre",
+   "video": "iqrBoItbb7U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana e Ana Castela",
+   "titulo": "Deja vu",
+   "video": "HtYOXEXS8F0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge Luiz e Fernando",
+   "titulo": "Riozinho",
+   "video": "V3OKmQF9ygA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Todo mundo me ama",
+   "video": "4FO6qcQwvak"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tião Carreiro e Pardinho",
+   "titulo": "Meu passado",
+   "video": "Ad2XRxWtgzE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo e Yasmin Santos",
+   "titulo": "Principalmente pessoas",
+   "video": "QIwpfZqZQuM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Rédeas do possante",
+   "video": "-oGsENwz93s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Manu Bahtidão",
+   "titulo": "Vinho branco",
+   "video": "UImfvuwVc6U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela e Gustavo Mioto",
+   "titulo": "Fronteira",
+   "video": "q5DLjIBY-H0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Retrato de mãe",
+   "video": "7580PRcY2IM"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pablo",
+   "titulo": "Um dia",
+   "video": "HDanvoJTbsM"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nelson Ned",
+   "titulo": "Tudo passará",
+   "video": "DXPk-TCqJlc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Estrela",
+   "video": "c08KFCG65Xk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Alan e Aladim",
+   "titulo": "Liguei pra dizer que te amo",
+   "video": "FyfZ1cq1TDA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo Henrique e Luan Pereira",
+   "titulo": "Tampa das camionete",
+   "video": "D7pf_kpgjao"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Juliano Cezar",
+   "titulo": "Eu vou morar aqui",
+   "video": "lta5qJNb4Y8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Chicletinho",
+   "video": "Bs0Npekx6Ao"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Filha",
+   "video": "8eVKbtsA860"
+  },
+  {
+   "genero": "POP",
+   "artista": "Wando",
+   "titulo": "Eu já tirei a tua roupa",
+   "video": "ZDr0dTqEenw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Aqui tem alguém",
+   "video": "gb6i5QlYR6I"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Manu Bahtidão",
+   "titulo": "Abismo",
+   "video": "l83pYUAz_o4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Viola está chorando",
+   "video": "XcT1GIhl8kE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Só não deixa saudade",
+   "video": "lc3-0kH8wRY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Sonhos perdidos",
+   "video": "hZlSmgHdUDk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Ia dar bom",
+   "video": "08A88vSkGGk"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Lucas Aboiador",
+   "titulo": "Aprendi ganhar perdendo",
+   "video": "JpH82uWClB8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Alerta de golpe",
+   "video": "EEFjae7jTag"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "No mesmo lugar",
+   "video": "7Nb8t2sA_-s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maiara & Maraisa",
+   "titulo": "Felizes para sempre",
+   "video": "MTaomxngODE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Alemão do Forró",
+   "titulo": "Fica amor",
+   "video": "Hwk1P1DDJ0M"
+  },
+  {
+   "genero": "POP",
+   "artista": "Mari Fernandez e MC Pedrinho",
+   "titulo": "Sarradinha",
+   "video": "4bkG0A5hiBQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maiara & Maraisa",
+   "titulo": "Surtos",
+   "video": "2rn2d0pgWGA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gustavo Mioto e Luan Pereira",
+   "titulo": "Moleton",
+   "video": "0Uxd1T5jV_A"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maiara & Maraisa",
+   "titulo": "Narcisista",
+   "video": "56IA1ta9m-0"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Paulinho da Viola",
+   "titulo": "Pecado Capital",
+   "video": "CvRDQfh0eR8"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Rogerinho",
+   "titulo": "Furduncinho do Rogerinho",
+   "video": "Pe3eexfncfQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tião Carreiro e Pardinho",
+   "titulo": "O mundo velho não tem jeito",
+   "video": "uQjNUH5fdL8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Eduardo Costa",
+   "titulo": "Me ajuda a te esquecer",
+   "video": "w75odokMgSY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Liu e Léo",
+   "titulo": "A sementinha",
+   "video": "1lTwtcRldFY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone Mendes",
+   "titulo": "Você mereceu",
+   "video": "_8wZiHTDTf4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Canudinho",
+   "video": "KOPJZl5efKg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Mala dos porta mala",
+   "video": "O-760SJeHDA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chico Rey e Paraná",
+   "titulo": "Amor rebelde",
+   "video": "Au4-STgQr0o"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Guilherme Arantes",
+   "titulo": "Lágrima de uma mulher",
+   "video": "0B1S5rSOG8Q"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Saudade véia",
+   "video": "lwqYVRAdSk0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jão",
+   "titulo": "Pilantra",
+   "video": "O0-EMrICoK8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Não vai ver nunca",
+   "video": "_7YzJ9hJioc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela e César Menotti & Fabiano",
+   "titulo": "Eu sem você não dá",
+   "video": "44vZkty-5CQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gian e Giovani",
+   "titulo": "Você virou saudade",
+   "video": "usujhBwNQFk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Flor e o beija flor",
+   "video": "kvvEq99zko8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Hungria Hip Hop",
+   "titulo": "Preta",
+   "video": "7b2EnryKGj4"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Guilherme Arantes",
+   "titulo": "Dança das mercadorias",
+   "video": "lh84N-TXDRE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Clayton & Romário",
+   "titulo": "Namorando ou não",
+   "video": "L_Gcv1X5yRY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Naiara Azevedo",
+   "titulo": "Namorar não vou",
+   "video": "-YGir-OJ7Sk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Monetário e Financeiro",
+   "titulo": "Papo de escola",
+   "video": "amzYVG8Jp0A"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Raça Negra",
+   "titulo": "Tititi Lelele",
+   "video": "ncBO9sM3BHI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nadson o Ferinha",
+   "titulo": "Sinal",
+   "video": "hh2D4oTNFOs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Não para",
+   "video": "bxHQeqLn9h0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Desandei",
+   "video": "WObxY1pLlR8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Mano a Mano",
+   "titulo": "Pedindo amor",
+   "video": "YsHBLgcDQgo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme e Santiago",
+   "titulo": "Meia noite e meia",
+   "video": "1gN24OhUJyU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Junior Marques",
+   "titulo": "Eu tô indo aí",
+   "video": "4D4G-uOOA0U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno e Barreto",
+   "titulo": "Perigosa e linda",
+   "video": "SXDVNQsMRQY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Uma vez por mês",
+   "video": "zZSMGEHPxKA"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Ferrugem",
+   "titulo": "Saudade",
+   "video": "kOBjbYoGDAM"
+  },
+  {
+   "genero": "POP",
+   "artista": "Marcos Sabino",
+   "titulo": "Reluz",
+   "video": "g8PyN5cy2P8"
+  },
+  {
+   "genero": "Internacional",
+   "artista": "Harpo",
+   "titulo": "San Franciscan Nights",
+   "video": "pPH1kMixdqA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Um mês e pouco",
+   "video": "N5lsVc5QlN4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Homem de pedra",
+   "video": "icSEbWiX56c"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nadson o Ferinha",
+   "titulo": "Oi balde",
+   "video": "FfPK2jO-4w0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Evoney Fernandes",
+   "titulo": "Marquinha de fita",
+   "video": "wzm9UyLxQmg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nadson o Ferinha",
+   "titulo": "Somos ex",
+   "video": "IImjFtsKqGI"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Deixa eu viver",
+   "video": "1njf1m3Teco"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Léo e Raphael",
+   "titulo": "Os menino da pecuária",
+   "video": "4nVKvGhPhQE"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Roberto Carlos",
+   "titulo": "Ar de moço bom",
+   "video": "_7sWNC8j47E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gustavo Mioto",
+   "titulo": "Sofrimento antecipado",
+   "video": "3F44x2sN9CQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Cleber e Cauan",
+   "titulo": "Quase",
+   "video": "ybj9p3nuGDA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo & Guilherme",
+   "titulo": "Elevador",
+   "video": "f6u82MbMrCI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Separação",
+   "video": "-fErbPEhCFI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nadson o Ferinha",
+   "titulo": "Duas",
+   "video": "7iiEAedfh50"
+  },
+  {
+   "genero": "POP",
+   "artista": "Anitta",
+   "titulo": "Nu",
+   "video": "PwDDzEFxAxs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Deus é muito bom",
+   "video": "aZPkNfkX1Xo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe e Falcão",
+   "titulo": "Hoje não é nosso dia",
+   "video": "ABDWNyHFS2s"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nadson o Ferinha e Thales Lessa",
+   "titulo": "Cadê seu namorado moça?",
+   "video": "JLbhiQL9yCY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge Luiz e Fernando",
+   "titulo": "Chuva na serra",
+   "video": "tDLrOP5WMFM"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Matheus Fernandes",
+   "titulo": "Agora é oi bb",
+   "video": "0CEsO8AIt3o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Brigas",
+   "video": "e9Iw5I-3oKE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Saudade",
+   "video": "NEicix36oOA"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jaldo Rodrigues",
+   "titulo": "Por você eu bebo o mar de canudinho",
+   "video": "2BcLaxTDoJU"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Love absurdo",
+   "video": "9eSZkVBUpAs"
+  },
+  {
+   "genero": "POP",
+   "artista": "Zezo",
+   "titulo": "Decida",
+   "video": "FdsfmyxFDTU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tião Carreiro e Pardinho",
+   "titulo": "A vaca já foi pro brejo",
+   "video": "_cOm362xm7Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Não era pra ser assim",
+   "video": "5_0Lbh5aeGE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Japãozin",
+   "titulo": "Pião de vida louca",
+   "video": "72x75sojkJ4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Eu sou desejo você é paixão",
+   "video": "-bjAP5aBWE4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Grandão Vaqueiro",
+   "titulo": "Americana na vaquejada",
+   "video": "Odfd_Cbnubs"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Rogerinho",
+   "titulo": "085",
+   "video": "QgezKUjnLRw"
+  },
+  {
+   "genero": "POP",
+   "artista": "José Augusto",
+   "titulo": "Sábado",
+   "video": "PXZF64PIHTs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Pátio do posto",
+   "video": "uaXPOFQXH08"
+  },
+  {
+   "genero": "POP",
+   "artista": "Joelma",
+   "titulo": "Dançando e beijando",
+   "video": "6GCxVXPCdXU"
+  },
+  {
+   "genero": "POP",
+   "artista": "Chicão dos Teclados",
+   "titulo": "Hoje somos ex",
+   "video": "QKm7OjSI-sk"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Wesley Safadão",
+   "titulo": "Covardia",
+   "video": "1OLrZdJa4v8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Evoney Fernandes",
+   "titulo": "Diga pra mim",
+   "video": "W9D0vJIHNvs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Cumbia do amor",
+   "video": "t-EG-IwM_kM"
+  },
+  {
+   "genero": "POP",
+   "artista": "Paralamas do Sucesso",
+   "titulo": "Óculos",
+   "video": "v0woRcfjbOg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Traumatizei",
+   "video": "8JtUA0awlw8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Zé Felipe",
+   "titulo": "Vacilão",
+   "video": "-a9W4TR1abE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe e Falcão",
+   "titulo": "Seguindo seus passos",
+   "video": "oYpt5mbfWt0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Alô inveja",
+   "video": "htgZDBMrbDA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "AgroPlay",
+   "titulo": "Nosso quadro",
+   "video": "sYFWiBiRvyY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Você não é mais assim",
+   "video": "hnwIGln-bB4"
+  },
+  {
+   "genero": "POP",
+   "artista": "Melim",
+   "titulo": "Quintal",
+   "video": "YNxM0yd6Hy8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Felipe",
+   "titulo": "Facilita aí",
+   "video": "qng9mzwJQzE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Boiteco",
+   "video": "zhXbeUeNp8g"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Carinha de bebê",
+   "video": "R16SieWmX_w"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Daniel",
+   "titulo": "Salvação",
+   "video": "58SNRl_g9_k"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gino e Geno",
+   "titulo": "Toalha branca",
+   "video": "fJiu-kBs6Rs"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Nattan",
+   "titulo": "Mal feito",
+   "video": "um08UIRvDa8"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Frejat",
+   "titulo": "Por você",
+   "video": "l0uSsrfLejw"
+  },
+  {
+   "genero": "POP",
+   "artista": "Anitta e MC Danny",
+   "titulo": "Ai papai",
+   "video": "eBlGJFZH16o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo & Guilherme",
+   "titulo": "Eu não sei beber só uma",
+   "video": "wS9JP7hnKMI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Oi balde",
+   "video": "g3WcSrY61g4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone Mendes",
+   "titulo": "Arruma a mala",
+   "video": "HDQG_FYdErY"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Ivete Sangalo",
+   "titulo": "Cria da Ivete",
+   "video": "A6aaFoplqwA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gian e Giovani",
+   "titulo": "Um beijo só não dá",
+   "video": "rcYVlWY660A"
+  },
+  {
+   "genero": "POP",
+   "artista": "Manoel Gomes",
+   "titulo": "Olha, se você não me ama",
+   "video": "6kiRnF8VrJM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Chá de hortelã",
+   "video": "FgIXRJLotZw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matheus & Kauan",
+   "titulo": "Não vitalício",
+   "video": "deyoWmXf7xM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Duduca e Dalvan",
+   "titulo": "Espinheira",
+   "video": "0TPoGwqCwD4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Clayton & Romário",
+   "titulo": "Água nos zói",
+   "video": "q4-vYCCFHLQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Sozinho na noite",
+   "video": "7pSpjuz0GNk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Naiara Azevedo",
+   "titulo": "Palhaça",
+   "video": "uyWRERSx23w"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Luiz Poderoso Chefão",
+   "titulo": "O cheiro da Karolina",
+   "video": "SwrF5fhQll8"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Cabelinho",
+   "titulo": "Sexy",
+   "video": "F7AC0NdhRGU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Daniel",
+   "titulo": "Romaria",
+   "video": "vogmbzmAv74"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Paulo & Nathan",
+   "titulo": "Pessoa errada",
+   "video": "wb_QDNr2sVA"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Alanzim Coreano",
+   "titulo": "Pega o Guanabara",
+   "video": "JhPz-qCJ2sU"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Pe. Fábio de Melo",
+   "titulo": "No meu interior tem Deus",
+   "video": "0cMyh81oJvY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maiara & Maraisa",
+   "titulo": "A culpa é nossa",
+   "video": "pSCaTNMI4vQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Pedro Paulo e Alex",
+   "titulo": "Pula no boiadeiro",
+   "video": "k6hJ3chVExc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Nóis é da roça bebê",
+   "video": "9hUSoAoV2HI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Cara da derrota",
+   "video": "aa1Os5UzpqU"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Falamansa",
+   "titulo": "Fique com a saudade",
+   "video": "39Wi25tnzvE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Léo Chaves",
+   "titulo": "Deixa eu mentir",
+   "video": "58td4BqTTXQ"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Tierry",
+   "titulo": "Lá ele",
+   "video": "Gm5YFsIUBiI"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Kadu Martins",
+   "titulo": "Novinha do OnlyFans",
+   "video": "gpgyOBP_eso"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Nem é bom lembrar",
+   "video": "AaQvXJmFu7E"
+  },
+  {
+   "genero": "POP",
+   "artista": "The Fevers",
+   "titulo": "Marcas do que se foi",
+   "video": "aCfmXLEOTpE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ana Castela",
+   "titulo": "Dona de mim",
+   "video": "TtUmfmMs9IQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Cabelinho",
+   "titulo": "Quem sou eu",
+   "video": "ZDPqQWiKfFg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Morango do Nordeste",
+   "video": "K4mKob_IMZM"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ludmilla",
+   "titulo": "Insônia",
+   "video": "japLk13k-NA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Paulo e Daniel",
+   "titulo": "Alguém",
+   "video": "scL-uf1QXyI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Israel & Rodolffo",
+   "titulo": "Perdoou nada",
+   "video": "wBFNr2SOaVA"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Erasmo Carlos",
+   "titulo": "Amar pra viver ou morrer de amor",
+   "video": "71BiCCCHfEU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "Devolva a passagem",
+   "video": "Tm0XAZ9jvrM"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Juliana Bonde do Forró",
+   "titulo": "Eu dei",
+   "video": "ZQmRZBrYYac"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Distante dos olhos",
+   "video": "osx1c_NkNDU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Victor Santos",
+   "titulo": "Desatando o nó",
+   "video": "L2SgpOQpcRw"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Felipe",
+   "titulo": "Roça em mim",
+   "video": "ZVnTwW1PApw"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes",
+   "titulo": "Você que me mudou",
+   "video": "m_0e38Ghr3M"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Pedro Paulo e Alex",
+   "titulo": "Boca de solteiro",
+   "video": "9zkC_irZzHs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Amor clandestino",
+   "video": "umBNfDgonUc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Deus",
+   "video": "XVyDcLdYH9E"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Vaqueiro",
+   "titulo": "Indícios",
+   "video": "dQcpsO8gfXo"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "André e Felipe",
+   "titulo": "A resposta",
+   "video": "9_WTMy291G8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Cheiro de terra",
+   "video": "UQpResTPNUQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Do mundo nada se leva",
+   "video": "q70tNKh1V2Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo",
+   "titulo": "Cadarço",
+   "video": "qTbKULiyLgU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Pedro Paulo e Alex",
+   "titulo": "Aí eu bebi",
+   "video": "T2hMsSWpr4s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Sentimento sertanejo",
+   "video": "OXSP-yFHQg4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pablo",
+   "titulo": "Tomara",
+   "video": "0z3t4YrSl0A"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Ex dos meus sonhos",
+   "video": "yqZ1hH08nRM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Hugo & Guilherme",
+   "titulo": "Felicidade dela",
+   "video": "yunB655Do-k"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Velho candeeiro",
+   "video": "zya0qZOlcz0"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Cabelinho",
+   "titulo": "Né segredo",
+   "video": "vZCO03R2tB4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Felipe",
+   "titulo": "Bandido",
+   "video": "ymVqNm0_txY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Bebida não cura paixão",
+   "video": "8fhZvsArbEE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Biu do Piseiro",
+   "titulo": "Bora Bill",
+   "video": "TxcDiW7kL1c"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Pedro Paulo e Alex",
+   "titulo": "Solteiro profissional",
+   "video": "j8wAR7Hi8J8"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Carreiro",
+   "titulo": "Bandeira branca",
+   "video": "fXISKFFtp0k"
+  },
+  {
+   "genero": "POP",
+   "artista": "Xamã",
+   "titulo": "Gemeos",
+   "video": "rgjL8EtYZjQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme e Santiago",
+   "titulo": "Do outro lado da cidade",
+   "video": "twY5wpSLjnM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Vitor e Luan",
+   "titulo": "Lucidez",
+   "video": "bF_gv2CtagU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Carreiro",
+   "titulo": "O bagulho é louco mano",
+   "video": "BiBtiiecixY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "Telefone mais",
+   "video": "TFYyEi83Vys"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Milene Pavorô",
+   "titulo": "Aí eu dou valor",
+   "video": "xvI5U09wRWo"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Márcia Fellipe",
+   "titulo": "Segue invicto",
+   "video": "VmE1ERkog3k"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Sandra de Sá",
+   "titulo": "Solidão",
+   "video": "jKKRH9ONvmY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "5 Regras",
+   "video": "Zp8tH0zmW10"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Léo Canhoto e Robertinho",
+   "titulo": "Meu velho pai",
+   "video": "7QRbNTJhXYA"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Nivaldo Marques e Nattan",
+   "titulo": "Tem cabaré essa noite",
+   "video": "y5MFILAqmpU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Léo Canhoto e Robertinho",
+   "titulo": "Triste calado",
+   "video": "MYum2XCbLgs"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Unha Pintada",
+   "titulo": "Novas publicações",
+   "video": "Bj93-VNlEVw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Não pega ninguém ainda",
+   "video": "lFNMlcfN2Y8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Sorte tem quem acredita nela",
+   "video": "zihEPXPBT7o"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Vaqueiro",
+   "titulo": "Quando eu te pegar",
+   "video": "HYEeMyaObqI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo",
+   "titulo": "Sinal da oração",
+   "video": "u-ztnJT9Lrw"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Vaqueiro",
+   "titulo": "Coisas do interior",
+   "video": "xH3C1GYcS6E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "Cavalo preto",
+   "video": "CseN_AXBStw"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jovem Dionísio",
+   "titulo": "Acorda Pedrinho",
+   "video": "6qjte_gSoSw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "Comitiva Esperança",
+   "video": "B4sd2LWYUH4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Vaqueiro",
+   "titulo": "Volta pro seu nego",
+   "video": "k7CmQPP4JTU"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Forró Doce Malícia",
+   "titulo": "O amor que havia em mim",
+   "video": "KouLRpQ3Z1k"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Musical Sentinela",
+   "titulo": "Se você ama perdoa",
+   "video": "J3t1pu2Q_X0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Foi pensando em você",
+   "video": "Y7zmFEDFxbQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone & Simaria",
+   "titulo": "Homem é tudo igual",
+   "video": "b8lrayDlXsY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Eu me traí",
+   "video": "GK1bHKdyYgM"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes",
+   "titulo": "Eu tenho a senha",
+   "video": "d06O-vhPwtI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Almir Sater",
+   "titulo": "Boiada",
+   "video": "ftVwD9UbCAo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Super ex",
+   "video": "MA0o1EFiP7c"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Se não tivesse ido",
+   "video": "9H4OR6S5sw8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ira e Pitty",
+   "titulo": "Eu quero sempre mais",
+   "video": "M_Fx56ANEKg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Craveiro e Cravinho",
+   "titulo": "Franguinho na panela",
+   "video": "8hSSoIk5RSU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jefferson Moraes",
+   "titulo": "Estações",
+   "video": "COCmQ3I4j4k"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tonico & Tinoco",
+   "titulo": "Baile na roça",
+   "video": "ijdpksIYABA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gian e Giovani",
+   "titulo": "Você em minha vida",
+   "video": "UJyPDQEydlg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Vamo tomar uma",
+   "video": "7K28-Hua4WA"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Xand Avião",
+   "titulo": "Passa longe do copo",
+   "video": "IXxCMZ9ov0c"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Michel Teló",
+   "titulo": "Chalana",
+   "video": "mh9QKNshupg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Xamã",
+   "titulo": "Aquário",
+   "video": "ki-WEVFgCt4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes",
+   "titulo": "Meu cafofo",
+   "video": "2bdNgLmQbwk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Goiano e Paranaense",
+   "titulo": "Palavras do criador",
+   "video": "MdpyvlZKhHs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Naiara Azevedo",
+   "titulo": "50 por cento",
+   "video": "GsxyjriRrzE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Vinte anos",
+   "video": "1ghFZoNc5Fg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Daniel",
+   "titulo": "Arribada",
+   "video": "uW6n_4jhk-0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rio Negro & Solimões",
+   "titulo": "Laço da paixão",
+   "video": "dNsrX4eGyCA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Seu doutor",
+   "video": "pU-liQL6qV0"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mari Fernandez",
+   "titulo": "Quem vale menos",
+   "video": "gQT7Ie-xIbs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Waze falou",
+   "video": "nt79DsStdiM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Mariposa",
+   "video": "0PoI0wT12bQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Belmonte e Amaraí",
+   "titulo": "Entre lágrimas",
+   "video": "I-BM4Xh1fKQ"
+  },
+  {
+   "genero": "POP",
+   "artista": "Gloria Groove",
+   "titulo": "Onda Poderosa",
+   "video": "H18Mvt7DEG0"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Martinho da Vila",
+   "titulo": "O pequeno burguês",
+   "video": "ya7Akfcijks"
+  },
+  {
+   "genero": "POP",
+   "artista": "Zé Felipe",
+   "titulo": "Malvada",
+   "video": "PPG1NABPBGA"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jão",
+   "titulo": "Amor pirata",
+   "video": "ZU2aTfMvgpg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Um44k",
+   "titulo": "4 da manhã",
+   "video": "cKP5d2h4vvU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "40 e 20",
+   "video": "qYSixnmw_DA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Vontade",
+   "video": "Ccabzu-mTj4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone & Simaria",
+   "titulo": "Vontade de morder",
+   "video": "fZDoDejJT7w"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Zé Ramalho",
+   "titulo": "Canteiros",
+   "video": "TDtsriKqKkA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Lábia",
+   "video": "xwzh0JimBVI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Universo conspirou",
+   "video": "91seQ9p1Mhc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Eu não vou namorar",
+   "video": "glsIftJMEvA"
+  },
+  {
+   "genero": "POP",
+   "artista": "Cesar MC",
+   "titulo": "Canção infantil",
+   "video": "omJ6yKH_c5M"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rio Negro & Solimões",
+   "titulo": "Temporal de lágrimas",
+   "video": "_TCcY53teY0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Pombinha mensageira",
+   "video": "5SD_U2hDArI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Xamã",
+   "titulo": "Malvadão 3",
+   "video": "BjbaXAVMPYI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Di Paullo & Paulino",
+   "titulo": "Estrelinha",
+   "video": "0SFrYbv4U4o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rio Negro & Solimões",
+   "titulo": "Procure por mim",
+   "video": "XmgtYaG5s98"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Eduardo Costa & Ralf",
+   "titulo": "Você maltrata",
+   "video": "-_xWDyJ0Hm8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nenho Falando de Amor",
+   "titulo": "Beijo bom",
+   "video": "z9nUv3iCEFw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Roberto Carlos e Liah Soares",
+   "titulo": "A cor do amor",
+   "video": "e8YfVB3CgE8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Cristiano Neves",
+   "titulo": "Fala a verdade",
+   "video": "-av4jHX74Yw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Israel & Rodolffo",
+   "titulo": "Moral da história",
+   "video": "nCaXzRSFjPY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ronaldo Adriano",
+   "titulo": "No colo da noite",
+   "video": "dXljT47eHHQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Mineiro & Marciano",
+   "titulo": "O beijo do adeus",
+   "video": "BFTnY9CCpzk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marcos e Belutti",
+   "titulo": "Estado frágil",
+   "video": "zWJScuXfglo"
+  },
+  {
+   "genero": "POP",
+   "artista": "IZA",
+   "titulo": "Sem filtro",
+   "video": "wIWbiggC6hQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Esqueça-me se for capaz",
+   "video": "HKUJ7hBa0mY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Yasmin Santos",
+   "titulo": "Abstinência",
+   "video": "SqKeiCIu2lo"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "José Mendes",
+   "titulo": "As coisas do meu rincão",
+   "video": "EcfapfGukqA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça",
+   "titulo": "Dá um sorriso aí pra mim",
+   "video": "mV7Q6QEIDDU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leyde e Laura",
+   "titulo": "Jovem outra vez",
+   "video": "Yhq9DHqDBb4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça & Maiara & Maraisa",
+   "titulo": "Fã clube",
+   "video": "aFiV8IgHqXw"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Rogerinho",
+   "titulo": "Mete a louca",
+   "video": "YQ5bfIx_K0U"
+  },
+  {
+   "genero": "POP",
+   "artista": "Felipe Amorim",
+   "titulo": "Sem sentimento",
+   "video": "8Ie6dar8c_w"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Acordo",
+   "video": "hYdxJMajc_Y"
+  },
+  {
+   "genero": "POP",
+   "artista": "Nenho Falando de Amor",
+   "titulo": "Agora somos ex",
+   "video": "GUVjzocpHrY"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Ávine Vinny e Matheus Fernandes",
+   "titulo": "Coração cachorro",
+   "video": "GZ4aPA03Gj0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Yasmin Santos",
+   "titulo": "Eu já",
+   "video": "piUtiNHHjpE"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Japãozin",
+   "titulo": "Carinha de neném",
+   "video": "poYi26TW2Sk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "Tô ficando velho",
+   "video": "QaviJJGBPdk"
+  },
+  {
+   "genero": "POP",
+   "artista": "Xamã",
+   "titulo": "Virgem",
+   "video": "CVAJaNdjMQw"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ivete Sangalo e Padre Fábio de Melo",
+   "titulo": "Retrovisor",
+   "video": "Ov4_KRNLSGg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Não me arranha",
+   "video": "e6AAM9uzvFk"
+  },
+  {
+   "genero": "POP",
+   "artista": "Zabelê e Carlinhos Brown",
+   "titulo": "Preta Pretinha",
+   "video": "ogBI1KKuBxQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Serasa",
+   "video": "yNtTJ_8lCTs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Lauana Prado",
+   "titulo": "Zap",
+   "video": "fIsrL-dAuko"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Mensagem do além",
+   "video": "oYDJy3ntus4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Beijou meia cidade",
+   "video": "fgsRA1fxF20"
+  },
+  {
+   "genero": "POP",
+   "artista": "Juliette",
+   "titulo": "Diferença mara",
+   "video": "MGqJw671VGs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Lembrança",
+   "video": "7RG-Xaeru1E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego & Victor Hugo e Israel & Rodolffo",
+   "titulo": "Erro corporal",
+   "video": "TitKtOAcB9E"
+  },
+  {
+   "genero": "POP",
+   "artista": "Xamã",
+   "titulo": "Deixe me ir",
+   "video": "zytX9VfAVF0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Belmonte e Amaraí",
+   "titulo": "Morrendo de amor",
+   "video": "QAwr0U4fd94"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Zé Vaqueiro e Brisa Star",
+   "titulo": "Cena de amor",
+   "video": "noX8R4tNGN8"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Nattan",
+   "titulo": "Como eu quero",
+   "video": "PyYHilxfbfo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Obras de Poeta",
+   "video": "F3Mxtl6F80M"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Cristian Luz & Edson & Hudson",
+   "titulo": "Servente de pedreiro",
+   "video": "q_TS2eTlwXU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Ela e ela",
+   "video": "040sSXPCQIk"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes",
+   "titulo": "Meu bem",
+   "video": "Ys5FCk30xJM"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Vitor Fernandes",
+   "titulo": "Chega e senta",
+   "video": "SmvTMmGd8FI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Priscila Senna e Zé Vaqueiro",
+   "titulo": "Alvejante",
+   "video": "hdwHlkWGU40"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes",
+   "titulo": "A noite",
+   "video": "hoejl9cONnY"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "João Gomes e Vítor Fernandes",
+   "titulo": "Se for amor",
+   "video": "vDiyAXK4KN0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jonas Esticado",
+   "titulo": "Notificação tentadora",
+   "video": "2LGC7Hij59c"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "O ipê e o prisioneiro",
+   "video": "qevriUnROlw"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Menos é Mais & Marília Mendonça",
+   "titulo": "Amor Falsificado",
+   "video": "0Nm2xt25OF8"
+  },
+  {
+   "genero": "POP",
+   "artista": "Matuê",
+   "titulo": "Quer voar",
+   "video": "w99Jqk6Ggj8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tayrone Cigano",
+   "titulo": "Tá aqui quem não superou",
+   "video": "US5YLgCES2Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Irmãos de sangue",
+   "video": "RvGDikQrf4U"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Piscina",
+   "video": "YYI7Hlbpevk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Naiara Azevedo",
+   "titulo": "Dá uma segurada",
+   "video": "2b9fM32ymus"
+  },
+  {
+   "genero": "POP",
+   "artista": "Luísa Sonza",
+   "titulo": "2000 s2",
+   "video": "TYeQMngQSqM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ronaldo Viola e Praiano",
+   "titulo": "Desatino",
+   "video": "e4TszP77yS8"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Raí Saia Rodada",
+   "titulo": "Minha condição",
+   "video": "8m4Wis2dZus"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Marisa Monte",
+   "titulo": "Portas",
+   "video": "74VPXco-Je0"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Baitaca",
+   "titulo": "Do fundo da grota",
+   "video": "qQiyPNVNEzk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Pedro Bento e Zé da Estrada",
+   "titulo": "Seresteiro da lua",
+   "video": "vilK277Pbhs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tião Carreiro e Pardinho",
+   "titulo": "Estrela de ouro",
+   "video": "aPqnyHImtjg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Meus braços te esperam",
+   "video": "a5Hk57zB-1Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Coração quebrado",
+   "video": "Kyzq9sYwEak"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Leandro & Leonardo",
+   "titulo": "O Lutador",
+   "video": "GxYPt2iFHVE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tião Carreiro e Pardinho",
+   "titulo": "Viola Cabocla",
+   "video": "1z-sxKLIuxM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gilberto e Gilmar",
+   "titulo": "Música da saudade",
+   "video": "01Ntu4ttPB0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gilberto e Gilmar",
+   "titulo": "Só mais uma vez",
+   "video": "TYYgXvQPbI0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Duduca e Dalvan",
+   "titulo": "Dama de vermelho",
+   "video": "zRPdPoUvYM4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Balada do buteco",
+   "video": "6dlYMLYHVUg"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Conde do Forró",
+   "titulo": "Nosso Hino",
+   "video": "slmRWPFtvvg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tião Carreiro e Pardinho",
+   "titulo": "Pagode em Brasília",
+   "video": "3_qSa4QAAmo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Dino Franco e Mouraí",
+   "titulo": "Cheiro de relva",
+   "video": "uB5zr1snNrI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Espetinho",
+   "video": "ZeClhvLA5rw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Telefone mudo",
+   "video": "9g6hH31vFic"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Vida noturna",
+   "video": "4iipE2Rt8O0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Léo Nascimento",
+   "titulo": "Uma noite com seu ex",
+   "video": "6ZNtxe9lG30"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Conde do Forró",
+   "titulo": "Romance desapegado",
+   "video": "M4YF0yPWBG0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Os Parada Dura",
+   "titulo": "Barquinha de ouro",
+   "video": "yeAK_SeZdX4"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Tierry",
+   "titulo": "Rita",
+   "video": "2V78xYFmMVY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Luz da minha vida",
+   "video": "RsTSMYb1rqo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rio Negro & Solimões",
+   "titulo": "Tô indo embora",
+   "video": "BiViaBwPfjI"
+  },
+  {
+   "genero": "POP",
+   "artista": "Vanusa",
+   "titulo": "Manhãs de setembro",
+   "video": "v8SwTVqxDC0"
+  },
+  {
+   "genero": "POP",
+   "artista": "Amado Batista",
+   "titulo": "Golpe Fatal",
+   "video": "FddqsnmL1yI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Di Paullo e Paulino",
+   "titulo": "Amor de primavera",
+   "video": "KBePzWZCuGs"
+  },
+  {
+   "genero": "POP",
+   "artista": "Vitor Kley",
+   "titulo": "Ainda bem que chegou",
+   "video": "TPMTXDzl0Yw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Israel & Rodolffo",
+   "titulo": "Simples eu sou",
+   "video": "mARRX-ush8c"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Maycon e Vinicius",
+   "titulo": "Tudo o que eu queria",
+   "video": "DNsxA-955bI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "Coração de papel",
+   "video": "XzeOTD1sbyg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Abel e Caim",
+   "titulo": "Rolinha da pinta preta",
+   "video": "g067cAF3EaU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marília Mendonça & Maiara & Maraisa",
+   "titulo": "Quero você do jeito que quiser",
+   "video": "JyIgALiHRs0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "O menino da porteira",
+   "video": "iyqPhElObUE"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Rogerinho",
+   "titulo": "Só você",
+   "video": "9OqozhZMqaw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "O menino da gaita",
+   "video": "OQC3AbRpLaI"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Os Barões da Pisadinha",
+   "titulo": "Recairei",
+   "video": "boD4OtXmKX0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Cheirosa",
+   "video": "j2mRYs28DZg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jads e Jadson",
+   "titulo": "Miséra",
+   "video": "aW2dlE5CwW0"
+  },
+  {
+   "genero": "POP",
+   "artista": "MC Mirella",
+   "titulo": "Bem plena",
+   "video": "GA541uNMoYY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Lágrimas",
+   "video": "imgNywkEEio"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Guilherme & Benuto",
+   "titulo": "Cheiro de saudade",
+   "video": "oBn3tLxACRQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Paulo e Daniel",
+   "titulo": "Te cuida coração",
+   "video": "sksR8Fe2BEw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Paulo e Daniel",
+   "titulo": "Tá faltando amor",
+   "video": "vMikdbUkwHI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tião Carreiro e Pardinho",
+   "titulo": "Velho amor",
+   "video": "DEx9rY5LNbI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rio Negro & Solimões",
+   "titulo": "Quero sua volta",
+   "video": "5piRRpF0HHc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Blusa vermelha",
+   "video": "omM4insGNeU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura & Zé Neto e Cristiano",
+   "titulo": "Vivendo aqui no mato",
+   "video": "rpn4AsZHlv8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Trio Parada Dura",
+   "titulo": "Castelo de amor",
+   "video": "_5vsr2ziwcc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Vanderley e Tony Marques",
+   "titulo": "De volta ao reino encantado",
+   "video": "wuONAB6DQks"
+  },
+  {
+   "genero": "Samba e Pagode",
+   "artista": "Ferrugem",
+   "titulo": "Tristinha",
+   "video": "449VuNm_M48"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jonas Esticado",
+   "titulo": "Investe em mim",
+   "video": "TCH5DVECbvE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Teodoro e Sampaio",
+   "titulo": "Passe Livre",
+   "video": "kA8hGlOtuBU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Matogrosso & Mathias",
+   "titulo": "Mistério",
+   "video": "YYuxO0swiHI"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Mastruz com Leite",
+   "titulo": "Algo diferente",
+   "video": "6tSwEQZh124"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tonico & Tinoco",
+   "titulo": "Cabocla Tereza",
+   "video": "KR9TMaDvnSE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Léo Canhoto e Robertinho",
+   "titulo": "O último julgamento",
+   "video": "rm7D4Cqism0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "O dono do mundo",
+   "video": "1PeHnvd6vK4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gilberto e Gilmar",
+   "titulo": "Capa de revista",
+   "video": "QF3V9Mo6OUo"
+  },
+  {
+   "genero": "POP",
+   "artista": "Matuê & WIU",
+   "titulo": "Mantém",
+   "video": "nRP0ehn2fao"
+  },
+  {
+   "genero": "POP",
+   "artista": "Matuê",
+   "titulo": "Kenny G",
+   "video": "WR5W-izrCRM"
+  },
+  {
+   "genero": "POP",
+   "artista": "Melim",
+   "titulo": "Velha infância",
+   "video": "20AThVxsB3U"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jair Rodrigues",
+   "titulo": "Disparada",
+   "video": "MW2j481zpDo"
+  },
+  {
+   "genero": "POP",
+   "artista": "Marcelo Jeneci",
+   "titulo": "A Semana Inteira",
+   "video": "ViPPO4UZW_g"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Paulo e Daniel",
+   "titulo": "Paloma",
+   "video": "imsodixybWc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Edson & Hudson",
+   "titulo": "Me beije mais",
+   "video": "cWak_S5jdtc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Paulo e Daniel",
+   "titulo": "Fazenda São Francisco",
+   "video": "xPtVwuj_vgw"
+  },
+  {
+   "genero": "POP",
+   "artista": "Pedro Soberano",
+   "titulo": "Passarinho cantador",
+   "video": "2JzhFgcB98c"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Ivete Sangalo e Marília Mendonça",
+   "titulo": "O nosso amor venceu",
+   "video": "sb_S8-8ST7E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Pago dobrado",
+   "video": "JVbIUEWhCJg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chico Rey e Paraná",
+   "titulo": "Quem será seu outro amor",
+   "video": "8Rq1ANDYRgY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Carreiro e Capataz",
+   "titulo": "Eu a viola e ela",
+   "video": "ihv_vKMIhIY"
+  },
+  {
+   "genero": "POP",
+   "artista": "Anitta e MC Cabelinho",
+   "titulo": "Até o céu",
+   "video": "5edpqfxfB3U"
+  },
+  {
+   "genero": "Rock",
+   "artista": "Lobão",
+   "titulo": "Chorando no campo",
+   "video": "1_jkzPLM4-Y"
+  },
+  {
+   "genero": "POP",
+   "artista": "Roberta Campos e Nando Reis",
+   "titulo": "De janeiro a janeiro",
+   "video": "wYfAz7xkuDg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Vitor e Luan",
+   "titulo": "Sem explicação",
+   "video": "YDM0UcKK6KM"
+  },
+  {
+   "genero": "POP",
+   "artista": "IZA e Marcelo Falcão",
+   "titulo": "Pesadão",
+   "video": "K58vYpDu0kc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Bebi minha bicicleta",
+   "video": "mTOmCMcYJqg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Marcus Rocha e Vinícius",
+   "titulo": "Refúgio",
+   "video": "z7sj_AgnLOI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Teodoro e Sampaio",
+   "titulo": "O trem tá feio",
+   "video": "wBOfKKf6nWg"
+  },
+  {
+   "genero": "POP",
+   "artista": "Jair Rodrigues",
+   "titulo": "Majestade o sabiá",
+   "video": "DwfNAIBdagA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gusttavo Lima",
+   "titulo": "Perrengue",
+   "video": "6gYTBxldB5E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chrystian & Ralf",
+   "titulo": "Yolanda",
+   "video": "n0g7kanYnPs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Coisa de amigo",
+   "video": "l17PWhz38oI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Ferida curada",
+   "video": "LUihCu_vJfU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Diego e Arnaldo",
+   "titulo": "Relógio parado",
+   "video": "43KwZiZuY4k"
+  },
+  {
+   "genero": "POP",
+   "artista": "Anitta & Marília Mendonça",
+   "titulo": "Some que ele vem atrás",
+   "video": "NOD4GFKOGJ8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Cezar & Paulinho",
+   "titulo": "Meu endereço",
+   "video": "thZ0PSikFEk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chico Rey e Paraná",
+   "titulo": "Leão domado",
+   "video": "N5lAp46_ED4"
+  },
+  {
+   "genero": "POP",
+   "artista": "Vitão & Anitta",
+   "titulo": "Complicado",
+   "video": "-rW8yB5-zxY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Meu primeiro amor",
+   "video": "STOy6Pmh-ak"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Anjo loiro",
+   "video": "JfIAKi27Yzk"
+  },
+  {
+   "genero": "POP",
+   "artista": "Ludmilla & Jão",
+   "titulo": "A boba fui eu",
+   "video": "AuGw0kiSHzI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rio Negro & Solimões",
+   "titulo": "Seria perfeito",
+   "video": "yOQTVnzVZ_w"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Henrique e Gabriel",
+   "titulo": "Mala amarela",
+   "video": "Vh_ZdjmXVf4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana",
+   "titulo": "Quando a bad bater",
+   "video": "9qEju6LZbqc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rick & Renner",
+   "titulo": "Filha",
+   "video": "2jSKzkUZn_s"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Cascatinha e Inhana",
+   "titulo": "Índia",
+   "video": "yWX7BP5UUek"
+  },
+  {
+   "genero": "Gospel",
+   "artista": "Padre Fábio de Melo",
+   "titulo": "Noite Traiçoeira",
+   "video": "fr5BykzKZ0s"
+  },
+  {
+   "genero": "POP",
+   "artista": "Marcelo Jeneci",
+   "titulo": "Pra sonhar",
+   "video": "Nq6g5sftmAU"
+  },
+  {
+   "genero": "POP",
+   "artista": "Anitta e Caetano Veloso",
+   "titulo": "Você mentiu",
+   "video": "AhKXLezMSPg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Belmonte e Amaraí",
+   "titulo": "Esquina do adeus",
+   "video": "UnsJuec7ktg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Luan Santana e Paula Fernandes",
+   "titulo": "Juntos e Shallow Now",
+   "video": "B6uQgFwjDTw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Milionário & José Rico",
+   "titulo": "Vá pro inferno com seu amor",
+   "video": "Z48ocjis13Y"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "Serafim e Seus Filhos",
+   "video": "sAv_EPGfvdg"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Paulo e Daniel",
+   "titulo": "Poeira da Estrada",
+   "video": "5QBDsuf8q7g"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Teodoro e Sampaio",
+   "titulo": "Vestido de Seda",
+   "video": "BqEmirm0AtQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Teodoro e Sampaio",
+   "titulo": "Paixão Proibida",
+   "video": "mwR463YGnZM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Joaquim e Manuel",
+   "titulo": "Som de Cristal",
+   "video": "LxP378X-OT0"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Rick & Renner",
+   "titulo": "Escolta de Vagalumes",
+   "video": "5otvQURoD_4"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Victor & Leo",
+   "titulo": "Momentos",
+   "video": "Aejp_AGJZQc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Israel & Rodolffo",
+   "titulo": "Não Existe Amor Sem Briga",
+   "video": "ZGXOtdStMU8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone e Chitãozinho e Xororó",
+   "titulo": "Você me Trocou",
+   "video": "DPWrn9W685k"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Sérgio Reis",
+   "titulo": "Tocando em frente",
+   "video": "7pzz7CJnJrQ"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chitãozinho & Xororó",
+   "titulo": "Saudade da minha terra",
+   "video": "6gXWADnXjhc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Michel Teló",
+   "titulo": "Chocolate Quente",
+   "video": "B4H_cBmjfa8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno e Barretto",
+   "titulo": "To Pouco me Lixando",
+   "video": "5nCdlXEHcRs"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "César Menotti & Fabiano",
+   "titulo": "Cachorro de Rua",
+   "video": "_0HiUAZxSGc"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Tião Carreiro e Pardinho",
+   "titulo": "Amargurado",
+   "video": "J4h26TEc2oA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "João Bosco & Vinícius",
+   "titulo": "Ponto Fraco",
+   "video": "Ing5G7XvvmI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Humberto e Ronaldo",
+   "titulo": "Solteiro Sim",
+   "video": "30G9PhRQEVY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Isso Cê Num Conta",
+   "video": "T059NFB71ew"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Belmonte e Amaraí",
+   "titulo": "Mercedita",
+   "video": "APre1LmTTHU"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pablo",
+   "titulo": "Desculpe Aí",
+   "video": "hB4j8DL6wGY"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zé Neto & Cristiano",
+   "titulo": "Te Amo",
+   "video": "6tBq2xgW9ZA"
+  },
+  {
+   "genero": "Forró e Axé",
+   "artista": "Pablo",
+   "titulo": "Nível de Carência",
+   "video": "xFMPEf5llLo"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Gian e Giovani",
+   "titulo": "Roupa de Lua de Mel",
+   "video": "o0BviMRZHkE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "Nada Nada",
+   "video": "gisTBfQMrBg"
+  },
+  {
+   "genero": "POP",
+   "artista": "J. Neto",
+   "titulo": "Uma Chance em Mil",
+   "video": "GopwR96EDzE"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Zezé Di Camargo & Luciano",
+   "titulo": "Se For Pra Judiar",
+   "video": "bsSHLL7kS8M"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Teodoro e Sampaio",
+   "titulo": "Quando a Saudade Aperta",
+   "video": "-zoiQrFmiY8"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jads e Jadson",
+   "titulo": "Toca um João Mineiro e Marciano",
+   "video": "xxW-alR_70E"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Henrique & Juliano",
+   "titulo": "A Flor e o Beija Flor",
+   "video": "mz4kMNXPveI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Victor & Leo",
+   "titulo": "Tempo de Amor",
+   "video": "rtQroVdPs6o"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno & Marrone",
+   "titulo": "Chorar",
+   "video": "wAIT-xJGCqw"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Bruno e Barreto",
+   "titulo": "Eu Quero é Rolo",
+   "video": "O4qkVu0zK1I"
+  },
+  {
+   "genero": "MPB",
+   "artista": "Alceu Valença",
+   "titulo": "Romance da Bela Inês",
+   "video": "qTVnKaM5WJA"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Simone & Simaria",
+   "titulo": "Meu Violão e o Nosso Cachorro",
+   "video": "Zfy_-UVO6fk"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Chico Rey e Paraná",
+   "titulo": "Em algum lugar do passado",
+   "video": "KdRsESdeUeU"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Fred & Gustavo e Wesley Safadão",
+   "titulo": "Tó Sou Seu",
+   "video": "5ur7ANHmLQM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jorge & Mateus",
+   "titulo": "Coisas de Quem Ama",
+   "video": "oFzahZl0tbM"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Felipe e Ferrari",
+   "titulo": "A Menina de Fone",
+   "video": "MVDM4yNyxbI"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "George Henrique e Rodrigo",
+   "titulo": "Vem Cá Moça",
+   "video": "qH1EoRgugVM"
+  },
+  {
+   "genero": "POP",
+   "artista": "Léo Nascimento",
+   "titulo": "Cada Minuto",
+   "video": "oNCPAeQwOGw"
+  },
+  {
+   "genero": "POP",
+   "artista": "Tiê",
+   "titulo": "A Noite",
+   "video": "AAQNo0j3A6Q"
+  },
+  {
+   "genero": "Sertanejo",
+   "artista": "Jads e Jadson",
+   "titulo": "Amo Você",
+   "video": "3sE5gg0nOIk"
   }
  ]
 };
