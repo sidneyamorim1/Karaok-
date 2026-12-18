@@ -6,7 +6,7 @@ Quando terminar tudo, pode apagar este arquivo (com a autorização do usuário)
 
 ## O que mudou (branch `main`)
 
-O usuário pediu 151 músicas novas. Elas já estão em `_estado/repertorio_completo.csv` (números 1150 a 1300)
+O usuário pediu 167 músicas novas. Elas já estão em `_estado/repertorio_completo.csv` (números 1150 a 1316)
 e em `_estado/youtube.csv` com a situação `pendente`:
 
 | Commit | Músicas |
@@ -16,7 +16,8 @@ e em `_estado/youtube.csv` com a situação `pendente`:
 | `7a60bd2` | 8: Arriba Saia (banda de forró) |
 | `9c3dc38` + seguinte | 38 sertanejo: Bruno & Marrone, João Bosco & Vinícius, Rio Negro & Solimões, Chitãozinho & Xororó (as últimas 23 tiradas das "mais tocadas" do letras.com.br) |
 | `438bdb2` | 9: Mamonas Assassinas (veja a Tarefa 2) |
-| (seguinte) | 10: Cezar & Paulinho (Morto de Saudade Sua, Noite Maravilhosa…), em Sertanejo |
+| `bf7013c` | 10: Cezar & Paulinho (Morto de Saudade Sua, Noite Maravilhosa…), em Sertanejo |
+| (seguinte) | 16: Leonardo, Leandro & Leonardo, Zezé Di Camargo & Luciano, em Sertanejo |
 
 Gêneros: reggae internacional em **Internacional**; reggae nacional e brega em **POP** (como Cidade Negra e
 Reginaldo Rossi já estavam); forró em **Forró e Axé**; as duplas em **Sertanejo**.
